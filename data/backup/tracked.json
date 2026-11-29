@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28T12:03:19.210Z",
- "count": 940,
+ "updated": "2026-11-29T12:16:36.300Z",
+ "count": 949,
  "data": {
   "charlax/professional-programming": {
    "name": "charlax/professional-programming",
@@ -22557,6 +22557,219 @@
     "android",
     "f-droid",
     "foss"
+   ]
+  },
+  "google-gemini/demolab": {
+   "name": "google-gemini/demolab",
+   "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+   "language": "",
+   "languageColor": "",
+   "day": {
+    "add": 425,
+    "pct": 80.95238095238095
+   },
+   "week": null,
+   "month": null,
+   "stars": 1197,
+   "pushedAt": "2026-11-27T13:47:31Z",
+   "archived": false,
+   "avatar": "https://avatars.githubusercontent.com/u/161781182?s=40&v=4",
+   "topics": []
+  },
+  "zortos293/XSEmu": {
+   "name": "zortos293/XSEmu",
+   "description": "Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.",
+   "language": "Rust",
+   "languageColor": "#dea584",
+   "day": {
+    "add": 310,
+    "pct": 52.81090289608177
+   },
+   "week": null,
+   "month": null,
+   "stars": 939,
+   "pushedAt": "2026-11-28T06:33:29Z",
+   "archived": false,
+   "avatar": "https://avatars.githubusercontent.com/u/65777760?s=40&u=cbaf8553a49b597c7ecab3dc303f03a5b699b9b6&v=4",
+   "topics": [
+    "compatibility-layer",
+    "d3d12",
+    "dxil",
+    "emulator",
+    "gdk",
+    "hlsl",
+    "rdna2",
+    "rust",
+    "shader-recompiler",
+    "windows",
+    "xbox",
+    "xbox-series"
+   ]
+  },
+  "HSgod/ps5-fpsunlocker-gta6": {
+   "name": "HSgod/ps5-fpsunlocker-gta6",
+   "description": "Unlock FPS on Grand Theft Auto VI for jailbroken PS5",
+   "language": "C",
+   "languageColor": "#555555",
+   "day": {
+    "add": 229,
+    "pct": 108.5308056872038
+   },
+   "week": {
+    "add": 401,
+    "pct": 1028.2051282051282
+   },
+   "month": null,
+   "stars": 477,
+   "pushedAt": "2026-11-27T20:34:52Z",
+   "archived": false,
+   "avatar": "https://avatars.githubusercontent.com/u/59364907?s=40&u=7a7cf0bae43e8dd35f13de99519d81c3b61dde3d&v=4",
+   "topics": []
+  },
+  "lettier/3d-game-shaders-for-beginners": {
+   "name": "lettier/3d-game-shaders-for-beginners",
+   "description": "🎮 A step-by-step guide to implementing SSAO, depth of field, lighting, normal mapping, and more for your 3D game.",
+   "language": "C++",
+   "languageColor": "#f34b7d",
+   "day": {
+    "add": 49,
+    "pct": 0.24404821197330412
+   },
+   "week": null,
+   "month": null,
+   "stars": 20143,
+   "pushedAt": "2023-06-25T21:58:57Z",
+   "archived": false,
+   "avatar": "https://avatars.githubusercontent.com/u/1661343?s=40&u=255910af9979c71a82f379f360378e8573edaa94&v=4",
+   "topics": [
+    "shaders",
+    "3d",
+    "graphics",
+    "panda3d",
+    "game-development",
+    "glsl",
+    "glsl-shaders",
+    "graphics-programming",
+    "3d-graphics",
+    "hlsl",
+    "unity",
+    "godot",
+    "gamedev",
+    "glsl-shader",
+    "shader",
+    "unity3d",
+    "indiedev",
+    "opengl",
+    "webgl",
+    "vulkan"
+   ]
+  },
+  "FelipePrado0/SpartanPort": {
+   "name": "FelipePrado0/SpartanPort",
+   "description": "SpartanPort: unofficial PC port of God of War III Remastered (PS4) for Windows and Linux (AppImage). Original x86-64 code runs directly on the CPU with a custom runtime; graphics use shadPS4's Vulkan video core. Launcher, in-game menu, controller icons and up to 240 FPS. Requires your own game dump.",
+   "language": "C++",
+   "languageColor": "#f34b7d",
+   "day": null,
+   "week": null,
+   "month": null,
+   "stars": 5061,
+   "pushedAt": "2026-11-24T03:24:14Z",
+   "archived": false,
+   "avatar": "https://avatars.githubusercontent.com/FelipePrado0?s=40",
+   "topics": [
+    "game-preservation",
+    "god-of-war",
+    "pc-port",
+    "ps4",
+    "shadps4",
+    "vulkan",
+    "windows",
+    "appimage",
+    "linux",
+    "spartanport"
+   ]
+  },
+  "nodejs/nodejs.org": {
+   "name": "nodejs/nodejs.org",
+   "description": "The Node.js® Website",
+   "language": "TypeScript",
+   "languageColor": "#3178c6",
+   "day": null,
+   "week": null,
+   "month": null,
+   "stars": 6877,
+   "pushedAt": "2026-11-27T18:30:10Z",
+   "archived": false,
+   "avatar": "https://avatars.githubusercontent.com/nodejs?s=40",
+   "topics": [
+    "nodejs",
+    "node",
+    "nextjs",
+    "reactjs"
+   ]
+  },
+  "hello245m/free-stockdb": {
+   "name": "hello245m/free-stockdb",
+   "description": "面向 A 股日K、分钟K与ETF分钟数据的本地量化引擎，集成增量同步、本地缓存、复权、批量查询、回测与指标计算。",
+   "language": "HTML",
+   "languageColor": "",
+   "day": null,
+   "week": null,
+   "month": null,
+   "stars": 3210,
+   "pushedAt": "2026-11-11T17:49:12Z",
+   "archived": false,
+   "avatar": "https://avatars.githubusercontent.com/u/72144633?v=4",
+   "topics": [
+    "a-share",
+    "algorithmic-trading",
+    "backtesting",
+    "china-stock-market",
+    "kline",
+    "local-first",
+    "market-data",
+    "mcp",
+    "quant-research",
+    "quantitative-finance"
+   ]
+  },
+  "patterniha/MITM-DomainFronting": {
+   "name": "patterniha/MITM-DomainFronting",
+   "description": "Receiving unencrypted data with MITM, Then send it with DomainFronting",
+   "language": "Python",
+   "languageColor": "",
+   "day": null,
+   "week": null,
+   "month": null,
+   "stars": 2986,
+   "pushedAt": "2026-11-23T05:15:41Z",
+   "archived": false,
+   "avatar": "https://avatars.githubusercontent.com/u/71074308?v=4",
+   "topics": []
+  },
+  "lightseekorg/tokenspeed": {
+   "name": "lightseekorg/tokenspeed",
+   "description": "TokenSpeed is a speed-of-light LLM inference engine.",
+   "language": "Python",
+   "languageColor": "",
+   "day": null,
+   "week": null,
+   "month": null,
+   "stars": 2973,
+   "pushedAt": "2026-11-28T18:11:48Z",
+   "archived": false,
+   "avatar": "https://avatars.githubusercontent.com/u/238925110?v=4",
+   "topics": [
+    "b200",
+    "b300",
+    "blackwell",
+    "deepseek",
+    "gb200",
+    "gb300",
+    "glm",
+    "inkling",
+    "kimi",
+    "lightseek"
    ]
   }
  }
