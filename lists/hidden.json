@@ -117471,5 +117471,30 @@
    "webgpu",
    "aamt"
   ]
+ },
+ "error-path/opendrs": {
+  "name": "error-path/opendrs",
+  "description": "PR blast radius analyzer: a 0-1 risk score for every pull request so AI-reviewed, low-risk PRs auto-approve into the merge queue. GitHub Action, CLI, Claude Code plugin, MCP server.",
+  "language": "TypeScript",
+  "languageColor": "#3178c6",
+  "day": null,
+  "week": null,
+  "month": null,
+  "stars": 3,
+  "pushedAt": "2026-12-01T15:31:09Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/error-path?s=40",
+  "topics": [
+   "ai-code-review",
+   "auto-merge",
+   "blast-radius",
+   "code-review",
+   "defect-prediction",
+   "github-actions",
+   "mcp",
+   "pull-requests",
+   "risk-score",
+   "auto-approve"
+  ]
  }
 }
