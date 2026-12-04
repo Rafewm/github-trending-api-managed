@@ -2,16 +2,48 @@
   "title": "GitHub Python Languages Monthly Trending",
   "description": "Monthly Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 04 Dec 2026 10:06:22 GMT",
+  "pubDate": "Fri, 04 Dec 2026 20:18:05 GMT",
   "items": [
+    {
+      "title": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "35,230",
+      "forks": "3,480",
+      "addStars": "28,887",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/49252733?s=40&v=4",
+          "name": "elementalsouls",
+          "url": "https://github.com/elementalsouls"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/66463177?s=40&v=4",
+          "name": "injectifytest",
+          "url": "https://github.com/injectifytest"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
+          "name": "rudycelekli",
+          "url": "https://github.com/rudycelekli"
+        }
+      ]
+    },
     {
       "title": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "204,209",
-      "forks": "23,924",
+      "stars": "204,371",
+      "forks": "23,947",
       "addStars": "17,590",
       "contributors": [
         {
@@ -42,41 +74,51 @@
       ]
     },
     {
-      "title": "Jakeschincariol/instagram-agent-skill",
-      "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
-      "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
+      "title": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "11,955",
-      "forks": "1,845",
-      "addStars": "6,997",
+      "stars": "80,637",
+      "forks": "7,481",
+      "addStars": "14,019",
       "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
+          "name": "mvanhorn",
+          "url": "https://github.com/mvanhorn"
+        },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/196724947?s=40&v=4",
-          "name": "Jakeschincariol",
-          "url": "https://github.com/Jakeschincariol"
+          "avatar": "https://avatars.githubusercontent.com/u/517103?s=40&v=4",
+          "name": "tmchow",
+          "url": "https://github.com/tmchow"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/158724?s=40&v=4",
+          "name": "iliaal",
+          "url": "https://github.com/iliaal"
         }
       ]
     },
     {
-      "title": "HKUDS/DeepTutor",
-      "url": "https://github.com/HKUDS/DeepTutor",
-      "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
+      "title": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "65,536",
-      "forks": "7,882",
-      "addStars": "11,071",
+      "stars": "70,942",
+      "forks": "6,682",
+      "addStars": "12,917",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/150592536?s=40&v=4",
-          "name": "pancacake",
-          "url": "https://github.com/pancacake"
+          "avatar": "https://avatars.githubusercontent.com/u/43330997?s=40&v=4",
+          "name": "yuh-yang",
+          "url": "https://github.com/yuh-yang"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -84,36 +126,19 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/238371241?s=40&v=4",
-          "name": "evan188199-tech",
-          "url": "https://github.com/evan188199-tech"
+          "avatar": "https://avatars.githubusercontent.com/u/76622021?s=40&v=4",
+          "name": "AiMiDi",
+          "url": "https://github.com/AiMiDi"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/272976591?s=40&v=4",
-          "name": "Pinkllow",
-          "url": "https://github.com/Pinkllow"
-        }
-      ]
-    },
-    {
-      "title": "Jakeschincariol/replica-skill",
-      "url": "https://github.com/Jakeschincariol/replica-skill",
-      "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "11,482",
-      "forks": "2,094",
-      "addStars": "4,073",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/76780961?s=40&v=4",
+          "name": "omerarslan0",
+          "url": "https://github.com/omerarslan0"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/196724947?s=40&v=4",
-          "name": "Jakeschincariol",
-          "url": "https://github.com/Jakeschincariol"
+          "avatar": "https://avatars.githubusercontent.com/u/26110883?s=40&v=4",
+          "name": "hito0512",
+          "url": "https://github.com/hito0512"
         }
       ]
     },
@@ -123,8 +148,8 @@
       "description": "Hunt down social media accounts by username across social networks",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "120,924",
-      "forks": "13,722",
+      "stars": "121,039",
+      "forks": "13,731",
       "addStars": "25,668",
       "contributors": [
         {
@@ -155,66 +180,71 @@
       ]
     },
     {
-      "title": "AgriciDaniel/claude-seo",
-      "url": "https://github.com/AgriciDaniel/claude-seo",
-      "description": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.",
+      "title": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "34,601",
-      "forks": "4,341",
-      "addStars": "8,402",
+      "stars": "45,461",
+      "forks": "8,552",
+      "addStars": "6,410",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/223140489?s=40&v=4",
-          "name": "AgriciDaniel",
-          "url": "https://github.com/AgriciDaniel"
+          "avatar": "https://avatars.githubusercontent.com/u/2702526?s=40&v=4",
+          "name": "p-e-w",
+          "url": "https://github.com/p-e-w"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/175500353?s=40&v=4",
+          "name": "Vinay-Umrethe",
+          "url": "https://github.com/Vinay-Umrethe"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/132809511?s=40&v=4",
-          "name": "Afloat16",
-          "url": "https://github.com/Afloat16"
+          "avatar": "https://avatars.githubusercontent.com/u/1325515?s=40&v=4",
+          "name": "anrp",
+          "url": "https://github.com/anrp"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/129338099?s=40&v=4",
-          "name": "Nordalux",
-          "url": "https://github.com/Nordalux"
+          "avatar": "https://avatars.githubusercontent.com/u/133602907?s=40&v=4",
+          "name": "spikymoth",
+          "url": "https://github.com/spikymoth"
         }
       ]
     },
     {
-      "title": "elementalsouls/Claude-BugHunter",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "title": "NVIDIA/auto-ontology",
+      "url": "https://github.com/NVIDIA/auto-ontology",
+      "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "34,958",
-      "forks": "3,443",
-      "addStars": "28,887",
+      "stars": "19,167",
+      "forks": "1,745",
+      "addStars": "15,608",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/263323607?s=40&v=4",
+          "name": "DinaLaptii",
+          "url": "https://github.com/DinaLaptii"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/49252733?s=40&v=4",
-          "name": "elementalsouls",
-          "url": "https://github.com/elementalsouls"
+          "avatar": "https://avatars.githubusercontent.com/u/21292702?s=40&v=4",
+          "name": "yuvalshkolar",
+          "url": "https://github.com/yuvalshkolar"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/66463177?s=40&v=4",
-          "name": "injectifytest",
-          "url": "https://github.com/injectifytest"
+          "avatar": "https://avatars.githubusercontent.com/u/29655923?s=40&v=4",
+          "name": "liavnave",
+          "url": "https://github.com/liavnave"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
-          "name": "rudycelekli",
-          "url": "https://github.com/rudycelekli"
+          "avatar": "https://avatars.githubusercontent.com/u/263700388?s=40&v=4",
+          "name": "liofnv",
+          "url": "https://github.com/liofnv"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/263323788?s=40&v=4",
+          "name": "ftatiana-nv",
+          "url": "https://github.com/ftatiana-nv"
         }
       ]
     },
@@ -224,8 +254,8 @@
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "14,139",
-      "forks": "1,109",
+      "stars": "14,242",
+      "forks": "1,113",
       "addStars": "9,538",
       "contributors": [
         {
@@ -246,13 +276,114 @@
       ]
     },
     {
+      "title": "tradermonty/claude-trading-skills",
+      "url": "https://github.com/tradermonty/claude-trading-skills",
+      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "9,751",
+      "forks": "1,525",
+      "addStars": "6,149",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/205491838?s=40&v=4",
+          "name": "tradermonty",
+          "url": "https://github.com/tradermonty"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/141511080?s=40&v=4",
+          "name": "pinewhite",
+          "url": "https://github.com/pinewhite"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/84220930?s=40&v=4",
+          "name": "Max-Reisinger",
+          "url": "https://github.com/Max-Reisinger"
+        }
+      ]
+    },
+    {
+      "title": "google/elephant-goldfish-model",
+      "url": "https://github.com/google/elephant-goldfish-model",
+      "description": "Open-source plugin for designing and reviewing software with agents",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "24,928",
+      "forks": "1,844",
+      "addStars": "13,409",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5912894?s=40&v=4",
+          "name": "n3wth",
+          "url": "https://github.com/n3wth"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/329134269?s=40&v=4",
+          "name": "briansuchy",
+          "url": "https://github.com/briansuchy"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/22433831?s=40&v=4",
+          "name": "eewing314",
+          "url": "https://github.com/eewing314"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/270992383?s=40&v=4",
+          "name": "briansuchy-goog",
+          "url": "https://github.com/briansuchy-goog"
+        }
+      ]
+    },
+    {
+      "title": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "75,960",
+      "forks": "59,457",
+      "addStars": "8,750",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/42829555?s=40&v=4",
+          "name": "ZhuLinsen",
+          "url": "https://github.com/ZhuLinsen"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/176381099?s=40&v=4",
+          "name": "massif-01",
+          "url": "https://github.com/massif-01"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/56824280?s=40&v=4",
+          "name": "freesme",
+          "url": "https://github.com/freesme"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/30621586?s=40&v=4",
+          "name": "Activer007",
+          "url": "https://github.com/Activer007"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/36181736?s=40&v=4",
+          "name": "birdxs",
+          "url": "https://github.com/birdxs"
+        }
+      ]
+    },
+    {
       "title": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "158,503",
-      "forks": "16,689",
+      "stars": "158,720",
+      "forks": "16,712",
       "addStars": "13,999",
       "contributors": [
         {
@@ -283,278 +414,24 @@
       ]
     },
     {
-      "title": "anthropics/knowledge-work-plugins",
-      "url": "https://github.com/anthropics/knowledge-work-plugins",
-      "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
+      "title": "Jakeschincariol/instagram-agent-skill",
+      "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+      "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "37,602",
-      "forks": "4,190",
-      "addStars": "3,101",
+      "stars": "12,063",
+      "forks": "1,866",
+      "addStars": "6,997",
       "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/305637556?s=40&v=4",
-          "name": "jordanecker-ant",
-          "url": "https://github.com/jordanecker-ant"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/238056179?s=40&v=4",
-          "name": "bryan-k-thompson",
-          "url": "https://github.com/bryan-k-thompson"
-        },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/227474486?s=40&v=4",
-          "name": "mattpic-ant",
-          "url": "https://github.com/mattpic-ant"
-        }
-      ]
-    },
-    {
-      "title": "TauricResearch/TradingAgents",
-      "url": "https://github.com/TauricResearch/TradingAgents",
-      "description": "TradingAgents: Towards Agentic Finance Research",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": "124,706",
-      "forks": "23,845",
-      "addStars": "4,689",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/48253104?s=40&v=4",
-          "name": "Yijia-Xiao",
-          "url": "https://github.com/Yijia-Xiao"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/68405458?s=40&v=4",
-          "name": "EdwardoSunny",
-          "url": "https://github.com/EdwardoSunny"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/91041827?s=40&v=4",
-          "name": "CadeYu",
-          "url": "https://github.com/CadeYu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/15189961?s=40&v=4",
-          "name": "luohy15",
-          "url": "https://github.com/luohy15"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        }
-      ]
-    },
-    {
-      "title": "NVIDIA/SkillSpector",
-      "url": "https://github.com/NVIDIA/SkillSpector",
-      "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "28,748",
-      "forks": "2,593",
-      "addStars": "4,564",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/282666402?s=40&v=4",
-          "name": "yashrajp22",
-          "url": "https://github.com/yashrajp22"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/32655573?s=40&v=4",
-          "name": "rng1995",
-          "url": "https://github.com/rng1995"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/32313895?s=40&v=4",
-          "name": "keshprad",
-          "url": "https://github.com/keshprad"
-        }
-      ]
-    },
-    {
-      "title": "D4Vinci/Scrapling",
-      "url": "https://github.com/D4Vinci/Scrapling",
-      "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "107,940",
-      "forks": "11,370",
-      "addStars": "14,050",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20604835?s=40&v=4",
-          "name": "D4Vinci",
-          "url": "https://github.com/D4Vinci"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/102706514?s=40&v=4",
-          "name": "yetval",
-          "url": "https://github.com/yetval"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/52079299?s=40&v=4",
-          "name": "AbdullahY36",
-          "url": "https://github.com/AbdullahY36"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/144490671?s=40&v=4",
-          "name": "SulimanAbdulrazzaq",
-          "url": "https://github.com/SulimanAbdulrazzaq"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/267193182?s=40&v=4",
-          "name": "codex",
-          "url": "https://github.com/codex"
-        }
-      ]
-    },
-    {
-      "title": "mvanhorn/last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "80,475",
-      "forks": "7,453",
-      "addStars": "14,019",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
-          "name": "mvanhorn",
-          "url": "https://github.com/mvanhorn"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/517103?s=40&v=4",
-          "name": "tmchow",
-          "url": "https://github.com/tmchow"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/158724?s=40&v=4",
-          "name": "iliaal",
-          "url": "https://github.com/iliaal"
-        }
-      ]
-    },
-    {
-      "title": "AstrBotDevs/AstrBot",
-      "url": "https://github.com/AstrBotDevs/AstrBot",
-      "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "47,938",
-      "forks": "3,740",
-      "addStars": "2,314",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/37870767?s=40&v=4",
-          "name": "Soulter",
-          "url": "https://github.com/Soulter"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/176760093?s=40&v=4",
-          "name": "Raven95676",
-          "url": "https://github.com/Raven95676"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/67079377?s=40&v=4",
-          "name": "RC-CHN",
-          "url": "https://github.com/RC-CHN"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/62183434?s=40&v=4",
-          "name": "zouyonghe",
-          "url": "https://github.com/zouyonghe"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/184596482?s=40&v=4",
-          "name": "wcqqq1214",
-          "url": "https://github.com/wcqqq1214"
-        }
-      ]
-    },
-    {
-      "title": "The-PR-Agent/pr-agent",
-      "url": "https://github.com/The-PR-Agent/pr-agent",
-      "description": "🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "16,867",
-      "forks": "2,277",
-      "addStars": "2,560",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/21198860?s=40&v=4",
-          "name": "mrT23",
-          "url": "https://github.com/mrT23"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3691490?s=40&v=4",
-          "name": "PeterDaveHello",
-          "url": "https://github.com/PeterDaveHello"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/430992?s=40&v=4",
-          "name": "IsmaelMartinez",
-          "url": "https://github.com/IsmaelMartinez"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4869233?s=40&v=4",
-          "name": "okotek",
-          "url": "https://github.com/okotek"
-        }
-      ]
-    },
-    {
-      "title": "harry0703/MoneyPrinterTurbo",
-      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
-      "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "147,523",
-      "forks": "23,812",
-      "addStars": "9,855",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4928832?s=40&v=4",
-          "name": "harry0703",
-          "url": "https://github.com/harry0703"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
-          "name": "rudycelekli",
-          "url": "https://github.com/rudycelekli"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/251123242?s=40&v=4",
-          "name": "c020627",
-          "url": "https://github.com/c020627"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/74068132?s=40&v=4",
-          "name": "tanishqbaweja",
-          "url": "https://github.com/tanishqbaweja"
+          "avatar": "https://avatars.githubusercontent.com/u/196724947?s=40&v=4",
+          "name": "Jakeschincariol",
+          "url": "https://github.com/Jakeschincariol"
         }
       ]
     },
@@ -564,8 +441,8 @@
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "76,879",
-      "forks": "6,056",
+      "stars": "77,040",
+      "forks": "6,073",
       "addStars": "12,604",
       "contributors": [
         {
@@ -596,24 +473,209 @@
       ]
     },
     {
-      "title": "fastapi/fastapi",
-      "url": "https://github.com/fastapi/fastapi",
-      "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
+      "title": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "105,241",
-      "forks": "10,411",
-      "addStars": "2,307",
+      "stars": "75,574",
+      "forks": "10,045",
+      "addStars": "10,986",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1326112?s=40&v=4",
-          "name": "tiangolo",
-          "url": "https://github.com/tiangolo"
+          "avatar": "https://avatars.githubusercontent.com/u/62287848?s=40&v=4",
+          "name": "jingyaogong",
+          "url": "https://github.com/jingyaogong"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/109919500?s=40&v=4",
-          "name": "YuriiMotov",
-          "url": "https://github.com/YuriiMotov"
+          "avatar": "https://avatars.githubusercontent.com/u/124225682?s=40&v=4",
+          "name": "iomgaa-ycz",
+          "url": "https://github.com/iomgaa-ycz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/142557582?s=40&v=4",
+          "name": "Linxiushen",
+          "url": "https://github.com/Linxiushen"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/70605804?s=40&v=4",
+          "name": "basil-k-aji-dev",
+          "url": "https://github.com/basil-k-aji-dev"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16349082?s=40&v=4",
+          "name": "readlnh",
+          "url": "https://github.com/readlnh"
+        }
+      ]
+    },
+    {
+      "title": "anthropics/claude-quickstarts",
+      "url": "https://github.com/anthropics/claude-quickstarts",
+      "description": "A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "22,064",
+      "forks": "3,626",
+      "addStars": "3,012",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/286490957?s=40&v=4",
+          "name": "cj-ant",
+          "url": "https://github.com/cj-ant"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4421754?s=40&v=4",
+          "name": "x5a",
+          "url": "https://github.com/x5a"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/34638987?s=40&v=4",
+          "name": "alexalbertt",
+          "url": "https://github.com/alexalbertt"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/346275?s=40&v=4",
+          "name": "zealoushacker",
+          "url": "https://github.com/zealoushacker"
+        }
+      ]
+    },
+    {
+      "title": "bradautomates/claude-video",
+      "url": "https://github.com/bradautomates/claude-video",
+      "description": "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "22,730",
+      "forks": "2,468",
+      "addStars": "2,909",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/186665980?s=40&v=4",
+          "name": "bradautomates",
+          "url": "https://github.com/bradautomates"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
+      "title": "ahujasid/mcp-for-blender",
+      "url": "https://github.com/ahujasid/mcp-for-blender",
+      "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "37,226",
+      "forks": "3,432",
+      "addStars": "4,005",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11807284?s=40&v=4",
+          "name": "ahujasid",
+          "url": "https://github.com/ahujasid"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/28426666?s=40&v=4",
+          "name": "ElgoogUdiab",
+          "url": "https://github.com/ElgoogUdiab"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/134954614?s=40&v=4",
+          "name": "siddikisahil47",
+          "url": "https://github.com/siddikisahil47"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+          "name": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        }
+      ]
+    },
+    {
+      "title": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "25,573",
+      "forks": "2,114",
+      "addStars": "3,768",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/277152880?s=40&v=4",
+          "name": "cloud-ix-copybara",
+          "url": "https://github.com/cloud-ix-copybara"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13262395?s=40&v=4",
+          "name": "holtskinner",
+          "url": "https://github.com/holtskinner"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/52255361?s=40&v=4",
+          "name": "martinvarelaj",
+          "url": "https://github.com/martinvarelaj"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2510012?s=40&v=4",
+          "name": "helloeve",
+          "url": "https://github.com/helloeve"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/51683731?s=40&v=4",
+          "name": "wangauone",
+          "url": "https://github.com/wangauone"
+        }
+      ]
+    },
+    {
+      "title": "ethanplusai/sellbird",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "8,335",
+      "forks": "1,754",
+      "addStars": "3,968",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/249879463?s=40&v=4",
+          "name": "ethanplusai",
+          "url": "https://github.com/ethanplusai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/324858924?s=40&v=4",
+          "name": "gabrielaoimevbore-beep",
+          "url": "https://github.com/gabrielaoimevbore-beep"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/113460291?s=40&v=4",
+          "name": "thekasyap",
+          "url": "https://github.com/thekasyap"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/336808523?s=40&v=4",
+          "name": "xiaoheiai4719-collab",
+          "url": "https://github.com/xiaoheiai4719-collab"
         }
       ]
     },
@@ -623,9 +685,9 @@
       "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "2,676",
-      "forks": "182",
-      "addStars": "2,675",
+      "stars": "2,792",
+      "forks": "219",
+      "addStars": "2,770",
       "contributors": [],
       "source": "trendshift"
     },
@@ -635,9 +697,9 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "1,393",
-      "forks": "57",
-      "addStars": "1,383",
+      "stars": "1,639",
+      "forks": "133",
+      "addStars": "1,615",
       "contributors": [],
       "source": "trendshift"
     },
@@ -647,9 +709,9 @@
       "description": "The only downloader you need. 下载器的集大成者。",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "24,504",
+      "stars": "24,675",
       "forks": "1,799",
-      "addStars": "2,617",
+      "addStars": "2,730",
       "contributors": [],
       "source": "trendshift"
     },
@@ -659,9 +721,21 @@
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "21,816",
+      "stars": "22,020",
       "forks": "3,080",
-      "addStars": "2,473",
+      "addStars": "2,617",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "luka0x12/Lyra",
+      "url": "https://github.com/luka0x12/Lyra",
+      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "1,274",
+      "forks": "131",
+      "addStars": "1,308",
       "contributors": [],
       "source": "trendshift"
     },
@@ -671,9 +745,21 @@
       "description": "Dulus Ai — Agentic AI, 100% cache hit rate, Dulus is made to save you money [Gui, Web, Cli, Telegram, 2,000 MCP, 100K Skills . LiteLLM (100+ providers), local models via Ollama, /lang in 34 languages, Mesa Redonda, I create the first utility coin that can be used 100% as AI quota or Fuel, is called $Dulus",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "2,399",
+      "stars": "2,401",
       "forks": "53",
-      "addStars": "1,175",
+      "addStars": "1,176",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "whitecircle/halo",
+      "url": "https://github.com/whitecircle/halo",
+      "description": "Halo is an open-source framework built by White Circle for training large language and multimodal models",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "2,405",
+      "forks": "777",
+      "addStars": "887",
       "contributors": [],
       "source": "trendshift"
     },
@@ -690,50 +776,14 @@
       "source": "trendshift"
     },
     {
-      "title": "whitecircle/halo",
-      "url": "https://github.com/whitecircle/halo",
-      "description": "Halo is an open-source framework built by White Circle for training large language and multimodal models",
+      "title": "NebuSec/ArtexPot",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "description": "Honeypots that hack the hacking agent back",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "2,389",
-      "forks": "685",
-      "addStars": "869",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "luka0x12/Lyra",
-      "url": "https://github.com/luka0x12/Lyra",
-      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "897",
-      "forks": "17",
-      "addStars": "965",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "HKUDS/CLI-Anything",
-      "url": "https://github.com/HKUDS/CLI-Anything",
-      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "70,735",
-      "forks": "6,933",
-      "addStars": "1,976",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "jingyaogong/minimind",
-      "url": "https://github.com/jingyaogong/minimind",
-      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "75,448",
-      "forks": "10,354",
-      "addStars": "1,829",
+      "stars": "760",
+      "forks": "237",
+      "addStars": "718",
       "contributors": [],
       "source": "trendshift"
     },
@@ -743,33 +793,9 @@
       "description": "DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "27,729",
-      "forks": "3,455",
-      "addStars": "1,266",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "p-e-w/heretic",
-      "url": "https://github.com/p-e-w/heretic",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "45,356",
-      "forks": "8,624",
-      "addStars": "1,235",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "NebuSec/ArtexPot",
-      "url": "https://github.com/NebuSec/ArtexPot",
-      "description": "Honeypots that hack the hacking agent back",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "644",
-      "forks": "196",
-      "addStars": "619",
+      "stars": "27,763",
+      "forks": "3,483",
+      "addStars": "1,302",
       "contributors": [],
       "source": "trendshift"
     },
@@ -779,21 +805,9 @@
       "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "76,419",
+      "stars": "76,607",
       "forks": "12,906",
-      "addStars": "1,609",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "mozarkai/optics-framework",
-      "url": "https://github.com/mozarkai/optics-framework",
-      "description": "Open-source test automation for Android, iOS, web, smart TV (Android TV, Tizen, webOS) and Bluetooth (BLE) devices. Write tests as CSV/YAML, record them live, or let an AI agent build them over MCP. Self-healing locators: XPath, text, OCR, image.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "504",
-      "forks": "365",
-      "addStars": "401",
+      "addStars": "1,777",
       "contributors": [],
       "source": "trendshift"
     },
@@ -803,33 +817,21 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "866",
-      "forks": "85",
-      "addStars": "461",
+      "stars": "898",
+      "forks": "96",
+      "addStars": "485",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "scenario-labs/blender-plugin",
-      "url": "https://github.com/scenario-labs/blender-plugin",
-      "description": "Scenario for Blender: AI images, video, 3D and PBR materials in the viewport, plus a local MCP server for agents. Blender 5.0+ extension, GPL-3.0-or-later.",
+      "title": "mozarkai/optics-framework",
+      "url": "https://github.com/mozarkai/optics-framework",
+      "description": "Open-source test automation for Android, iOS, web, smart TV (Android TV, Tizen, webOS) and Bluetooth (BLE) devices. Write tests as CSV/YAML, record them live, or let an AI agent build them over MCP. Self-healing locators: XPath, text, OCR, image.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "1,693",
-      "forks": "183",
-      "addStars": "542",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "EL4CTEO/blender-skills",
-      "url": "https://github.com/EL4CTEO/blender-skills",
-      "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "4,747",
-      "forks": "443",
-      "addStars": "1,202",
+      "stars": "509",
+      "forks": "405",
+      "addStars": "405",
       "contributors": [],
       "source": "trendshift"
     },
@@ -839,21 +841,45 @@
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "122,444",
+      "stars": "122,698",
       "forks": "14,084",
-      "addStars": "1,562",
+      "addStars": "1,801",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "Vinay-Umrethe/heretic",
-      "url": "https://github.com/Vinay-Umrethe/heretic",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "title": "scenario-labs/blender-plugin",
+      "url": "https://github.com/scenario-labs/blender-plugin",
+      "description": "Scenario for Blender: AI images, video, 3D and PBR materials in the viewport, plus a local MCP server for agents. Blender 5.0+ extension, GPL-3.0-or-later.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "623",
-      "forks": "47",
-      "addStars": "406",
+      "stars": "1,699",
+      "forks": "185",
+      "addStars": "548",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "EL4CTEO/blender-skills",
+      "url": "https://github.com/EL4CTEO/blender-skills",
+      "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "4,792",
+      "forks": "464",
+      "addStars": "1,248",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "157,028",
+      "forks": "15,978",
+      "addStars": "1,596",
       "contributors": [],
       "source": "trendshift"
     },
@@ -863,9 +889,9 @@
       "description": "Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budget.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "406",
-      "forks": "3",
-      "addStars": "397",
+      "stars": "442",
+      "forks": "27",
+      "addStars": "429",
       "contributors": [],
       "source": "trendshift"
     }
