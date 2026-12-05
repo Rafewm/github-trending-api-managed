@@ -2,15 +2,52 @@
   "title": "GitHub Swift Languages Monthly Trending",
   "description": "Monthly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 05 Dec 2026 05:58:43 GMT",
+  "pubDate": "Sat, 05 Dec 2026 16:48:49 GMT",
   "items": [
+    {
+      "title": "swiftlang/swift",
+      "url": "https://github.com/swiftlang/swift",
+      "description": "The Swift Programming Language",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": "70,675",
+      "forks": "11,206",
+      "addStars": "226",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/15467072?s=40&v=4",
+          "name": "swift-ci",
+          "url": "https://github.com/swift-ci"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/989428?s=40&v=4",
+          "name": "DougGregor",
+          "url": "https://github.com/DougGregor"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/66486?s=40&v=4",
+          "name": "slavapestov",
+          "url": "https://github.com/slavapestov"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/499423?s=40&v=4",
+          "name": "gottesmm",
+          "url": "https://github.com/gottesmm"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/21240?s=40&v=4",
+          "name": "xedin",
+          "url": "https://github.com/xedin"
+        }
+      ]
+    },
     {
       "title": "fxgl/steamac",
       "url": "https://github.com/fxgl/steamac",
       "description": "Valve's official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers, CoreAudio sound",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "3,539",
+      "stars": "3,548",
       "forks": "152",
       "addStars": "1,504",
       "contributors": [
@@ -42,45 +79,13 @@
       ]
     },
     {
-      "title": "FrizzleM/SideInstaller",
-      "url": "https://github.com/FrizzleM/SideInstaller",
-      "description": "An an app that installs Sidestore on iOS 27, fully on-device",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "2,585",
-      "forks": "210",
-      "addStars": "1,293",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/182496942?s=40&v=4",
-          "name": "FrizzleM",
-          "url": "https://github.com/FrizzleM"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/235445911?s=40&v=4",
-          "name": "so-5699",
-          "url": "https://github.com/so-5699"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/275405112?s=40&v=4",
-          "name": "kes158",
-          "url": "https://github.com/kes158"
-        }
-      ]
-    },
-    {
       "title": "jaywcjlove/awesome-mac",
       "url": "https://github.com/jaywcjlove/awesome-mac",
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "120,236",
-      "forks": "10,963",
+      "stars": "120,272",
+      "forks": "10,974",
       "addStars": "2,724",
       "contributors": [
         {
@@ -106,50 +111,13 @@
       ]
     },
     {
-      "title": "apple/container",
-      "url": "https://github.com/apple/container",
-      "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "52,240",
-      "forks": "1,855",
-      "addStars": "1,312",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1019924?s=40&v=4",
-          "name": "jglogan",
-          "url": "https://github.com/jglogan"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/14638319?s=40&v=4",
-          "name": "katiewasnothere",
-          "url": "https://github.com/katiewasnothere"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/36526702?s=40&v=4",
-          "name": "dcantah",
-          "url": "https://github.com/dcantah"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/206787606?s=40&v=4",
-          "name": "dkovba",
-          "url": "https://github.com/dkovba"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/58954869?s=40&v=4",
-          "name": "realrajaryan",
-          "url": "https://github.com/realrajaryan"
-        }
-      ]
-    },
-    {
       "title": "driceroland/Search",
       "url": "https://github.com/driceroland/Search",
       "description": "A small, fast WebKit browser for macOS, by Office Commun.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "4,585",
-      "forks": "537",
+      "stars": "4,591",
+      "forks": "540",
       "addStars": "1,803",
       "contributors": [
         {
@@ -180,13 +148,50 @@
       ]
     },
     {
+      "title": "apple/container",
+      "url": "https://github.com/apple/container",
+      "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": "52,241",
+      "forks": "1,856",
+      "addStars": "1,312",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1019924?s=40&v=4",
+          "name": "jglogan",
+          "url": "https://github.com/jglogan"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/14638319?s=40&v=4",
+          "name": "katiewasnothere",
+          "url": "https://github.com/katiewasnothere"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/36526702?s=40&v=4",
+          "name": "dcantah",
+          "url": "https://github.com/dcantah"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/206787606?s=40&v=4",
+          "name": "dkovba",
+          "url": "https://github.com/dkovba"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/58954869?s=40&v=4",
+          "name": "realrajaryan",
+          "url": "https://github.com/realrajaryan"
+        }
+      ]
+    },
+    {
       "title": "LiveContainer/LiveContainer",
       "url": "https://github.com/LiveContainer/LiveContainer",
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,105",
-      "forks": "1,414",
+      "stars": "15,127",
+      "forks": "1,417",
       "addStars": "1,375",
       "contributors": [
         {
@@ -217,12 +222,44 @@
       ]
     },
     {
+      "title": "FrizzleM/SideInstaller",
+      "url": "https://github.com/FrizzleM/SideInstaller",
+      "description": "An an app that installs Sidestore on iOS 27, fully on-device",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": "2,609",
+      "forks": "216",
+      "addStars": "1,293",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/182496942?s=40&v=4",
+          "name": "FrizzleM",
+          "url": "https://github.com/FrizzleM"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/235445911?s=40&v=4",
+          "name": "so-5699",
+          "url": "https://github.com/so-5699"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/275405112?s=40&v=4",
+          "name": "kes158",
+          "url": "https://github.com/kes158"
+        }
+      ]
+    },
+    {
       "title": "slopus/happy",
       "url": "https://github.com/slopus/happy",
       "description": "Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "24,975",
+      "stars": "24,980",
       "forks": "2,166",
       "addStars": "576",
       "contributors": [
@@ -254,49 +291,12 @@
       ]
     },
     {
-      "title": "exelban/stats",
-      "url": "https://github.com/exelban/stats",
-      "description": "macOS system monitor in your menu bar",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "43,841",
-      "forks": "1,671",
-      "addStars": "801",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13332412?s=40&v=4",
-          "name": "exelban",
-          "url": "https://github.com/exelban"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/32911758?s=40&v=4",
-          "name": "jrthsr700tmax",
-          "url": "https://github.com/jrthsr700tmax"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/89069957?s=40&v=4",
-          "name": "Jerry23011",
-          "url": "https://github.com/Jerry23011"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2065714?s=40&v=4",
-          "name": "Fighter456",
-          "url": "https://github.com/Fighter456"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/21986946?s=40&v=4",
-          "name": "Tai-Zhou",
-          "url": "https://github.com/Tai-Zhou"
-        }
-      ]
-    },
-    {
       "title": "github/CopilotForXcode",
       "url": "https://github.com/github/CopilotForXcode",
       "description": "AI coding assistant for Xcode",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "6,424",
+      "stars": "6,425",
       "forks": "2,127",
       "addStars": "73",
       "contributors": [
@@ -323,76 +323,12 @@
       ]
     },
     {
-      "title": "HD838A/remote-mic-app",
-      "url": "https://github.com/HD838A/remote-mic-app",
-      "description": "无线麦（SayAll.app）：支持小米蓝牙遥控器 2 和 2 Pro，变成 Mac 语音输入设备",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "3,261",
-      "forks": "357",
-      "addStars": "840",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/126734171?s=40&v=4",
-          "name": "HD838A",
-          "url": "https://github.com/HD838A"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/996292?s=40&v=4",
-          "name": "Channe",
-          "url": "https://github.com/Channe"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13450647?s=40&v=4",
-          "name": "16bh",
-          "url": "https://github.com/16bh"
-        }
-      ]
-    },
-    {
-      "title": "swiftlang/swift",
-      "url": "https://github.com/swiftlang/swift",
-      "description": "The Swift Programming Language",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "70,672",
-      "forks": "11,205",
-      "addStars": "226",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/15467072?s=40&v=4",
-          "name": "swift-ci",
-          "url": "https://github.com/swift-ci"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/989428?s=40&v=4",
-          "name": "DougGregor",
-          "url": "https://github.com/DougGregor"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/66486?s=40&v=4",
-          "name": "slavapestov",
-          "url": "https://github.com/slavapestov"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/499423?s=40&v=4",
-          "name": "gottesmm",
-          "url": "https://github.com/gottesmm"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/21240?s=40&v=4",
-          "name": "xedin",
-          "url": "https://github.com/xedin"
-        }
-      ]
-    },
-    {
       "title": "suversal/WrapPin",
       "url": "https://github.com/suversal/WrapPin",
       "description": "iOS 27+ 本机虚拟定位与步行路线测试工具",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "1,442",
+      "stars": "1,444",
       "forks": "181",
       "addStars": "727",
       "contributors": [
@@ -419,13 +355,40 @@
       ]
     },
     {
+      "title": "HD838A/remote-mic-app",
+      "url": "https://github.com/HD838A/remote-mic-app",
+      "description": "无线麦（SayAll.app）：支持小米蓝牙遥控器 2 和 2 Pro，变成 Mac 语音输入设备",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": "3,266",
+      "forks": "358",
+      "addStars": "840",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/126734171?s=40&v=4",
+          "name": "HD838A",
+          "url": "https://github.com/HD838A"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/996292?s=40&v=4",
+          "name": "Channe",
+          "url": "https://github.com/Channe"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13450647?s=40&v=4",
+          "name": "16bh",
+          "url": "https://github.com/16bh"
+        }
+      ]
+    },
+    {
       "title": "claration/feather",
       "url": "https://github.com/claration/feather",
       "description": "Free on-device iOS/iPadOS application manager/installer, using certificates part of the Apple Developer Program.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "5,298",
-      "forks": "506",
+      "stars": "5,302",
+      "forks": "508",
       "addStars": "308",
       "contributors": [
         {
@@ -456,12 +419,49 @@
       ]
     },
     {
+      "title": "exelban/stats",
+      "url": "https://github.com/exelban/stats",
+      "description": "macOS system monitor in your menu bar",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": "43,847",
+      "forks": "1,673",
+      "addStars": "801",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13332412?s=40&v=4",
+          "name": "exelban",
+          "url": "https://github.com/exelban"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/32911758?s=40&v=4",
+          "name": "jrthsr700tmax",
+          "url": "https://github.com/jrthsr700tmax"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/89069957?s=40&v=4",
+          "name": "Jerry23011",
+          "url": "https://github.com/Jerry23011"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2065714?s=40&v=4",
+          "name": "Fighter456",
+          "url": "https://github.com/Fighter456"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/21986946?s=40&v=4",
+          "name": "Tai-Zhou",
+          "url": "https://github.com/Tai-Zhou"
+        }
+      ]
+    },
+    {
       "title": "ob-f/OpenBot",
       "url": "https://github.com/ob-f/OpenBot",
       "description": "OpenBot leverages smartphones as brains for low-cost robots. We have designed a small electric vehicle that costs about $50 and serves as a robot body. Our software stack for Android smartphones supports advanced robotics workloads such as person following and real-time autonomous navigation.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "3,858",
+      "stars": "3,864",
       "forks": "705",
       "addStars": "237",
       "contributors": [
@@ -493,7 +493,7 @@
       "description": "A cosy home for your LLMs.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "1,921",
+      "stars": "1,927",
       "forks": "164",
       "addStars": "199",
       "contributors": [
@@ -530,7 +530,7 @@
       "description": "Free up your Mac. Safely. A free, open-source native Mac app that clears the cache and junk your Mac piles up on its own. Files go to the Trash by default, so you can put them back.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "2,087",
+      "stars": "2,091",
       "forks": "117",
       "addStars": "579",
       "contributors": [
@@ -567,8 +567,8 @@
       "description": "Manga reading app for iOS, iPadOS, and macOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "4,854",
-      "forks": "350",
+      "stars": "4,856",
+      "forks": "351",
       "addStars": "180",
       "contributors": [
         {
@@ -599,14 +599,36 @@
       ]
     },
     {
+      "title": "frs0n/GestaltEdit",
+      "url": "https://github.com/frs0n/GestaltEdit",
+      "description": "iOS 27 MobileGestalt editor",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": "1,360",
+      "forks": "103",
+      "addStars": "527",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/222780129?s=40&v=4",
+          "name": "frs0n",
+          "url": "https://github.com/frs0n"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/18650291?s=40&v=4",
+          "name": "lslqtz",
+          "url": "https://github.com/lslqtz"
+        }
+      ]
+    },
+    {
       "title": "onekb/OpenUU",
       "url": "https://github.com/onekb/OpenUU",
       "description": "",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "353",
+      "stars": "499",
       "forks": "44",
-      "addStars": "358",
+      "addStars": "549",
       "contributors": [],
       "source": "trendshift"
     },
@@ -616,9 +638,9 @@
       "description": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端，在同一界面搜索、收藏、播放网易云音乐、QQ 音乐、酷狗音乐与汽水音乐。",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "1,220",
-      "forks": "89",
-      "addStars": "579",
+      "stars": "1,315",
+      "forks": "94",
+      "addStars": "667",
       "contributors": [],
       "source": "trendshift"
     },
@@ -628,9 +650,9 @@
       "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "4,854",
-      "forks": "1,412",
-      "addStars": "839",
+      "stars": "4,893",
+      "forks": "1,438",
+      "addStars": "876",
       "contributors": [],
       "source": "trendshift"
     },
@@ -640,9 +662,9 @@
       "description": "Fast and powerful video editing for Mac",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "1,964",
-      "forks": "267",
-      "addStars": "653",
+      "stars": "1,991",
+      "forks": "277",
+      "addStars": "681",
       "contributors": [],
       "source": "trendshift"
     },
@@ -652,21 +674,9 @@
       "description": "",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "260",
-      "forks": "25",
-      "addStars": "261",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "RyouDYFZ/RecognizeMe",
-      "url": "https://github.com/RyouDYFZ/RecognizeMe",
-      "description": "Unlock your Mac with a glance👀",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "242",
-      "forks": "7",
-      "addStars": "222",
+      "stars": "277",
+      "forks": "31",
+      "addStars": "281",
       "contributors": [],
       "source": "trendshift"
     },
@@ -676,9 +686,33 @@
       "description": "在 iPhone 上直接运行和操作 CarPlay，支持浏览器投屏、无线 CarLife 和兼容仪表。",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "1,358",
-      "forks": "220",
-      "addStars": "422",
+      "stars": "1,387",
+      "forks": "231",
+      "addStars": "446",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "RyouDYFZ/RecognizeMe",
+      "url": "https://github.com/RyouDYFZ/RecognizeMe",
+      "description": "Unlock your Mac with a glance👀",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": "243",
+      "forks": "9",
+      "addStars": "225",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "vorssaint/vorssaint-utils",
+      "url": "https://github.com/vorssaint/vorssaint-utils",
+      "description": "Free and open-source macOS menu bar toolkit.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": "37,557",
+      "forks": "2,170",
+      "addStars": "435",
       "contributors": [],
       "source": "trendshift"
     },
@@ -695,14 +729,14 @@
       "source": "trendshift"
     },
     {
-      "title": "vorssaint/vorssaint-utils",
-      "url": "https://github.com/vorssaint/vorssaint-utils",
-      "description": "Free and open-source macOS menu bar toolkit.",
+      "title": "LNPANDY/NX2Apple",
+      "url": "https://github.com/LNPANDY/NX2Apple",
+      "description": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "37,520",
-      "forks": "2,170",
-      "addStars": "396",
+      "stars": "9,316",
+      "forks": "1,175",
+      "addStars": "416",
       "contributors": [],
       "source": "trendshift"
     },
@@ -712,21 +746,9 @@
       "description": "Remote desktop for Mac, iPhone and iPad. Free and open source. Controls Macs with Apple's High Performance screen sharing, and Linux, Windows and Raspberry Pi over VNC. SSH tunnels and Tailscale built in.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "690",
-      "forks": "59",
-      "addStars": "235",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "LNPANDY/NX2Apple",
-      "url": "https://github.com/LNPANDY/NX2Apple",
-      "description": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "9,277",
-      "forks": "1,167",
-      "addStars": "378",
+      "stars": "702",
+      "forks": "63",
+      "addStars": "246",
       "contributors": [],
       "source": "trendshift"
     },
@@ -736,9 +758,9 @@
       "description": "Ultra-realistic rain on a misted window pane - a native, Metal-powered screen saver for macOS 26+.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "170",
+      "stars": "177",
       "forks": "14",
-      "addStars": "94",
+      "addStars": "101",
       "contributors": [],
       "source": "trendshift"
     },
@@ -748,9 +770,9 @@
       "description": "Native, scriptable macOS Finder context menu actions.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "294",
+      "stars": "297",
       "forks": "0",
-      "addStars": "94",
+      "addStars": "97",
       "contributors": [],
       "source": "trendshift"
     },
@@ -760,9 +782,9 @@
       "description": "知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Windows, Linux and Android.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "4,212",
-      "forks": "704",
-      "addStars": "288",
+      "stars": "4,236",
+      "forks": "714",
+      "addStars": "314",
       "contributors": [],
       "source": "trendshift"
     },
@@ -772,9 +794,9 @@
       "description": "专为 iOS 和 MacOS 原生开发的第三方网易云客户端，使用 SwiftUI 并基于液体玻璃设计，参考 iOS 26.6 / MacOS 26.6 版 Apple Music 的 UI 并提供特色功能。  /   A native third-party NetEase Cloud Music client for iOS and macOS, built with SwiftUI and Liquid Glass, inspired by Apple Music on iOS 26.6 and macOS 26.6, with unique features of its own.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "646",
-      "forks": "69",
-      "addStars": "146",
+      "stars": "653",
+      "forks": "71",
+      "addStars": "152",
       "contributors": [],
       "source": "trendshift"
     },
@@ -784,9 +806,21 @@
       "description": "A permission-based MCP host app to give your Mac's local tools and MCPs to any cloud agent.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "371",
-      "forks": "11",
-      "addStars": "132",
+      "stars": "373",
+      "forks": "12",
+      "addStars": "133",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "Duoasa/QuotaView",
+      "url": "https://github.com/Duoasa/QuotaView",
+      "description": "A multi-agent Dynamic Island for AI coding on macOS, with a lighter Windows edition. Track Codex, Claude Code, DSH and Kimi Code on both; macOS adds preview support for Cursor, Gemini CLI, OpenCode, GitHub Copilot CLI and Devin. Handle supported approvals and keep quota and tokens in view.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": "131",
+      "forks": "10",
+      "addStars": "87",
       "contributors": [],
       "source": "trendshift"
     },
@@ -796,9 +830,33 @@
       "description": "为 yetone/magpie 打造的原生 iOS / iPadOS 控制中心：管理 Provider、路由、用量、会话与插件。SwiftUI · Liquid Glass · 零第三方依赖。",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "137",
+      "stars": "138",
       "forks": "15",
-      "addStars": "72",
+      "addStars": "75",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "heyadam/tango",
+      "url": "https://github.com/heyadam/tango",
+      "description": "A native macOS app for designing interactive interfaces: every view is a patch, with a live Viewer",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": "133",
+      "forks": "11",
+      "addStars": "125",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "onehumanbeing/esp32-iphone-agent",
+      "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
+      "description": "Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": "5,895",
+      "forks": "818",
+      "addStars": "230",
       "contributors": [],
       "source": "trendshift"
     },
@@ -815,26 +873,14 @@
       "source": "trendshift"
     },
     {
-      "title": "onehumanbeing/esp32-iphone-agent",
-      "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
-      "description": "Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "5,886",
-      "forks": "814",
-      "addStars": "222",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
       "title": "maam00/fujikit",
       "url": "https://github.com/maam00/fujikit",
       "description": "Safe, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BLE backup, Wi-Fi import, in-camera RAW conversion)",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "236",
+      "stars": "238",
       "forks": "4",
-      "addStars": "121",
+      "addStars": "122",
       "contributors": [],
       "source": "trendshift"
     },
@@ -845,32 +891,8 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "89",
-      "forks": "7",
+      "forks": "8",
       "addStars": "89",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "oliverbhull/silent-dictation",
-      "url": "https://github.com/oliverbhull/silent-dictation",
-      "description": "",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "198",
-      "forks": "36",
-      "addStars": "75",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "my-name-is-alan/iDuanJu",
-      "url": "https://github.com/my-name-is-alan/iDuanJu",
-      "description": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "869",
-      "forks": "165",
-      "addStars": "160",
       "contributors": [],
       "source": "trendshift"
     }

@@ -3,42 +3,118 @@
     <title>GitHub Bitbake Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of Bitbake Languages in GitHub</description>
-    <pubDate>Sat, 05 Dec 2026 05:58:43 GMT</pubDate>
+    <pubDate>Sat, 05 Dec 2026 16:48:49 GMT</pubDate>
     <item>
-      <title>qualcomm-linux/meta-qcom</title>
-      <link>https://github.com/qualcomm-linux/meta-qcom</link>
-      <description>OpenEmbedded/Yocto Project BSP layer for Qualcomm based platforms</description>
-      <guid>https://github.com/qualcomm-linux/meta-qcom</guid>
+      <title>Freescale/meta-freescale</title>
+      <link>https://github.com/Freescale/meta-freescale</link>
+      <description>Layer containing NXP hardware support metadata</description>
+      <guid>https://github.com/Freescale/meta-freescale</guid>
       <language>BitBake</language>
       <languageColor>#00bce4</languageColor>
-      <stars>181</stars>
-      <forks>414</forks>
+      <stars>219</stars>
+      <forks>306</forks>
       <addStars>0</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/44008055?s=40&amp;v=4</avatar>
-          <name>ricardosalveti</name>
-          <url>https://github.com/ricardosalveti</url>
+          <avatar>https://avatars.githubusercontent.com/u/25278?s=40&amp;v=4</avatar>
+          <name>otavio</name>
+          <url>https://github.com/otavio</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/20323?s=40&amp;v=4</avatar>
-          <name>lumag</name>
-          <url>https://github.com/lumag</url>
+          <avatar>https://avatars.githubusercontent.com/u/42187149?s=40&amp;v=4</avatar>
+          <name>thochstein</name>
+          <url>https://github.com/thochstein</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/94399?s=40&amp;v=4</avatar>
-          <name>ndechesne</name>
-          <url>https://github.com/ndechesne</url>
+          <avatar>https://avatars.githubusercontent.com/u/29722247?s=40&amp;v=4</avatar>
+          <name>guochunrong</name>
+          <url>https://github.com/guochunrong</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/146084264?s=40&amp;v=4</avatar>
-          <name>vkraleti</name>
-          <url>https://github.com/vkraleti</url>
+          <avatar>https://avatars.githubusercontent.com/u/279736432?s=40&amp;v=4</avatar>
+          <name>lucianogdittgen</name>
+          <url>https://github.com/lucianogdittgen</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4164703?s=40&amp;v=4</avatar>
-          <name>quaresmajose</name>
-          <url>https://github.com/quaresmajose</url>
+          <avatar>https://avatars.githubusercontent.com/u/13019911?s=40&amp;v=4</avatar>
+          <name>zandrey</name>
+          <url>https://github.com/zandrey</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>rauc/meta-rauc</title>
+      <link>https://github.com/rauc/meta-rauc</link>
+      <description>Yocto/Open Embedded meta layer for RAUC, the embedded Linux update framework</description>
+      <guid>https://github.com/rauc/meta-rauc</guid>
+      <language>BitBake</language>
+      <languageColor>#00bce4</languageColor>
+      <stars>230</stars>
+      <forks>115</forks>
+      <addStars>0</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1416326?s=40&amp;v=4</avatar>
+          <name>ejoerns</name>
+          <url>https://github.com/ejoerns</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1273320?s=40&amp;v=4</avatar>
+          <name>hnez</name>
+          <url>https://github.com/hnez</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3678062?s=40&amp;v=4</avatar>
+          <name>jluebbe</name>
+          <url>https://github.com/jluebbe</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/31402500?s=40&amp;v=4</avatar>
+          <name>mschwan-phytec</name>
+          <url>https://github.com/mschwan-phytec</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/19584951?s=40&amp;v=4</avatar>
+          <name>OnkelUlla</name>
+          <url>https://github.com/OnkelUlla</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>openembedded/meta-openembedded</title>
+      <link>https://github.com/openembedded/meta-openembedded</link>
+      <description/>
+      <guid>https://github.com/openembedded/meta-openembedded</guid>
+      <language>BitBake</language>
+      <languageColor>#00bce4</languageColor>
+      <stars>507</stars>
+      <forks>865</forks>
+      <addStars>0</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/465279?s=40&amp;v=4</avatar>
+          <name>kraj</name>
+          <url>https://github.com/kraj</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/37888291?s=40&amp;v=4</avatar>
+          <name>wangmingyu84</name>
+          <url>https://github.com/wangmingyu84</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3279083?s=40&amp;v=4</avatar>
+          <name>leon-anavi</name>
+          <url>https://github.com/leon-anavi</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1234642?s=40&amp;v=4</avatar>
+          <name>shr-project</name>
+          <url>https://github.com/shr-project</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2571823?s=40&amp;v=4</avatar>
+          <name>schnitzeltony</name>
+          <url>https://github.com/schnitzeltony</url>
         </contributor>
       </contributors>
     </item>
@@ -81,82 +157,6 @@
       </contributors>
     </item>
     <item>
-      <title>Freescale/meta-freescale</title>
-      <link>https://github.com/Freescale/meta-freescale</link>
-      <description>Layer containing NXP hardware support metadata</description>
-      <guid>https://github.com/Freescale/meta-freescale</guid>
-      <language>BitBake</language>
-      <languageColor>#00bce4</languageColor>
-      <stars>219</stars>
-      <forks>306</forks>
-      <addStars>0</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/25278?s=40&amp;v=4</avatar>
-          <name>otavio</name>
-          <url>https://github.com/otavio</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/42187149?s=40&amp;v=4</avatar>
-          <name>thochstein</name>
-          <url>https://github.com/thochstein</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/29722247?s=40&amp;v=4</avatar>
-          <name>guochunrong</name>
-          <url>https://github.com/guochunrong</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/279736432?s=40&amp;v=4</avatar>
-          <name>lucianogdittgen</name>
-          <url>https://github.com/lucianogdittgen</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/13019911?s=40&amp;v=4</avatar>
-          <name>zandrey</name>
-          <url>https://github.com/zandrey</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>openembedded/meta-openembedded</title>
-      <link>https://github.com/openembedded/meta-openembedded</link>
-      <description/>
-      <guid>https://github.com/openembedded/meta-openembedded</guid>
-      <language>BitBake</language>
-      <languageColor>#00bce4</languageColor>
-      <stars>507</stars>
-      <forks>866</forks>
-      <addStars>0</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/465279?s=40&amp;v=4</avatar>
-          <name>kraj</name>
-          <url>https://github.com/kraj</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/37888291?s=40&amp;v=4</avatar>
-          <name>wangmingyu84</name>
-          <url>https://github.com/wangmingyu84</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3279083?s=40&amp;v=4</avatar>
-          <name>leon-anavi</name>
-          <url>https://github.com/leon-anavi</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1234642?s=40&amp;v=4</avatar>
-          <name>shr-project</name>
-          <url>https://github.com/shr-project</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2571823?s=40&amp;v=4</avatar>
-          <name>schnitzeltony</name>
-          <url>https://github.com/schnitzeltony</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>nxp-imx/meta-imx</title>
       <link>https://github.com/nxp-imx/meta-imx</link>
       <description>i.MX Yocto Project i.MX BSP Layer</description>
@@ -195,116 +195,40 @@
       </contributors>
     </item>
     <item>
-      <title>priv-kweihmann/meta-sca</title>
-      <link>https://github.com/priv-kweihmann/meta-sca</link>
-      <description>Layer for static code analysis and security hardening</description>
-      <guid>https://github.com/priv-kweihmann/meta-sca</guid>
+      <title>Freescale/meta-freescale-3rdparty</title>
+      <link>https://github.com/Freescale/meta-freescale-3rdparty</link>
+      <description>OpenEmbedded/Yocto BSP layer for Freescale's ARM based platforms</description>
+      <guid>https://github.com/Freescale/meta-freescale-3rdparty</guid>
       <language>BitBake</language>
       <languageColor>#00bce4</languageColor>
-      <stars>110</stars>
-      <forks>38</forks>
+      <stars>119</stars>
+      <forks>535</forks>
       <addStars>0</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/46938494?s=40&amp;v=4</avatar>
-          <name>priv-kweihmann</name>
-          <url>https://github.com/priv-kweihmann</url>
+          <avatar>https://avatars.githubusercontent.com/u/279736432?s=40&amp;v=4</avatar>
+          <name>lucianogdittgen</name>
+          <url>https://github.com/lucianogdittgen</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3031760?s=40&amp;v=4</avatar>
-          <name>SJLC</name>
-          <url>https://github.com/SJLC</url>
+          <avatar>https://avatars.githubusercontent.com/u/2940537?s=40&amp;v=4</avatar>
+          <name>fbertux</name>
+          <url>https://github.com/fbertux</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3834538?s=40&amp;v=4</avatar>
-          <name>vermaete</name>
-          <url>https://github.com/vermaete</url>
+          <avatar>https://avatars.githubusercontent.com/u/9402633?s=40&amp;v=4</avatar>
+          <name>MaxKrummenacher</name>
+          <url>https://github.com/MaxKrummenacher</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4224783?s=40&amp;v=4</avatar>
-          <name>RobertBerger</name>
-          <url>https://github.com/RobertBerger</url>
+          <avatar>https://avatars.githubusercontent.com/u/1485212?s=40&amp;v=4</avatar>
+          <name>ericnelsonaz</name>
+          <url>https://github.com/ericnelsonaz</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/34969493?s=40&amp;v=4</avatar>
-          <name>kk6ho</name>
-          <url>https://github.com/kk6ho</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>openbmc/openbmc</title>
-      <link>https://github.com/openbmc/openbmc</link>
-      <description>OpenBMC Distribution</description>
-      <guid>https://github.com/openbmc/openbmc</guid>
-      <language>BitBake</language>
-      <languageColor>#00bce4</languageColor>
-      <stars>2,635</stars>
-      <forks>1,206</forks>
-      <addStars>1</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/105009?s=40&amp;v=4</avatar>
-          <name>williamspatrick</name>
-          <url>https://github.com/williamspatrick</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1612261?s=40&amp;v=4</avatar>
-          <name>geissonator</name>
-          <url>https://github.com/geissonator</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8423748?s=40&amp;v=4</avatar>
-          <name>bradbishop</name>
-          <url>https://github.com/bradbishop</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/207355?s=40&amp;v=4</avatar>
-          <name>shenki</name>
-          <url>https://github.com/shenki</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/526481?s=40&amp;v=4</avatar>
-          <name>amboar</name>
-          <url>https://github.com/amboar</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>rauc/meta-rauc</title>
-      <link>https://github.com/rauc/meta-rauc</link>
-      <description>Yocto/Open Embedded meta layer for RAUC, the embedded Linux update framework</description>
-      <guid>https://github.com/rauc/meta-rauc</guid>
-      <language>BitBake</language>
-      <languageColor>#00bce4</languageColor>
-      <stars>230</stars>
-      <forks>115</forks>
-      <addStars>0</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1416326?s=40&amp;v=4</avatar>
-          <name>ejoerns</name>
-          <url>https://github.com/ejoerns</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1273320?s=40&amp;v=4</avatar>
-          <name>hnez</name>
-          <url>https://github.com/hnez</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3678062?s=40&amp;v=4</avatar>
-          <name>jluebbe</name>
-          <url>https://github.com/jluebbe</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/31402500?s=40&amp;v=4</avatar>
-          <name>mschwan-phytec</name>
-          <url>https://github.com/mschwan-phytec</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/19584951?s=40&amp;v=4</avatar>
-          <name>OnkelUlla</name>
-          <url>https://github.com/OnkelUlla</url>
+          <avatar>https://avatars.githubusercontent.com/u/8184161?s=40&amp;v=4</avatar>
+          <name>iancoolidge89</name>
+          <url>https://github.com/iancoolidge89</url>
         </contributor>
       </contributors>
     </item>
@@ -380,6 +304,158 @@
       </contributors>
     </item>
     <item>
+      <title>qualcomm-linux/meta-qcom</title>
+      <link>https://github.com/qualcomm-linux/meta-qcom</link>
+      <description>OpenEmbedded/Yocto Project BSP layer for Qualcomm based platforms</description>
+      <guid>https://github.com/qualcomm-linux/meta-qcom</guid>
+      <language>BitBake</language>
+      <languageColor>#00bce4</languageColor>
+      <stars>181</stars>
+      <forks>414</forks>
+      <addStars>0</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/44008055?s=40&amp;v=4</avatar>
+          <name>ricardosalveti</name>
+          <url>https://github.com/ricardosalveti</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/20323?s=40&amp;v=4</avatar>
+          <name>lumag</name>
+          <url>https://github.com/lumag</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/94399?s=40&amp;v=4</avatar>
+          <name>ndechesne</name>
+          <url>https://github.com/ndechesne</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/146084264?s=40&amp;v=4</avatar>
+          <name>vkraleti</name>
+          <url>https://github.com/vkraleti</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4164703?s=40&amp;v=4</avatar>
+          <name>quaresmajose</name>
+          <url>https://github.com/quaresmajose</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>openbmc/openbmc</title>
+      <link>https://github.com/openbmc/openbmc</link>
+      <description>OpenBMC Distribution</description>
+      <guid>https://github.com/openbmc/openbmc</guid>
+      <language>BitBake</language>
+      <languageColor>#00bce4</languageColor>
+      <stars>2,635</stars>
+      <forks>1,207</forks>
+      <addStars>1</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/105009?s=40&amp;v=4</avatar>
+          <name>williamspatrick</name>
+          <url>https://github.com/williamspatrick</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1612261?s=40&amp;v=4</avatar>
+          <name>geissonator</name>
+          <url>https://github.com/geissonator</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/8423748?s=40&amp;v=4</avatar>
+          <name>bradbishop</name>
+          <url>https://github.com/bradbishop</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/207355?s=40&amp;v=4</avatar>
+          <name>shenki</name>
+          <url>https://github.com/shenki</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/526481?s=40&amp;v=4</avatar>
+          <name>amboar</name>
+          <url>https://github.com/amboar</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>kraj/meta-clang</title>
+      <link>https://github.com/kraj/meta-clang</link>
+      <description>Clang C/C++ cross compiler and runtime for OpenEmbedded/Yocto Project</description>
+      <guid>https://github.com/kraj/meta-clang</guid>
+      <language>BitBake</language>
+      <languageColor>#00bce4</languageColor>
+      <stars>198</stars>
+      <forks>252</forks>
+      <addStars>0</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/465279?s=40&amp;v=4</avatar>
+          <name>kraj</name>
+          <url>https://github.com/kraj</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1234642?s=40&amp;v=4</avatar>
+          <name>shr-project</name>
+          <url>https://github.com/shr-project</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/32394?s=40&amp;v=4</avatar>
+          <name>rossburton</name>
+          <url>https://github.com/rossburton</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/179131?s=40&amp;v=4</avatar>
+          <name>dankm</name>
+          <url>https://github.com/dankm</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/9674237?s=40&amp;v=4</avatar>
+          <name>Ecordonnier</name>
+          <url>https://github.com/Ecordonnier</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>openembedded/openembedded-core</title>
+      <link>https://github.com/openembedded/openembedded-core</link>
+      <description>The official Git repository is at https://git.openembedded.org/openembedded-core/.</description>
+      <guid>https://github.com/openembedded/openembedded-core</guid>
+      <language>BitBake</language>
+      <languageColor>#00bce4</languageColor>
+      <stars>472</stars>
+      <forks>595</forks>
+      <addStars>0</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1184070?s=40&amp;v=4</avatar>
+          <name>rpurdie</name>
+          <url>https://github.com/rpurdie</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/32394?s=40&amp;v=4</avatar>
+          <name>rossburton</name>
+          <url>https://github.com/rossburton</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1011938?s=40&amp;v=4</avatar>
+          <name>kanavin</name>
+          <url>https://github.com/kanavin</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/465279?s=40&amp;v=4</avatar>
+          <name>kraj</name>
+          <url>https://github.com/kraj</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/37888291?s=40&amp;v=4</avatar>
+          <name>wangmingyu84</name>
+          <url>https://github.com/wangmingyu84</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>OE4T/meta-tegra</title>
       <link>https://github.com/OE4T/meta-tegra</link>
       <description>BSP layer for NVIDIA Jetson platforms, based on L4T</description>
@@ -414,44 +490,6 @@
           <avatar>https://avatars.githubusercontent.com/u/465279?s=40&amp;v=4</avatar>
           <name>kraj</name>
           <url>https://github.com/kraj</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>openembedded/openembedded-core</title>
-      <link>https://github.com/openembedded/openembedded-core</link>
-      <description>The official Git repository is at https://git.openembedded.org/openembedded-core/.</description>
-      <guid>https://github.com/openembedded/openembedded-core</guid>
-      <language>BitBake</language>
-      <languageColor>#00bce4</languageColor>
-      <stars>472</stars>
-      <forks>596</forks>
-      <addStars>0</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1184070?s=40&amp;v=4</avatar>
-          <name>rpurdie</name>
-          <url>https://github.com/rpurdie</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/32394?s=40&amp;v=4</avatar>
-          <name>rossburton</name>
-          <url>https://github.com/rossburton</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1011938?s=40&amp;v=4</avatar>
-          <name>kanavin</name>
-          <url>https://github.com/kanavin</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/465279?s=40&amp;v=4</avatar>
-          <name>kraj</name>
-          <url>https://github.com/kraj</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/37888291?s=40&amp;v=4</avatar>
-          <name>wangmingyu84</name>
-          <url>https://github.com/wangmingyu84</url>
         </contributor>
       </contributors>
     </item>

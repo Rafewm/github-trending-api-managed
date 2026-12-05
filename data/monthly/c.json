@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Monthly Trending",
   "description": "Monthly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 05 Dec 2026 05:58:43 GMT",
+  "pubDate": "Sat, 05 Dec 2026 16:48:49 GMT",
   "items": [
     {
       "title": "nginx/nginx",
@@ -10,8 +10,8 @@
       "description": "The official NGINX Open Source repository.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "34,416",
-      "forks": "8,743",
+      "stars": "34,419",
+      "forks": "8,741",
       "addStars": "2,481",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "General purpose TLS and crypto library",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "31,632",
+      "stars": "31,634",
       "forks": "11,678",
       "addStars": "536",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,716",
+      "stars": "1,728",
       "forks": "155",
       "addStars": "1,039",
       "contributors": [
@@ -121,8 +121,8 @@
       "description": "Zstandard - Fast real-time compression algorithm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "28,474",
-      "forks": "2,737",
+      "stars": "28,481",
+      "forks": "2,738",
       "addStars": "356",
       "contributors": [
         {
@@ -158,8 +158,8 @@
       "description": "OBS Studio - Free and open source software for live streaming and screen recording",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "80,521",
-      "forks": "11,470",
+      "stars": "80,546",
+      "forks": "11,476",
       "addStars": "2,403",
       "contributors": [
         {
@@ -190,50 +190,13 @@
       ]
     },
     {
-      "title": "FareedKhan-dev/kimi-k3-in-c",
-      "url": "https://github.com/FareedKhan-dev/kimi-k3-in-c",
-      "description": "A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "12,947",
-      "forks": "2,003",
-      "addStars": "2,936",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/63067900?s=40&v=4",
-          "name": "FareedKhan-dev",
-          "url": "https://github.com/FareedKhan-dev"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
-          "name": "rudycelekli",
-          "url": "https://github.com/rudycelekli"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/12515041?s=40&v=4",
-          "name": "douglasmun",
-          "url": "https://github.com/douglasmun"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/913872?s=40&v=4",
-          "name": "Avicennasis",
-          "url": "https://github.com/Avicennasis"
-        }
-      ]
-    },
-    {
       "title": "redis/redis",
       "url": "https://github.com/redis/redis",
       "description": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "77,965",
-      "forks": "24,987",
+      "stars": "77,973",
+      "forks": "24,988",
       "addStars": "1,715",
       "contributors": [
         {
@@ -264,12 +227,49 @@
       ]
     },
     {
+      "title": "FareedKhan-dev/kimi-k3-in-c",
+      "url": "https://github.com/FareedKhan-dev/kimi-k3-in-c",
+      "description": "A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "12,953",
+      "forks": "2,005",
+      "addStars": "2,936",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/63067900?s=40&v=4",
+          "name": "FareedKhan-dev",
+          "url": "https://github.com/FareedKhan-dev"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
+          "name": "rudycelekli",
+          "url": "https://github.com/rudycelekli"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12515041?s=40&v=4",
+          "name": "douglasmun",
+          "url": "https://github.com/douglasmun"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/913872?s=40&v=4",
+          "name": "Avicennasis",
+          "url": "https://github.com/Avicennasis"
+        }
+      ]
+    },
+    {
       "title": "daijro/camoufox",
       "url": "https://github.com/daijro/camoufox",
       "description": "🦊 Anti-detect browser",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "14,197",
+      "stars": "14,208",
       "forks": "1,261",
       "addStars": "1,196",
       "contributors": [
@@ -306,8 +306,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "156,598",
-      "forks": "14,350",
+      "stars": "156,639",
+      "forks": "14,352",
       "addStars": "2,815",
       "contributors": [
         {
@@ -338,13 +338,50 @@
       ]
     },
     {
+      "title": "bol-van/zapret2",
+      "url": "https://github.com/bol-van/zapret2",
+      "description": "anti-dpi software",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "6,600",
+      "forks": "313",
+      "addStars": "703",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9076680?s=40&v=4",
+          "name": "bol-van",
+          "url": "https://github.com/bol-van"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/50713272?s=40&v=4",
+          "name": "Pavel4e5",
+          "url": "https://github.com/Pavel4e5"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/164490047?s=40&v=4",
+          "name": "sasha-spb-ru",
+          "url": "https://github.com/sasha-spb-ru"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/162756409?s=40&v=4",
+          "name": "goodrussian666",
+          "url": "https://github.com/goodrussian666"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/20772987?s=40&v=4",
+          "name": "maxsupermanhd",
+          "url": "https://github.com/maxsupermanhd"
+        }
+      ]
+    },
+    {
       "title": "curl/curl",
       "url": "https://github.com/curl/curl",
       "description": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "43,820",
-      "forks": "7,546",
+      "stars": "43,824",
+      "forks": "7,553",
       "addStars": "683",
       "contributors": [
         {
@@ -380,7 +417,7 @@
       "description": "",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "5,367",
+      "stars": "5,370",
       "forks": "834",
       "addStars": "163",
       "contributors": [
@@ -397,123 +434,12 @@
       ]
     },
     {
-      "title": "bol-van/zapret2",
-      "url": "https://github.com/bol-van/zapret2",
-      "description": "anti-dpi software",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "6,577",
-      "forks": "311",
-      "addStars": "703",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9076680?s=40&v=4",
-          "name": "bol-van",
-          "url": "https://github.com/bol-van"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/50713272?s=40&v=4",
-          "name": "Pavel4e5",
-          "url": "https://github.com/Pavel4e5"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/164490047?s=40&v=4",
-          "name": "sasha-spb-ru",
-          "url": "https://github.com/sasha-spb-ru"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/162756409?s=40&v=4",
-          "name": "goodrussian666",
-          "url": "https://github.com/goodrussian666"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20772987?s=40&v=4",
-          "name": "maxsupermanhd",
-          "url": "https://github.com/maxsupermanhd"
-        }
-      ]
-    },
-    {
-      "title": "microsoft/PowerToys",
-      "url": "https://github.com/microsoft/PowerToys",
-      "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "141,788",
-      "forks": "8,767",
-      "addStars": "1,585",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1462282?s=40&v=4",
-          "name": "crutkas",
-          "url": "https://github.com/crutkas"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1169912?s=40&v=4",
-          "name": "bao-qian",
-          "url": "https://github.com/bao-qian"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9866362?s=40&v=4",
-          "name": "niels9001",
-          "url": "https://github.com/niels9001"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1725475?s=40&v=4",
-          "name": "qianlifeng",
-          "url": "https://github.com/qianlifeng"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26118718?s=40&v=4",
-          "name": "jaimecbernardo",
-          "url": "https://github.com/jaimecbernardo"
-        }
-      ]
-    },
-    {
-      "title": "mpv-player/mpv",
-      "url": "https://github.com/mpv-player/mpv",
-      "description": "🎥 Command line media player",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "38,439",
-      "forks": "3,714",
-      "addStars": "843",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1126053?s=40&v=4",
-          "name": "kasper93",
-          "url": "https://github.com/kasper93"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5105515?s=40&v=4",
-          "name": "Dudemanguy",
-          "url": "https://github.com/Dudemanguy"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11783568?s=40&v=4",
-          "name": "guidocella",
-          "url": "https://github.com/guidocella"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1149047?s=40&v=4",
-          "name": "haasn",
-          "url": "https://github.com/haasn"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/24681?s=40&v=4",
-          "name": "pigoz",
-          "url": "https://github.com/pigoz"
-        }
-      ]
-    },
-    {
       "title": "madler/zlib",
       "url": "https://github.com/madler/zlib",
       "description": "A massively spiffy yet delicately unobtrusive compression library.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "7,331",
+      "stars": "7,333",
       "forks": "2,933",
       "addStars": "154",
       "contributors": [
@@ -545,14 +471,125 @@
       ]
     },
     {
+      "title": "valkey-io/valkey",
+      "url": "https://github.com/valkey-io/valkey",
+      "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "28,019",
+      "forks": "1,533",
+      "addStars": "460",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/65632?s=40&v=4",
+          "name": "antirez",
+          "url": "https://github.com/antirez"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/22811481?s=40&v=4",
+          "name": "enjoy-binbin",
+          "url": "https://github.com/enjoy-binbin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7045099?s=40&v=4",
+          "name": "oranagra",
+          "url": "https://github.com/oranagra"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9845?s=40&v=4",
+          "name": "pietern",
+          "url": "https://github.com/pietern"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/34459052?s=40&v=4",
+          "name": "madolson",
+          "url": "https://github.com/madolson"
+        }
+      ]
+    },
+    {
+      "title": "microsoft/PowerToys",
+      "url": "https://github.com/microsoft/PowerToys",
+      "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "141,802",
+      "forks": "8,773",
+      "addStars": "1,585",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1462282?s=40&v=4",
+          "name": "crutkas",
+          "url": "https://github.com/crutkas"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1169912?s=40&v=4",
+          "name": "bao-qian",
+          "url": "https://github.com/bao-qian"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9866362?s=40&v=4",
+          "name": "niels9001",
+          "url": "https://github.com/niels9001"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1725475?s=40&v=4",
+          "name": "qianlifeng",
+          "url": "https://github.com/qianlifeng"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26118718?s=40&v=4",
+          "name": "jaimecbernardo",
+          "url": "https://github.com/jaimecbernardo"
+        }
+      ]
+    },
+    {
+      "title": "Cisco-Talos/clamav",
+      "url": "https://github.com/Cisco-Talos/clamav",
+      "description": "ClamAV - Documentation is here: https://docs.clamav.net",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "7,810",
+      "forks": "1,000",
+      "addStars": "318",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/30635813?s=40&v=4",
+          "name": "val-ms",
+          "url": "https://github.com/val-ms"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17434884?s=40&v=4",
+          "name": "Emzi-Noxum",
+          "url": "https://github.com/Emzi-Noxum"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5123465?s=40&v=4",
+          "name": "TheRaynMan",
+          "url": "https://github.com/TheRaynMan"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/36489577?s=40&v=4",
+          "name": "recvfrom",
+          "url": "https://github.com/recvfrom"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9436738?s=40&v=4",
+          "name": "steve-morgan",
+          "url": "https://github.com/steve-morgan"
+        }
+      ]
+    },
+    {
       "title": "MisaZhu/ewokos",
       "url": "https://github.com/MisaZhu/ewokos",
       "description": "A microkernel os for ARM, well ported on Raspberry Pi(s)",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,593",
+      "stars": "2,527",
       "forks": "50",
-      "addStars": "1,424",
+      "addStars": "2,292",
       "contributors": [],
       "source": "trendshift"
     },
@@ -562,9 +599,9 @@
       "description": "USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) & 6-axis IMU",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "835",
+      "stars": "885",
       "forks": "77",
-      "addStars": "537",
+      "addStars": "601",
       "contributors": [],
       "source": "trendshift"
     },
@@ -574,9 +611,9 @@
       "description": "Shader compiler infrastructure for building shaders and shader tools",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "475",
+      "stars": "478",
       "forks": "15",
-      "addStars": "437",
+      "addStars": "439",
       "contributors": [],
       "source": "trendshift"
     },
@@ -586,9 +623,9 @@
       "description": "",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "416",
+      "stars": "432",
       "forks": "37",
-      "addStars": "280",
+      "addStars": "296",
       "contributors": [],
       "source": "trendshift"
     },
@@ -605,6 +642,30 @@
       "source": "trendshift"
     },
     {
+      "title": "Lilpez/LPZ-Framegen",
+      "url": "https://github.com/Lilpez/LPZ-Framegen",
+      "description": "Frame generation for GTA VI on a jailbroken base PS5: 30 -> 60 FPS with MihawkGen + Guard",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "551",
+      "forks": "26",
+      "addStars": "271",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "EchoStretch/kstuff-ng",
+      "url": "https://github.com/EchoStretch/kstuff-ng",
+      "description": "",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "1,133",
+      "forks": "43",
+      "addStars": "477",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
       "title": "raven8546/directdraw-compatibility-wrapper",
       "url": "https://github.com/raven8546/directdraw-compatibility-wrapper",
       "description": "Free DirectDraw wrapper for Windows 10/11 that fixes classic game compatibility, adds windowed mode, upscaling and OpenGL rendering.",
@@ -617,50 +678,14 @@
       "source": "trendshift"
     },
     {
-      "title": "Lilpez/LPZ-Framegen",
-      "url": "https://github.com/Lilpez/LPZ-Framegen",
-      "description": "Frame generation for GTA VI on a jailbroken base PS5: 30 -> 60 FPS with MihawkGen + Guard",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "546",
-      "forks": "26",
-      "addStars": "266",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "EchoStretch/kstuff-ng",
-      "url": "https://github.com/EchoStretch/kstuff-ng",
-      "description": "",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "1,118",
-      "forks": "43",
-      "addStars": "463",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
       "title": "Swordpdf/ps5-mvfg",
       "url": "https://github.com/Swordpdf/ps5-mvfg",
       "description": "Frame generation injected into PS5 games on a jailbroken PS5 Pro (private research)",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "513",
+      "stars": "520",
       "forks": "67",
-      "addStars": "252",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "AFK-surf/xnulinux",
-      "url": "https://github.com/AFK-surf/xnulinux",
-      "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "5,638",
-      "forks": "317",
-      "addStars": "782",
+      "addStars": "261",
       "contributors": [],
       "source": "trendshift"
     },
@@ -670,9 +695,21 @@
       "description": "",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,259",
+      "stars": "2,293",
       "forks": "258",
-      "addStars": "622",
+      "addStars": "657",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "AFK-surf/xnulinux",
+      "url": "https://github.com/AFK-surf/xnulinux",
+      "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "5,653",
+      "forks": "317",
+      "addStars": "798",
       "contributors": [],
       "source": "trendshift"
     },
@@ -682,9 +719,9 @@
       "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "54,756",
-      "forks": "6,891",
-      "addStars": "637",
+      "stars": "54,813",
+      "forks": "6,917",
+      "addStars": "704",
       "contributors": [],
       "source": "trendshift"
     },
@@ -694,9 +731,9 @@
       "description": "在任务栏实时显示你的无线外设电量，轻量原生 · 支持 2.4G 与蓝牙鼠键、耳机和手柄 · 常驻 0% CPU、< 5 MB 内存，告别臃肿驱动",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "223",
+      "stars": "232",
       "forks": "21",
-      "addStars": "156",
+      "addStars": "166",
       "contributors": [],
       "source": "trendshift"
     },
@@ -706,33 +743,9 @@
       "description": "",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "204",
+      "stars": "213",
       "forks": "36",
-      "addStars": "131",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "ActionRetro/nugget-linux",
-      "url": "https://github.com/ActionRetro/nugget-linux",
-      "description": "Mainline Linux on a stock 4 MB Macintosh Plus, from floppies: a shell, networking and a desktop",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "119",
-      "forks": "11",
-      "addStars": "108",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "FFmpeg/FFmpeg",
-      "url": "https://github.com/FFmpeg/FFmpeg",
-      "description": "Mirror of https://git.ffmpeg.org/ffmpeg.git",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "68,904",
-      "forks": "13,377",
-      "addStars": "358",
+      "addStars": "138",
       "contributors": [],
       "source": "trendshift"
     },
@@ -742,9 +755,33 @@
       "description": "",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "413",
+      "stars": "428",
       "forks": "47",
-      "addStars": "190",
+      "addStars": "200",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "FFmpeg/FFmpeg",
+      "url": "https://github.com/FFmpeg/FFmpeg",
+      "description": "Mirror of https://git.ffmpeg.org/ffmpeg.git",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "68,927",
+      "forks": "13,377",
+      "addStars": "379",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "ActionRetro/nugget-linux",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "description": "Mainline Linux on a stock 4 MB Macintosh Plus, from floppies: a shell, networking and a desktop",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "121",
+      "forks": "11",
+      "addStars": "110",
       "contributors": [],
       "source": "trendshift"
     },
@@ -754,9 +791,9 @@
       "description": "Unified ImmortalWrt (Linux 7.3) for ZTE ZX279133/ZX279132 routers & 10G PON ONUs (SR1010, SR1010 Max, SG350H, F7005MV3, G7615) — NPU hardware offload, native XG-PON/10G-EPON + BOSA calibration, Smart SQM, BTTL SEC crypto & IPTV suite.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "204",
+      "stars": "214",
       "forks": "132",
-      "addStars": "99",
+      "addStars": "108",
       "contributors": [],
       "source": "trendshift"
     },
@@ -766,9 +803,9 @@
       "description": "Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "21,953",
+      "stars": "21,970",
       "forks": "2,325",
-      "addStars": "308",
+      "addStars": "324",
       "contributors": [],
       "source": "trendshift"
     },
@@ -778,9 +815,9 @@
       "description": "Static recompilation of Echoes of Wisdom (Switch) to native macOS, Windows, Linux, iOS and Android.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "131",
+      "stars": "133",
       "forks": "4",
-      "addStars": "74",
+      "addStars": "76",
       "contributors": [],
       "source": "trendshift"
     },
@@ -790,9 +827,9 @@
       "description": "VI patches for PS5",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,193",
+      "stars": "1,200",
       "forks": "46",
-      "addStars": "225",
+      "addStars": "228",
       "contributors": [],
       "source": "trendshift"
     },
@@ -802,21 +839,21 @@
       "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "49,609",
+      "stars": "49,619",
       "forks": "4,652",
-      "addStars": "221",
+      "addStars": "234",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "elmonomalvad0/PortWorld-PS5",
-      "url": "https://github.com/elmonomalvad0/PortWorld-PS5",
-      "description": "Port World: an PS5 port of a static recompilation, aiming at 1:1 quality at 60 fps",
+      "title": "ventoy/Ventoy",
+      "url": "https://github.com/ventoy/Ventoy",
+      "description": "A new bootable USB solution.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "153",
-      "forks": "10",
-      "addStars": "75",
+      "stars": "81,493",
+      "forks": "5,405",
+      "addStars": "213",
       "contributors": [],
       "source": "trendshift"
     }
