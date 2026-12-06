@@ -121327,5 +121327,46 @@
    "graal",
    "graalvm-native-image"
   ]
+ },
+ "FRRouting/frr": {
+  "name": "FRRouting/frr",
+  "description": "The FRRouting Protocol Suite",
+  "language": "C",
+  "languageColor": "#555555",
+  "day": {
+   "add": 2,
+   "pct": 0.04540295119182747
+  },
+  "week": {
+   "add": 2,
+   "pct": 0.04540295119182747
+  },
+  "month": {
+   "add": 2,
+   "pct": 0.04540295119182747
+  },
+  "stars": 4409,
+  "pushedAt": "2026-12-05T11:59:47Z",
+  "archived": false,
+  "avatar": "https://avatars.githubusercontent.com/u/24592672?s=40&v=4",
+  "topics": [
+   "routing",
+   "networking",
+   "bgp",
+   "rip",
+   "ripng",
+   "ospf",
+   "is-is",
+   "pim",
+   "msdp",
+   "ldp",
+   "nhrp",
+   "mpls",
+   "evpn",
+   "eigrp",
+   "babel",
+   "pbr",
+   "vrrp"
+  ]
  }
 }
