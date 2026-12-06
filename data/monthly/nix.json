@@ -2,7 +2,7 @@
   "title": "GitHub Nix Languages Monthly Trending",
   "description": "Monthly Trending of Nix Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 05 Dec 2026 16:48:49 GMT",
+  "pubDate": "Sun, 06 Dec 2026 12:52:42 GMT",
   "items": [
     {
       "title": "NixOS/nixpkgs",
@@ -10,9 +10,9 @@
       "description": "Nix Packages collection & NixOS",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "27,062",
-      "forks": "20,965",
-      "addStars": "379",
+      "stars": "27,070",
+      "forks": "20,974",
+      "addStars": "386",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/37933096?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "Manage a user environment using Nix [maintainer=@khaneliman, @rycee]",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "10,593",
-      "forks": "2,535",
-      "addStars": "119",
+      "stars": "10,597",
+      "forks": "2,534",
+      "addStars": "121",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1778670?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "Atomic secret provisioning for NixOS based on sops",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "3,322",
+      "stars": "3,324",
       "forks": "247",
-      "addStars": "71",
+      "addStars": "75",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/96200?s=40&v=4",
@@ -106,9 +106,9 @@
       "description": "A collection of NixOS modules covering hardware quirks.",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "3,379",
-      "forks": "1,015",
-      "addStars": "31",
+      "stars": "3,380",
+      "forks": "1,016",
+      "addStars": "30",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/96200?s=40&v=4",
@@ -138,9 +138,9 @@
       "description": "NixOS MicroVMs",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "3,140",
+      "stars": "3,141",
       "forks": "249",
-      "addStars": "86",
+      "addStars": "84",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/12923?s=40&v=4",
@@ -170,9 +170,9 @@
       "description": "Declarative disk partitioning and formatting using nix [maintainers=@lassulus @Enzime @iFreilicht @Mic92 @phaer]",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "3,471",
+      "stars": "3,472",
       "forks": "348",
-      "addStars": "59",
+      "addStars": "61",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/621759?s=40&v=4",
@@ -197,8 +197,8 @@
       "description": "Manage your macOS using Nix",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "6,121",
-      "forks": "682",
+      "stars": "6,122",
+      "forks": "681",
       "addStars": "74",
       "contributors": [
         {
@@ -224,14 +224,41 @@
       ]
     },
     {
+      "title": "numtide/llm-agents.nix",
+      "url": "https://github.com/numtide/llm-agents.nix",
+      "description": "Nix packages for AI coding agents and development tools. Automatically updated daily.",
+      "language": "Nix",
+      "languageColor": "#7e7eff",
+      "stars": "2,370",
+      "forks": "351",
+      "addStars": "138",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/96200?s=40&v=4",
+          "name": "Mic92",
+          "url": "https://github.com/Mic92"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3248?s=40&v=4",
+          "name": "zimbatm",
+          "url": "https://github.com/zimbatm"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
       "title": "supabase/postgres",
       "url": "https://github.com/supabase/postgres",
       "description": "PostgreSQL with extensions and Supabase stuff",
       "language": "Nix",
       "languageColor": "#7e7eff",
       "stars": "1,811",
-      "forks": "288",
-      "addStars": "12",
+      "forks": "289",
+      "addStars": "11",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/115821?s=40&v=4",
@@ -257,33 +284,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/1639722?s=40&v=4",
           "name": "sweatybridge",
           "url": "https://github.com/sweatybridge"
-        }
-      ]
-    },
-    {
-      "title": "numtide/llm-agents.nix",
-      "url": "https://github.com/numtide/llm-agents.nix",
-      "description": "Nix packages for AI coding agents and development tools. Automatically updated daily.",
-      "language": "Nix",
-      "languageColor": "#7e7eff",
-      "stars": "2,369",
-      "forks": "350",
-      "addStars": "141",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/96200?s=40&v=4",
-          "name": "Mic92",
-          "url": "https://github.com/Mic92"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3248?s=40&v=4",
-          "name": "zimbatm",
-          "url": "https://github.com/zimbatm"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
         }
       ]
     }
