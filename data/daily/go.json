@@ -2,574 +2,79 @@
   "title": "GitHub Go Languages Daily Trending",
   "description": "Daily Trending of Go Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 06:10:07 GMT",
+  "pubDate": "Mon, 07 Dec 2026 21:23:53 GMT",
   "items": [
     {
-      "title": "GopeedLab/gopeed",
-      "url": "https://github.com/GopeedLab/gopeed",
-      "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
+      "title": "avelino/awesome-go",
+      "url": "https://github.com/avelino/awesome-go",
+      "description": "A curated list of awesome Go frameworks, libraries and software",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "29,081",
-      "forks": "1,911",
-      "addStars": "128",
+      "stars": "198,159",
+      "forks": "13,865",
+      "addStars": "210",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/13160176?s=40&v=4",
-          "name": "monkeyWie",
-          "url": "https://github.com/monkeyWie"
+          "avatar": "https://avatars.githubusercontent.com/u/31996?s=40&v=4",
+          "name": "avelino",
+          "url": "https://github.com/avelino"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/85693457?s=40&v=4",
-          "name": "pugaizai",
-          "url": "https://github.com/pugaizai"
+          "avatar": "https://avatars.githubusercontent.com/u/1128849?s=40&v=4",
+          "name": "mholt",
+          "url": "https://github.com/mholt"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/19659202?s=40&v=4",
-          "name": "hugetiny",
-          "url": "https://github.com/hugetiny"
+          "avatar": "https://avatars.githubusercontent.com/u/9026581?s=40&v=4",
+          "name": "kirillDanshin",
+          "url": "https://github.com/kirillDanshin"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/109361374?s=40&v=4",
-          "name": "ElliotCHEN37",
-          "url": "https://github.com/ElliotCHEN37"
+          "avatar": "https://avatars.githubusercontent.com/u/1924134?s=40&v=4",
+          "name": "dmitshur",
+          "url": "https://github.com/dmitshur"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7666955?s=40&v=4",
+          "name": "kazhuravlev",
+          "url": "https://github.com/kazhuravlev"
         }
       ]
     },
     {
-      "title": "CarterPerez-dev/Cybersecurity-Projects",
-      "url": "https://github.com/CarterPerez-dev/Cybersecurity-Projects",
-      "description": "Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇",
+      "title": "k3s-io/k3s",
+      "url": "https://github.com/k3s-io/k3s",
+      "description": "Lightweight Kubernetes",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "9,831",
-      "forks": "1,452",
-      "addStars": "20",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/188120068?s=40&v=4",
-          "name": "CarterPerez-dev",
-          "url": "https://github.com/CarterPerez-dev"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/179751626?s=40&v=4",
-          "name": "deniskhud",
-          "url": "https://github.com/deniskhud"
-        }
-      ]
-    },
-    {
-      "title": "ollama/ollama",
-      "url": "https://github.com/ollama/ollama",
-      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "189,411",
-      "forks": "19,444",
-      "addStars": "146",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2372640?s=40&v=4",
-          "name": "mxyng",
-          "url": "https://github.com/mxyng"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4033016?s=40&v=4",
-          "name": "dhiltgen",
-          "url": "https://github.com/dhiltgen"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/251292?s=40&v=4",
-          "name": "jmorganca",
-          "url": "https://github.com/jmorganca"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5853428?s=40&v=4",
-          "name": "BruceMacD",
-          "url": "https://github.com/BruceMacD"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6468499?s=40&v=4",
-          "name": "jessegross",
-          "url": "https://github.com/jessegross"
-        }
-      ]
-    },
-    {
-      "title": "henrygd/beszel",
-      "url": "https://github.com/henrygd/beszel",
-      "description": "Lightweight server monitoring with historical data, docker stats, and alerts.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "27,928",
-      "forks": "1,242",
-      "addStars": "21",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8519632?s=40&v=4",
-          "name": "henrygd",
-          "url": "https://github.com/henrygd"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4511676?s=40&v=4",
-          "name": "svenvg93",
-          "url": "https://github.com/svenvg93"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/79056064?s=40&v=4",
-          "name": "spatiumstas",
-          "url": "https://github.com/spatiumstas"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/12504630?s=40&v=4",
-          "name": "user01010111",
-          "url": "https://github.com/user01010111"
-        }
-      ]
-    },
-    {
-      "title": "Armur-Ai/Pentest-Swarm-AI",
-      "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
-      "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "3,441",
-      "forks": "657",
-      "addStars": "35",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26513717?s=40&v=4",
-          "name": "AkhilSharma90",
-          "url": "https://github.com/AkhilSharma90"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/71404936?s=40&v=4",
-          "name": "Kuro0911",
-          "url": "https://github.com/Kuro0911"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/52309794?s=40&v=4",
-          "name": "siwacarn",
-          "url": "https://github.com/siwacarn"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81256027?s=40&v=4",
-          "name": "bloodgroup-cplusplus",
-          "url": "https://github.com/bloodgroup-cplusplus"
-        }
-      ]
-    },
-    {
-      "title": "jaegertracing/jaeger",
-      "url": "https://github.com/jaegertracing/jaeger",
-      "description": "CNCF Jaeger, a Distributed Tracing Platform",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "23,491",
-      "forks": "3,315",
-      "addStars": "3",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3523016?s=40&v=4",
-          "name": "yurishkuro",
-          "url": "https://github.com/yurishkuro"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25180681?s=40&v=4",
-          "name": "renovate-bot",
-          "url": "https://github.com/renovate-bot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5618424?s=40&v=4",
-          "name": "pavolloffay",
-          "url": "https://github.com/pavolloffay"
-        }
-      ]
-    },
-    {
-      "title": "guohuiyuan/go-music-dl",
-      "url": "https://github.com/guohuiyuan/go-music-dl",
-      "description": "一个基于 Go 语言的全网音乐搜索与下载工具。支持 CLI 命令行与 Web 服务双模式，内置网易云、QQ、酷狗、Bilibili、汽水音乐等 10+ 个主流平台，支持多源并发搜索与无损音质解析。music-dl交流群：1125708443",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "7,176",
-      "forks": "684",
-      "addStars": "42",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/54976075?s=40&v=4",
-          "name": "guohuiyuan",
-          "url": "https://github.com/guohuiyuan"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/108398856?s=40&v=4",
-          "name": "lianhong2758",
-          "url": "https://github.com/lianhong2758"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25627222?s=40&v=4",
-          "name": "Zorabi",
-          "url": "https://github.com/Zorabi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/73699916?s=40&v=4",
-          "name": "YupenBob",
-          "url": "https://github.com/YupenBob"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        }
-      ]
-    },
-    {
-      "title": "gofiber/fiber",
-      "url": "https://github.com/gofiber/fiber",
-      "description": "⚡️ Express inspired web framework written in Go",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "40,442",
-      "forks": "2,276",
+      "stars": "34,711",
+      "forks": "2,809",
       "addStars": "19",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/7063188?s=40&v=4",
-          "name": "ReneWerner87",
-          "url": "https://github.com/ReneWerner87"
+          "avatar": "https://avatars.githubusercontent.com/u/370103?s=40&v=4",
+          "name": "brandond",
+          "url": "https://github.com/brandond"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/25108519?s=40&v=4",
-          "name": "Fenny",
-          "url": "https://github.com/Fenny"
+          "avatar": "https://avatars.githubusercontent.com/u/1999874?s=40&v=4",
+          "name": "erikwilson",
+          "url": "https://github.com/erikwilson"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/835733?s=40&v=4",
-          "name": "gaby",
-          "url": "https://github.com/gaby"
+          "avatar": "https://avatars.githubusercontent.com/u/11727736?s=40&v=4",
+          "name": "dereknola",
+          "url": "https://github.com/dereknola"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        }
-      ]
-    },
-    {
-      "title": "restic/restic",
-      "url": "https://github.com/restic/restic",
-      "description": "Fast, secure, efficient backup program",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "37,763",
-      "forks": "2,026",
-      "addStars": "37",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/123276?s=40&v=4",
-          "name": "fd0",
-          "url": "https://github.com/fd0"
+          "avatar": "https://avatars.githubusercontent.com/u/1754002?s=40&v=4",
+          "name": "ibuildthecloud",
+          "url": "https://github.com/ibuildthecloud"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/9106997?s=40&v=4",
-          "name": "MichaelEischer",
-          "url": "https://github.com/MichaelEischer"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/825204?s=40&v=4",
-          "name": "rawtaz",
-          "url": "https://github.com/rawtaz"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/61184462?s=40&v=4",
-          "name": "greatroar",
-          "url": "https://github.com/greatroar"
-        }
-      ]
-    },
-    {
-      "title": "WireGuard/wireguard-go",
-      "url": "https://github.com/WireGuard/wireguard-go",
-      "description": "Mirror only. Official repository is at https://git.zx2c4.com/wireguard-go",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "4,688",
-      "forks": "1,775",
-      "addStars": "12",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10643?s=40&v=4",
-          "name": "zx2c4",
-          "url": "https://github.com/zx2c4"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6889694?s=40&v=4",
-          "name": "rozmansi",
-          "url": "https://github.com/rozmansi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7559534?s=40&v=4",
-          "name": "rot256",
-          "url": "https://github.com/rot256"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/67496?s=40&v=4",
-          "name": "josharian",
-          "url": "https://github.com/josharian"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10344482?s=40&v=4",
-          "name": "jwhited",
-          "url": "https://github.com/jwhited"
-        }
-      ]
-    },
-    {
-      "title": "kubeflow/trainer",
-      "url": "https://github.com/kubeflow/trainer",
-      "description": "Distributed AI Model Training and LLM Fine-Tuning on Kubernetes",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "2,301",
-      "forks": "1,146",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/31112157?s=40&v=4",
-          "name": "andreyvelich",
-          "url": "https://github.com/andreyvelich"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/68272500?s=40&v=4",
-          "name": "tenzen-y",
-          "url": "https://github.com/tenzen-y"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5100735?s=40&v=4",
-          "name": "gaocegege",
-          "url": "https://github.com/gaocegege"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/777219?s=40&v=4",
-          "name": "jlewi",
-          "url": "https://github.com/jlewi"
-        }
-      ]
-    },
-    {
-      "title": "micro-editor/micro",
-      "url": "https://github.com/micro-editor/micro",
-      "description": "A modern and intuitive terminal-based text editor",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "30,118",
-      "forks": "1,421",
-      "addStars": "19",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5513065?s=40&v=4",
-          "name": "zyedidia",
-          "url": "https://github.com/zyedidia"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3951388?s=40&v=4",
-          "name": "JoeKar",
-          "url": "https://github.com/JoeKar"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/147101?s=40&v=4",
-          "name": "dmaluka",
-          "url": "https://github.com/dmaluka"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/275687?s=40&v=4",
-          "name": "boombuler",
-          "url": "https://github.com/boombuler"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/93885501?s=40&v=4",
-          "name": "Neko-Box-Coder",
-          "url": "https://github.com/Neko-Box-Coder"
-        }
-      ]
-    },
-    {
-      "title": "coder/coder",
-      "url": "https://github.com/coder/coder",
-      "description": "Secure environments for developers and their agents",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "17,580",
-      "forks": "1,708",
-      "addStars": "10",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7122116?s=40&v=4",
-          "name": "kylecarbs",
-          "url": "https://github.com/kylecarbs"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/147409?s=40&v=4",
-          "name": "mafredri",
-          "url": "https://github.com/mafredri"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4949514?s=40&v=4",
-          "name": "johnstcn",
-          "url": "https://github.com/johnstcn"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5446298?s=40&v=4",
-          "name": "Emyrk",
-          "url": "https://github.com/Emyrk"
-        }
-      ]
-    },
-    {
-      "title": "traefik/traefik",
-      "url": "https://github.com/traefik/traefik",
-      "description": "The Cloud Native Application Proxy",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "66,018",
-      "forks": "6,348",
-      "addStars": "33",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5674651?s=40&v=4",
-          "name": "ldez",
-          "url": "https://github.com/ldez"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6207234?s=40&v=4",
-          "name": "emilevauge",
-          "url": "https://github.com/emilevauge"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13045437?s=40&v=4",
-          "name": "rtribotte",
-          "url": "https://github.com/rtribotte"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/299142?s=40&v=4",
-          "name": "kevinpollet",
-          "url": "https://github.com/kevinpollet"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1776972?s=40&v=4",
-          "name": "mmatur",
-          "url": "https://github.com/mmatur"
-        }
-      ]
-    },
-    {
-      "title": "google/osv.dev",
-      "url": "https://github.com/google/osv.dev",
-      "description": "Open source vulnerability DB and triage service.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "3,119",
-      "forks": "405",
-      "addStars": "4",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25180681?s=40&v=4",
-          "name": "renovate-bot",
-          "url": "https://github.com/renovate-bot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6906046?s=40&v=4",
-          "name": "andrewpollock",
-          "url": "https://github.com/andrewpollock"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/19356069?s=40&v=4",
-          "name": "michaelkedar",
-          "url": "https://github.com/michaelkedar"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/106129829?s=40&v=4",
-          "name": "another-rex",
-          "url": "https://github.com/another-rex"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/759062?s=40&v=4",
-          "name": "oliverchang",
-          "url": "https://github.com/oliverchang"
-        }
-      ]
-    },
-    {
-      "title": "gotify/server",
-      "url": "https://github.com/gotify/server",
-      "description": "A simple server for sending and receiving messages in real-time per WebSocket. (Includes a sleek web-ui)",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "16,265",
-      "forks": "907",
-      "addStars": "4",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/14895212?s=40&v=4",
-          "name": "jmattheis",
-          "url": "https://github.com/jmattheis"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/35571479?s=40&v=4",
-          "name": "eternal-flame-AD",
-          "url": "https://github.com/eternal-flame-AD"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/14319020?s=40&v=4",
-          "name": "martinfrancois",
-          "url": "https://github.com/martinfrancois"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6740325?s=40&v=4",
-          "name": "DerDummePunkt",
-          "url": "https://github.com/DerDummePunkt"
-        }
-      ]
-    },
-    {
-      "title": "open-telemetry/opentelemetry-collector",
-      "url": "https://github.com/open-telemetry/opentelemetry-collector",
-      "description": "OpenTelemetry Collector",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "7,841",
-      "forks": "2,392",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1373887?s=40&v=4",
-          "name": "bogdandrutu",
-          "url": "https://github.com/bogdandrutu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/223565?s=40&v=4",
-          "name": "codeboten",
-          "url": "https://github.com/codeboten"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5502710?s=40&v=4",
-          "name": "mx-psi",
-          "url": "https://github.com/mx-psi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6628631?s=40&v=4",
-          "name": "dmitryax",
-          "url": "https://github.com/dmitryax"
+          "avatar": "https://avatars.githubusercontent.com/u/16151814?s=40&v=4",
+          "name": "manuelbuil",
+          "url": "https://github.com/manuelbuil"
         }
       ]
     },
@@ -579,9 +84,9 @@
       "description": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "4,122",
-      "forks": "365",
-      "addStars": "65",
+      "stars": "4,171",
+      "forks": "377",
+      "addStars": "78",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -611,14 +116,571 @@
       ]
     },
     {
-      "title": "lazu-ai/lazu",
-      "url": "https://github.com/lazu-ai/lazu",
-      "description": "Open-source AI gateway with a built-in ledger & single-GPU video acceleration — native APIs for Claude, GPT, Gemini, H3, Veo & Seedance.",
+      "title": "techschool/simplebank",
+      "url": "https://github.com/techschool/simplebank",
+      "description": "Backend master class: build a simple bank service in Go",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "185",
-      "forks": "1",
-      "addStars": "52",
+      "stars": "6,857",
+      "forks": "1,143",
+      "addStars": "44",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/58562849?s=40&v=4",
+          "name": "techschool",
+          "url": "https://github.com/techschool"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5135005?s=40&v=4",
+          "name": "phamlequang",
+          "url": "https://github.com/phamlequang"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/117592?s=40&v=4",
+          "name": "xshyamx",
+          "url": "https://github.com/xshyamx"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1214686?s=40&v=4",
+          "name": "email2vimalraj",
+          "url": "https://github.com/email2vimalraj"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/20482230?s=40&v=4",
+          "name": "ghalibansari",
+          "url": "https://github.com/ghalibansari"
+        }
+      ]
+    },
+    {
+      "title": "helm/helm",
+      "url": "https://github.com/helm/helm",
+      "description": "The Kubernetes Package Manager",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "30,633",
+      "forks": "7,962",
+      "addStars": "16",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/89193?s=40&v=4",
+          "name": "technosophos",
+          "url": "https://github.com/technosophos"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2347529?s=40&v=4",
+          "name": "adamreese",
+          "url": "https://github.com/adamreese"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/62991?s=40&v=4",
+          "name": "mattfarina",
+          "url": "https://github.com/mattfarina"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2787248?s=40&v=4",
+          "name": "gjenkins8",
+          "url": "https://github.com/gjenkins8"
+        }
+      ]
+    },
+    {
+      "title": "jundizhou/easy-stock",
+      "url": "https://github.com/jundizhou/easy-stock",
+      "description": "A股 AI 投研",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "2,193",
+      "forks": "251",
+      "addStars": "37",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/92794317?s=40&v=4",
+          "name": "jundizhou",
+          "url": "https://github.com/jundizhou"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7116647?s=40&v=4",
+          "name": "Jon-Gaara",
+          "url": "https://github.com/Jon-Gaara"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7316298?s=40&v=4",
+          "name": "cygnushan",
+          "url": "https://github.com/cygnushan"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/92240037?s=40&v=4",
+          "name": "SaladDay",
+          "url": "https://github.com/SaladDay"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/15167568?s=40&v=4",
+          "name": "sunduoyou",
+          "url": "https://github.com/sunduoyou"
+        }
+      ]
+    },
+    {
+      "title": "SagerNet/sing-box",
+      "url": "https://github.com/SagerNet/sing-box",
+      "description": "The universal proxy platform",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "40,679",
+      "forks": "5,069",
+      "addStars": "54",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/56506714?s=40&v=4",
+          "name": "nekohasekai",
+          "url": "https://github.com/nekohasekai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/80265960?s=40&v=4",
+          "name": "Mahdi-zarei",
+          "url": "https://github.com/Mahdi-zarei"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4027187?s=40&v=4",
+          "name": "macronut",
+          "url": "https://github.com/macronut"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/94161727?s=40&v=4",
+          "name": "flyzstu",
+          "url": "https://github.com/flyzstu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/80738880?s=40&v=4",
+          "name": "NagaseMinato",
+          "url": "https://github.com/NagaseMinato"
+        }
+      ]
+    },
+    {
+      "title": "bettercap/bettercap",
+      "url": "https://github.com/bettercap/bettercap",
+      "description": "The Swiss Army knife for 802.11, BLE, HID, CAN-bus, IPv4 and IPv6 networks reconnaissance and MITM attacks.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "20,426",
+      "forks": "1,763",
+      "addStars": "14",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/86922?s=40&v=4",
+          "name": "evilsocket",
+          "url": "https://github.com/evilsocket"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/29265684?s=40&v=4",
+          "name": "buffermet",
+          "url": "https://github.com/buffermet"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/14850816?s=40&v=4",
+          "name": "picatz",
+          "url": "https://github.com/picatz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5422152?s=40&v=4",
+          "name": "Edznux",
+          "url": "https://github.com/Edznux"
+        }
+      ]
+    },
+    {
+      "title": "GopeedLab/gopeed",
+      "url": "https://github.com/GopeedLab/gopeed",
+      "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "29,162",
+      "forks": "1,918",
+      "addStars": "153",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13160176?s=40&v=4",
+          "name": "monkeyWie",
+          "url": "https://github.com/monkeyWie"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/85693457?s=40&v=4",
+          "name": "pugaizai",
+          "url": "https://github.com/pugaizai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/19659202?s=40&v=4",
+          "name": "hugetiny",
+          "url": "https://github.com/hugetiny"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/109361374?s=40&v=4",
+          "name": "ElliotCHEN37",
+          "url": "https://github.com/ElliotCHEN37"
+        }
+      ]
+    },
+    {
+      "title": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "189,502",
+      "forks": "19,462",
+      "addStars": "149",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2372640?s=40&v=4",
+          "name": "mxyng",
+          "url": "https://github.com/mxyng"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4033016?s=40&v=4",
+          "name": "dhiltgen",
+          "url": "https://github.com/dhiltgen"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/251292?s=40&v=4",
+          "name": "jmorganca",
+          "url": "https://github.com/jmorganca"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5853428?s=40&v=4",
+          "name": "BruceMacD",
+          "url": "https://github.com/BruceMacD"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6468499?s=40&v=4",
+          "name": "jessegross",
+          "url": "https://github.com/jessegross"
+        }
+      ]
+    },
+    {
+      "title": "TecharoHQ/anubis",
+      "url": "https://github.com/TecharoHQ/anubis",
+      "description": "Weighs the soul of incoming HTTP requests to stop AI crawlers",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "24,676",
+      "forks": "855",
+      "addStars": "34",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/529003?s=40&v=4",
+          "name": "Xe",
+          "url": "https://github.com/Xe"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/66544866?s=40&v=4",
+          "name": "JasonLovesDoggo",
+          "url": "https://github.com/JasonLovesDoggo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/795193?s=40&v=4",
+          "name": "SlyEcho",
+          "url": "https://github.com/SlyEcho"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11882577?s=40&v=4",
+          "name": "lotharsm",
+          "url": "https://github.com/lotharsm"
+        }
+      ]
+    },
+    {
+      "title": "Armur-Ai/Pentest-Swarm-AI",
+      "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
+      "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "3,446",
+      "forks": "658",
+      "addStars": "16",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26513717?s=40&v=4",
+          "name": "AkhilSharma90",
+          "url": "https://github.com/AkhilSharma90"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/71404936?s=40&v=4",
+          "name": "Kuro0911",
+          "url": "https://github.com/Kuro0911"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/52309794?s=40&v=4",
+          "name": "siwacarn",
+          "url": "https://github.com/siwacarn"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81256027?s=40&v=4",
+          "name": "bloodgroup-cplusplus",
+          "url": "https://github.com/bloodgroup-cplusplus"
+        }
+      ]
+    },
+    {
+      "title": "XTLS/Xray-core",
+      "url": "https://github.com/XTLS/Xray-core",
+      "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "43,375",
+      "forks": "6,241",
+      "addStars": "24",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/63339210?s=40&v=4",
+          "name": "RPRX",
+          "url": "https://github.com/RPRX"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/45535409?s=40&v=4",
+          "name": "Fangliding",
+          "url": "https://github.com/Fangliding"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1588741?s=40&v=4",
+          "name": "yuhan6665",
+          "url": "https://github.com/yuhan6665"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/188819646?s=40&v=4",
+          "name": "LjhAUMEM",
+          "url": "https://github.com/LjhAUMEM"
+        }
+      ]
+    },
+    {
+      "title": "Mag1cFall/AIStudio2API",
+      "url": "https://github.com/Mag1cFall/AIStudio2API",
+      "description": "将AI Studio Playground和Build反代成API | AI Studio to OpenAI, Anthropic & Gemini Compatible API",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "1,369",
+      "forks": "272",
+      "addStars": "19",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/107487022?s=40&v=4",
+          "name": "Mag1cFall",
+          "url": "https://github.com/Mag1cFall"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/221615165?s=40&v=4",
+          "name": "anon0v0",
+          "url": "https://github.com/anon0v0"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/88548189?s=40&v=4",
+          "name": "paralax034",
+          "url": "https://github.com/paralax034"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/250837564?s=40&v=4",
+          "name": "maebahesioru",
+          "url": "https://github.com/maebahesioru"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81697345?s=40&v=4",
+          "name": "In-dor",
+          "url": "https://github.com/In-dor"
+        }
+      ]
+    },
+    {
+      "title": "fluxcd/flux2",
+      "url": "https://github.com/fluxcd/flux2",
+      "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "8,588",
+      "forks": "840",
+      "addStars": "4",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3797675?s=40&v=4",
+          "name": "stefanprodan",
+          "url": "https://github.com/stefanprodan"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10063039?s=40&v=4",
+          "name": "hiddeco",
+          "url": "https://github.com/hiddeco"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2975506?s=40&v=4",
+          "name": "matheuscscp",
+          "url": "https://github.com/matheuscscp"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/53427796?s=40&v=4",
+          "name": "fluxcdbot",
+          "url": "https://github.com/fluxcdbot"
+        }
+      ]
+    },
+    {
+      "title": "google/osv.dev",
+      "url": "https://github.com/google/osv.dev",
+      "description": "Open source vulnerability DB and triage service.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "3,122",
+      "forks": "404",
+      "addStars": "9",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25180681?s=40&v=4",
+          "name": "renovate-bot",
+          "url": "https://github.com/renovate-bot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6906046?s=40&v=4",
+          "name": "andrewpollock",
+          "url": "https://github.com/andrewpollock"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/19356069?s=40&v=4",
+          "name": "michaelkedar",
+          "url": "https://github.com/michaelkedar"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/106129829?s=40&v=4",
+          "name": "another-rex",
+          "url": "https://github.com/another-rex"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/759062?s=40&v=4",
+          "name": "oliverchang",
+          "url": "https://github.com/oliverchang"
+        }
+      ]
+    },
+    {
+      "title": "trufflesecurity/trufflehog",
+      "url": "https://github.com/trufflesecurity/trufflehog",
+      "description": "Find, verify, and analyze leaked credentials",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "29,917",
+      "forks": "2,849",
+      "addStars": "25",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/28698778?s=40&v=4",
+          "name": "lonmarsDev",
+          "url": "https://github.com/lonmarsDev"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/51393035?s=40&v=4",
+          "name": "roxanne-tampus",
+          "url": "https://github.com/roxanne-tampus"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/21311841?s=40&v=4",
+          "name": "ahrav",
+          "url": "https://github.com/ahrav"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6031416?s=40&v=4",
+          "name": "dustin-decker",
+          "url": "https://github.com/dustin-decker"
+        }
+      ]
+    },
+    {
+      "title": "rancher/rancher",
+      "url": "https://github.com/rancher/rancher",
+      "description": "Complete container management platform",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "26,119",
+      "forks": "3,249",
+      "addStars": "8",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1754002?s=40&v=4",
+          "name": "ibuildthecloud",
+          "url": "https://github.com/ibuildthecloud"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16870565?s=40&v=4",
+          "name": "kinarashah",
+          "url": "https://github.com/kinarashah"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13897607?s=40&v=4",
+          "name": "dramich",
+          "url": "https://github.com/dramich"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/33796120?s=40&v=4",
+          "name": "jakefhyde",
+          "url": "https://github.com/jakefhyde"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6218999?s=40&v=4",
+          "name": "jiaqiluo",
+          "url": "https://github.com/jiaqiluo"
+        }
+      ]
+    },
+    {
+      "title": "mostlygeek/llama-swap",
+      "url": "https://github.com/mostlygeek/llama-swap",
+      "description": "Reliable model swapping for any local AI server. Chosen by thousands of users. Batteries included. If we don't have it, you probably don't need it.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "6,421",
+      "forks": "574",
+      "addStars": "13",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/83972?s=40&v=4",
+          "name": "mostlygeek",
+          "url": "https://github.com/mostlygeek"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/240190636?s=40&v=4",
+          "name": "ryan-steed-usa",
+          "url": "https://github.com/ryan-steed-usa"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9103367?s=40&v=4",
+          "name": "cphlipot",
+          "url": "https://github.com/cphlipot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/15769039?s=40&v=4",
+          "name": "sousekd",
+          "url": "https://github.com/sousekd"
+        }
+      ]
+    },
+    {
+      "title": "margbug01/MyDouyin",
+      "url": "https://github.com/margbug01/MyDouyin",
+      "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "2,638",
+      "forks": "242",
+      "addStars": "333",
       "contributors": [],
       "source": "trendshift"
     },
@@ -628,129 +690,9 @@
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "46,341",
-      "forks": "4,443",
-      "addStars": "149",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "Downvid/downvid",
-      "url": "https://github.com/Downvid/downvid",
-      "description": "现代化的开源跨平台视频下载工具 — 一键保存全网无水印高清视频 / A modern, cross-platform open-source video downloader GUI for yt-dlp & FFmpeg",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "1,918",
-      "forks": "222",
-      "addStars": "56",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "margbug01/MyDouyin",
-      "url": "https://github.com/margbug01/MyDouyin",
-      "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "2,418",
-      "forks": "213",
-      "addStars": "120",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "glincker/levelrail",
-      "url": "https://github.com/glincker/levelrail",
-      "description": "Git push to production on your own servers. One Go binary, about 200 MB idle, with rollbacks, previews, HTTPS, databases and 570+ one-click apps built in. Apache 2.0.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "306",
-      "forks": "27",
-      "addStars": "31",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "boracomet/go-anything",
-      "url": "https://github.com/boracomet/go-anything",
-      "description": "Rewrite your app in Go, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "109",
-      "forks": "7",
-      "addStars": "30",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "golang/go",
-      "url": "https://github.com/golang/go",
-      "description": "The Go programming language",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "139,555",
-      "forks": "24,216",
-      "addStars": "39",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "Nwflower/Reims-Go",
-      "url": "https://github.com/Nwflower/Reims-Go",
-      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "2,794",
-      "forks": "233",
-      "addStars": "90",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "t8y2/motty",
-      "url": "https://github.com/t8y2/motty",
-      "description": "SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "3,489",
-      "forks": "304",
-      "addStars": "66",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "docker/compose",
-      "url": "https://github.com/docker/compose",
-      "description": "Define and run multi-container applications with Docker",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "39,319",
-      "forks": "6,824",
-      "addStars": "35",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "junegunn/fzf",
-      "url": "https://github.com/junegunn/fzf",
-      "description": ":cherry_blossom: A command-line fuzzy finder",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "84,932",
-      "forks": "6,637",
-      "addStars": "36",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "BaaRai/ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "33,567",
-      "forks": "12,123",
-      "addStars": "153",
+      "stars": "46,568",
+      "forks": "4,490",
+      "addStars": "358",
       "contributors": [],
       "source": "trendshift"
     },
@@ -760,45 +702,21 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "58,509",
+      "stars": "58,661",
       "forks": "5,133",
-      "addStars": "52",
+      "addStars": "217",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "prometheus/prometheus",
-      "url": "https://github.com/prometheus/prometheus",
-      "description": "The Prometheus monitoring system and time series database.",
+      "title": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "68,253",
-      "forks": "11,337",
-      "addStars": "32",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "avelino/awesome-go",
-      "url": "https://github.com/avelino/awesome-go",
-      "description": "A curated list of awesome Go frameworks, libraries and software",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "197,964",
-      "forks": "13,823",
-      "addStars": "52",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "DataDog/pg-proxy",
-      "url": "https://github.com/DataDog/pg-proxy",
-      "description": "Open source repository for the Datadog PostgreSQL connection pooler",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "265",
-      "forks": "8",
-      "addStars": "25",
+      "stars": "34,102",
+      "forks": "12,407",
+      "addStars": "662",
       "contributors": [],
       "source": "trendshift"
     },
@@ -808,57 +726,45 @@
       "description": "Develop desktop apps with native UI or web frontend in Go",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "7,670",
-      "forks": "531",
-      "addStars": "39",
+      "stars": "7,782",
+      "forks": "538",
+      "addStars": "142",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "Futureppo/fuck_baidunetdisk",
-      "url": "https://github.com/Futureppo/fuck_baidunetdisk",
-      "description": "去你妈的限速，百度网盘不限速下载！",
+      "title": "boracomet/go-anything",
+      "url": "https://github.com/boracomet/go-anything",
+      "description": "Rewrite your app in Go, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "1,310",
-      "forks": "323",
-      "addStars": "47",
+      "stars": "183",
+      "forks": "16",
+      "addStars": "98",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "boracomet/ohmyGO",
-      "url": "https://github.com/boracomet/ohmyGO",
-      "description": "AI coding agent skill & zero-dep CLI toolkit for Go build caching, fast iteration, strict golangci-lint, AST audit gates, and verified porting.",
+      "title": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "50",
-      "forks": "3",
-      "addStars": "18",
+      "stars": "2,958",
+      "forks": "248",
+      "addStars": "233",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "multica-ai/multica",
-      "url": "https://github.com/multica-ai/multica",
-      "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
+      "title": "Downvid/downvid",
+      "url": "https://github.com/Downvid/downvid",
+      "description": "现代化的开源跨平台视频下载工具 — 一键保存全网无水印高清视频 / A modern, cross-platform open-source video downloader GUI for yt-dlp & FFmpeg",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "59,346",
-      "forks": "8,424",
-      "addStars": "40",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "grafana/grafana",
-      "url": "https://github.com/grafana/grafana",
-      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "78,500",
-      "forks": "15,306",
-      "addStars": "24",
+      "stars": "1,952",
+      "forks": "232",
+      "addStars": "81",
       "contributors": [],
       "source": "trendshift"
     },
@@ -868,21 +774,93 @@
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "125,296",
+      "stars": "125,422",
       "forks": "8,094",
-      "addStars": "42",
+      "addStars": "176",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "QuantumNous/new-api",
-      "url": "https://github.com/QuantumNous/new-api",
-      "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
+      "title": "glincker/levelrail",
+      "url": "https://github.com/glincker/levelrail",
+      "description": "Git push to production on your own servers. One Go binary, about 200 MB idle, with rollbacks, previews, HTTPS, databases and 570+ one-click apps built in. Apache 2.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "53,101",
-      "forks": "14,232",
-      "addStars": "29",
+      "stars": "353",
+      "forks": "29",
+      "addStars": "72",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "DataDog/pg-proxy",
+      "url": "https://github.com/DataDog/pg-proxy",
+      "description": "Open source repository for the Datadog PostgreSQL connection pooler",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "321",
+      "forks": "11",
+      "addStars": "69",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "multica-ai/multica",
+      "url": "https://github.com/multica-ai/multica",
+      "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "59,436",
+      "forks": "8,424",
+      "addStars": "135",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "t8y2/motty",
+      "url": "https://github.com/t8y2/motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "3,563",
+      "forks": "309",
+      "addStars": "131",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "lazu-ai/lazu",
+      "url": "https://github.com/lazu-ai/lazu",
+      "description": "Open-source AI gateway with a built-in ledger & single-GPU video acceleration — native APIs for Claude, GPT, Gemini, H3, Veo & Seedance.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "185",
+      "forks": "5",
+      "addStars": "52",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "xpzouying/xiaohongshu-mcp",
+      "url": "https://github.com/xpzouying/xiaohongshu-mcp",
+      "description": "MCP for xiaohongshu.com",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "17,553",
+      "forks": "2,837",
+      "addStars": "51",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "syncthing/syncthing",
+      "url": "https://github.com/syncthing/syncthing",
+      "description": "Open Source Continuous File Synchronization",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "91,459",
+      "forks": "5,866",
+      "addStars": "79",
       "contributors": [],
       "source": "trendshift"
     },
@@ -892,9 +870,69 @@
       "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "38,999",
+      "stars": "39,056",
       "forks": "5,845",
-      "addStars": "31",
+      "addStars": "90",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "Futureppo/fuck_baidunetdisk",
+      "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+      "description": "去你妈的限速，百度网盘不限速下载！",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "1,375",
+      "forks": "342",
+      "addStars": "104",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "prometheus/prometheus",
+      "url": "https://github.com/prometheus/prometheus",
+      "description": "The Prometheus monitoring system and time series database.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "68,280",
+      "forks": "11,337",
+      "addStars": "55",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "strelov1/freehire",
+      "url": "https://github.com/strelov1/freehire",
+      "description": "freehire — the open-source search engine for job seekers",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "3,918",
+      "forks": "486",
+      "addStars": "39",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "vxcontrol/pentagi",
+      "url": "https://github.com/vxcontrol/pentagi",
+      "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "35,861",
+      "forks": "6,341",
+      "addStars": "74",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "laravel/go",
+      "url": "https://github.com/laravel/go",
+      "description": "Laravel Go is a full-stack web framework for ambitious applications.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "1,806",
+      "forks": "74",
+      "addStars": "99",
       "contributors": [],
       "source": "trendshift"
     }
