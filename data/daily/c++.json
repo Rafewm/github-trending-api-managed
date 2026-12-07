@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Daily Trending",
   "description": "Daily Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 12:52:42 GMT",
+  "pubDate": "Sun, 06 Dec 2026 22:37:48 GMT",
   "items": [
     {
       "title": "Niko1221/Strata",
@@ -10,8 +10,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "52,722",
-      "forks": "6,084",
+      "stars": "53,685",
+      "forks": "6,195",
       "addStars": "1,171",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "91,447",
-      "forks": "39,676",
+      "stars": "91,665",
+      "forks": "39,717",
       "addStars": "276",
       "contributors": [
         {
@@ -79,13 +79,50 @@
       ]
     },
     {
+      "title": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "3,375",
+      "forks": "607",
+      "addStars": "304",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/778141?s=40&v=4",
+          "name": "jesdga95",
+          "url": "https://github.com/jesdga95"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1180939?s=40&v=4",
+          "name": "giveen",
+          "url": "https://github.com/giveen"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/38882457?s=40&v=4",
+          "name": "xyehya",
+          "url": "https://github.com/xyehya"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/306474620?s=40&v=4",
+          "name": "florian862-art",
+          "url": "https://github.com/florian862-art"
+        }
+      ]
+    },
+    {
       "title": "ggml-org/llama.cpp",
       "url": "https://github.com/ggml-org/llama.cpp",
       "description": "LLM inference in C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "137,838",
-      "forks": "26,709",
+      "stars": "137,929",
+      "forks": "26,736",
       "addStars": "456",
       "contributors": [
         {
@@ -121,8 +158,8 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "3,371",
-      "forks": "321",
+      "stars": "3,424",
+      "forks": "327",
       "addStars": "95",
       "contributors": [
         {
@@ -158,7 +195,7 @@
       "description": "A Pokemon Gen-1 Tamagotchi for the Waveshare ESP32-S3-Touch-AMOLED-1.75 round display — open firmware + one-click web installer. Case remixed from yoyothechicken's Pokeball.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "382",
+      "stars": "383",
       "forks": "184",
       "addStars": "5",
       "contributors": [
@@ -195,7 +232,7 @@
       "description": "Audio Plugin for Audio to MIDI transcription using deep learning.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "3,631",
+      "stars": "3,644",
       "forks": "272",
       "addStars": "26",
       "contributors": [
@@ -233,7 +270,7 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "stars": "8,490",
-      "forks": "512",
+      "forks": "514",
       "addStars": "5",
       "contributors": [
         {
@@ -269,9 +306,9 @@
       "description": "Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "1,414",
-      "forks": "146",
-      "addStars": "48",
+      "stars": "1,430",
+      "forks": "147",
+      "addStars": "24",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/74499579?s=40&v=4",
@@ -301,8 +338,8 @@
       "description": "Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,621",
-      "forks": "4,765",
+      "stars": "13,623",
+      "forks": "4,768",
       "addStars": "10",
       "contributors": [
         {
@@ -338,8 +375,8 @@
       "description": "Fast and minimalist 3D viewer.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "5,160",
-      "forks": "524",
+      "stars": "5,164",
+      "forks": "523",
       "addStars": "14",
       "contributors": [
         {
@@ -370,21 +407,9 @@
       "description": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "1,749",
-      "forks": "84",
-      "addStars": "492",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "Edge0-AI/Edge0",
-      "url": "https://github.com/Edge0-AI/Edge0",
-      "description": "Device-native foundation models: 145B on a laptop, 35B on a phone. Latent MoE, SSD-streamed weights, a router that predicts loads a step ahead. Mac, iPhone, Android, Windows.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "11,276",
-      "forks": "2,372",
-      "addStars": "310",
+      "stars": "1,966",
+      "forks": "133",
+      "addStars": "688",
       "contributors": [],
       "source": "trendshift"
     },
@@ -394,21 +419,9 @@
       "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "4,018",
-      "forks": "216",
-      "addStars": "345",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "MiaM1ku/uu-enhance",
-      "url": "https://github.com/MiaM1ku/uu-enhance",
-      "description": "UU远程增强 - GameViewer 功能增强补丁",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "461",
-      "forks": "309",
-      "addStars": "116",
+      "stars": "4,377",
+      "forks": "271",
+      "addStars": "680",
       "contributors": [],
       "source": "trendshift"
     },
@@ -418,21 +431,33 @@
       "description": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 6 GB VRAM streaming, native 4–16 MP stills & decoder-free pi-H3 (Public Beta v0.3.0)",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "694",
-      "forks": "43",
-      "addStars": "143",
+      "stars": "780",
+      "forks": "91",
+      "addStars": "205",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "jesdga95/basalt",
-      "url": "https://github.com/jesdga95/basalt",
-      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "title": "Edge0-AI/Edge0",
+      "url": "https://github.com/Edge0-AI/Edge0",
+      "description": "Device-native foundation models: 145B on a laptop, 35B on a phone. Latent MoE, SSD-streamed weights, a router that predicts loads a step ahead. Mac, iPhone, Android, Windows.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "3,220",
-      "forks": "511",
-      "addStars": "163",
+      "stars": "11,294",
+      "forks": "2,453",
+      "addStars": "311",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "MiaM1ku/uu-enhance",
+      "url": "https://github.com/MiaM1ku/uu-enhance",
+      "description": "UU远程增强 - GameViewer 功能增强补丁",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "499",
+      "forks": "448",
+      "addStars": "152",
       "contributors": [],
       "source": "trendshift"
     },
@@ -442,21 +467,21 @@
       "description": "Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & content search (+ 350 KB MCP), SnapZones & Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline OCR & 1:1 translate, auto-zoom Studio recorder, Spacebar preview, gestures & <2 MB viewer.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "686",
-      "forks": "49",
-      "addStars": "119",
+      "stars": "739",
+      "forks": "60",
+      "addStars": "167",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "pgarba/kraftwerk",
-      "url": "https://github.com/pgarba/kraftwerk",
-      "description": "An MLIR-based lifter and deobfuscator for obfuscated code (x86-64, i386, AArch64, ARMv7, Android DEX, JavaScript).",
+      "title": "MiniMax-AI/MFlashKV",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "description": "",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "178",
-      "forks": "1",
-      "addStars": "69",
+      "stars": "208",
+      "forks": "0",
+      "addStars": "167",
       "contributors": [],
       "source": "trendshift"
     },
@@ -466,33 +491,9 @@
       "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "6,372",
-      "forks": "541",
-      "addStars": "72",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "satellitedown/qwengine",
-      "url": "https://github.com/satellitedown/qwengine",
-      "description": "C++20/CUDA inference engine for Qwen4-35B-A3B (NVFP4) on a single RTX 5090",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "108",
-      "forks": "3",
-      "addStars": "50",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "keklick1337/silent-hill-pc",
-      "url": "https://github.com/keklick1337/silent-hill-pc",
-      "description": "A from-scratch engine that plays Silent Hill",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "836",
-      "forks": "6",
-      "addStars": "89",
+      "stars": "6,424",
+      "forks": "551",
+      "addStars": "119",
       "contributors": [],
       "source": "trendshift"
     },
@@ -502,33 +503,9 @@
       "description": "WSA-Next: Android 15 for Windows Subsystem for Android (WSA) on Windows 11, built from AOSP with Google Play. One-click C++23 installer and updater, Bluetooth, Windows Hello as fingerprint, SIM, SMS and MMS from the PC's modem, root confirmed by Windows Hello (no Magisk), ARM64 apps via ndk_translation. Free, open source (MIT), signed releases.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "1,404",
-      "forks": "64",
-      "addStars": "103",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "CabbirdAP/Kibo",
-      "url": "https://github.com/CabbirdAP/Kibo",
-      "description": "《蓝色星原: 旅谣》开源辅助工具 by Cabbird Team",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "287",
-      "forks": "57",
-      "addStars": "51",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "kunkundi/crossdesk",
-      "url": "https://github.com/kunkundi/crossdesk",
-      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "11,950",
-      "forks": "1,353",
-      "addStars": "113",
+      "stars": "1,504",
+      "forks": "77",
+      "addStars": "192",
       "contributors": [],
       "source": "trendshift"
     },
@@ -538,9 +515,117 @@
       "description": "An SDK (Software Development Kit) for building commercial-grade, AI-native, 3GPP, and O-RAN compliant 5G/6G gNB software on NVIDIA-accelerated computing platforms.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "491",
+      "stars": "564",
       "forks": "163",
-      "addStars": "33",
+      "addStars": "93",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "pgarba/kraftwerk",
+      "url": "https://github.com/pgarba/kraftwerk",
+      "description": "An MLIR-based lifter and deobfuscator for obfuscated code (x86-64, i386, AArch64, ARMv7, Android DEX, JavaScript).",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "198",
+      "forks": "11",
+      "addStars": "86",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "kunkundi/crossdesk",
+      "url": "https://github.com/kunkundi/crossdesk",
+      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "12,050",
+      "forks": "1,353",
+      "addStars": "207",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "satellitedown/qwengine",
+      "url": "https://github.com/satellitedown/qwengine",
+      "description": "C++20/CUDA inference engine for Qwen4-35B-A3B (NVFP4) on a single RTX 5090",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "133",
+      "forks": "15",
+      "addStars": "74",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "CabbirdAP/Kibo",
+      "url": "https://github.com/CabbirdAP/Kibo",
+      "description": "《蓝色星原: 旅谣》开源辅助工具 by Cabbird Team",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "311",
+      "forks": "70",
+      "addStars": "67",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "keklick1337/silent-hill-pc",
+      "url": "https://github.com/keklick1337/silent-hill-pc",
+      "description": "A from-scratch engine that plays Silent Hill",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "866",
+      "forks": "110",
+      "addStars": "113",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "spk-c/ninfer-all-rtx4090",
+      "url": "https://github.com/spk-c/ninfer-all-rtx4090",
+      "description": "Native CUDA 13.4 LLM inference for RTX 4090 (SM89): Inkling 2, Qwen, Bonsai, DFlash2, DSpark, MTP, quantized models, OpenAI-compatible API and portable Windows binaries.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "76",
+      "forks": "3",
+      "addStars": "65",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "cutetailbud/ff-ruyijs",
+      "url": "https://github.com/cutetailbud/ff-ruyijs",
+      "description": "This is a lightweight, headless browser purpose-built for AI agents (such as Codex or Claude Code) to perform browser automation tasks; it is designed to navigate through various web protection systems, login processes, and reverse-engineering scenarios",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "1,207",
+      "forks": "399",
+      "addStars": "62",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "zeux/meshoptimizer",
+      "url": "https://github.com/zeux/meshoptimizer",
+      "description": "Mesh optimization library that makes meshes smaller and faster to render",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "9,154",
+      "forks": "962",
+      "addStars": "54",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "CabbirdAP/Cabbird",
+      "url": "https://github.com/CabbirdAP/Cabbird",
+      "description": "《蓝色星原: 旅谣》插件平台 | AzurPromilia plugin platform",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "319",
+      "forks": "87",
+      "addStars": "57",
       "contributors": [],
       "source": "trendshift"
     },
@@ -550,69 +635,9 @@
       "description": "不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "699",
-      "forks": "39",
-      "addStars": "65",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "HloongDev/Lumedesktop",
-      "url": "https://github.com/HloongDev/Lumedesktop",
-      "description": "Lume Windows 桌面美化客户端源码（AGPL-3.0）",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "412",
-      "forks": "27",
-      "addStars": "48",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "nihui/h3-ncnn-vulkan",
-      "url": "https://github.com/nihui/h3-ncnn-vulkan",
-      "description": "ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "2,158",
-      "forks": "219",
-      "addStars": "72",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "AlkaidLab/foundation-sunshine",
-      "url": "https://github.com/AlkaidLab/foundation-sunshine",
-      "description": "Sunshine fork: an enhanced sunshine, a self-hosted game streaming host for Moonlight with HDR10/HDR Vivid, virtual displays, advanced audio, optimized encoders, and a modern control panel.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "8,836",
-      "forks": "290",
-      "addStars": "45",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "SunshineStream/Sunshine",
-      "url": "https://github.com/SunshineStream/Sunshine",
-      "description": "Self-hosted game stream host for Moonlight.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "44,439",
-      "forks": "2,572",
-      "addStars": "42",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "kvmem/kvmem",
-      "url": "https://github.com/kvmem/kvmem",
-      "description": "KVMem virtualizes KV memory across inference backends to make ultra-long-context local AI accessible on limited hardware.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "1,459",
-      "forks": "135",
-      "addStars": "19",
+      "stars": "727",
+      "forks": "45",
+      "addStars": "84",
       "contributors": [],
       "source": "trendshift"
     }

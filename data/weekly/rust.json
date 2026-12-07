@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Weekly Trending",
   "description": "Weekly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 12:52:42 GMT",
+  "pubDate": "Sun, 06 Dec 2026 22:37:48 GMT",
   "items": [
     {
       "title": "magnitudedev/magnitude",
@@ -10,8 +10,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,026",
-      "forks": "750",
+      "stars": "10,570",
+      "forks": "784",
       "addStars": "639",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "35,008",
-      "forks": "3,663",
+      "stars": "35,024",
+      "forks": "3,666",
       "addStars": "580",
       "contributors": [
         {
@@ -74,13 +74,87 @@
       ]
     },
     {
+      "title": "LootJunkieAzza/NVForever",
+      "url": "https://github.com/LootJunkieAzza/NVForever",
+      "description": "NVForever Rebuilt New Vegas Game Engine in Rust",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "369",
+      "forks": "59",
+      "addStars": "136",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/236273649?s=40&v=4",
+          "name": "LootJunkieAzza",
+          "url": "https://github.com/LootJunkieAzza"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/40317809?s=40&v=4",
+          "name": "spooknik",
+          "url": "https://github.com/spooknik"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/82116368?s=40&v=4",
+          "name": "jojokengly",
+          "url": "https://github.com/jojokengly"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/270935182?s=40&v=4",
+          "name": "h9x000",
+          "url": "https://github.com/h9x000"
+        }
+      ]
+    },
+    {
+      "title": "grapedjuice/ytm-rs",
+      "url": "https://github.com/grapedjuice/ytm-rs",
+      "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "3,385",
+      "forks": "279",
+      "addStars": "1,536",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/82706397?s=40&v=4",
+          "name": "grapedjuice",
+          "url": "https://github.com/grapedjuice"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/63070779?s=40&v=4",
+          "name": "Sukooo",
+          "url": "https://github.com/Sukooo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/88944321?s=40&v=4",
+          "name": "Ninso112",
+          "url": "https://github.com/Ninso112"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/45769595?s=40&v=4",
+          "name": "Pelotrio",
+          "url": "https://github.com/Pelotrio"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/21232853?s=40&v=4",
+          "name": "Juanpalai",
+          "url": "https://github.com/Juanpalai"
+        }
+      ]
+    },
+    {
       "title": "rustdesk/rustdesk",
       "url": "https://github.com/rustdesk/rustdesk",
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "133,489",
-      "forks": "21,780",
+      "stars": "133,579",
+      "forks": "21,805",
       "addStars": "1,519",
       "contributors": [
         {
@@ -116,9 +190,9 @@
       "description": "",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,173",
-      "forks": "888",
-      "addStars": "6,944",
+      "stars": "7,313",
+      "forks": "935",
+      "addStars": "7,081",
       "contributors": [],
       "source": "trendshift"
     },
@@ -128,9 +202,21 @@
       "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,574",
-      "forks": "700",
-      "addStars": "9,834",
+      "stars": "11,074",
+      "forks": "871",
+      "addStars": "10,335",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "6,986",
+      "forks": "222",
+      "addStars": "3,747",
       "contributors": [],
       "source": "trendshift"
     },
@@ -147,50 +233,14 @@
       "source": "trendshift"
     },
     {
-      "title": "Ray-lea/Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "6,025",
-      "forks": "174",
-      "addStars": "2,807",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
       "title": "dmtrKovalenko/fframes",
       "url": "https://github.com/dmtrKovalenko/fframes",
       "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,947",
-      "forks": "165",
-      "addStars": "2,783",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "lobomfz/VIctory-xmem",
-      "url": "https://github.com/lobomfz/VIctory-xmem",
-      "description": "",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "2,235",
-      "forks": "520",
-      "addStars": "2,094",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "laravel/rust",
-      "url": "https://github.com/laravel/rust",
-      "description": "Laravel Rust is a full-stack web framework for ambitious applications.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "2,642",
-      "forks": "137",
-      "addStars": "2,254",
+      "stars": "6,052",
+      "forks": "181",
+      "addStars": "2,884",
       "contributors": [],
       "source": "trendshift"
     },
@@ -200,21 +250,33 @@
       "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "4,190",
-      "forks": "203",
-      "addStars": "2,498",
+      "stars": "4,320",
+      "forks": "220",
+      "addStars": "2,610",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "gelenmedya/rustyfiles",
-      "url": "https://github.com/gelenmedya/rustyfiles",
-      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "title": "lobomfz/VIctory-xmem",
+      "url": "https://github.com/lobomfz/VIctory-xmem",
+      "description": "",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,901",
-      "forks": "237",
-      "addStars": "2,325",
+      "stars": "2,240",
+      "forks": "546",
+      "addStars": "2,096",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "laravel/rust",
+      "url": "https://github.com/laravel/rust",
+      "description": "Laravel Rust is a full-stack web framework for ambitious applications.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "2,685",
+      "forks": "141",
+      "addStars": "2,295",
       "contributors": [],
       "source": "trendshift"
     },
@@ -224,9 +286,21 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "122,704",
+      "stars": "122,982",
       "forks": "8,130",
-      "addStars": "3,776",
+      "addStars": "4,017",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "gelenmedya/rustyfiles",
+      "url": "https://github.com/gelenmedya/rustyfiles",
+      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "4,006",
+      "forks": "257",
+      "addStars": "2,406",
       "contributors": [],
       "source": "trendshift"
     },
@@ -236,9 +310,9 @@
       "description": "Craft Anything: understand how any software works, and craft your own.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "49,338",
-      "forks": "9,750",
-      "addStars": "3,684",
+      "stars": "49,544",
+      "forks": "9,879",
+      "addStars": "3,859",
       "contributors": [],
       "source": "trendshift"
     },
@@ -248,9 +322,9 @@
       "description": "MCP Filesystem Tools",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "2,149",
-      "forks": "36",
-      "addStars": "2,140",
+      "stars": "2,477",
+      "forks": "126",
+      "addStars": "2,480",
       "contributors": [],
       "source": "trendshift"
     },
@@ -260,9 +334,9 @@
       "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "14,500",
-      "forks": "1,207",
-      "addStars": "2,974",
+      "stars": "14,662",
+      "forks": "1,255",
+      "addStars": "3,113",
       "contributors": [],
       "source": "trendshift"
     },
@@ -272,9 +346,9 @@
       "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "2,313",
-      "forks": "45",
-      "addStars": "1,362",
+      "stars": "2,408",
+      "forks": "53",
+      "addStars": "1,437",
       "contributors": [],
       "source": "trendshift"
     },
@@ -284,9 +358,9 @@
       "description": "Native desktop apps in Rust, rendered on the CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,360",
-      "forks": "61",
-      "addStars": "1,281",
+      "stars": "1,441",
+      "forks": "79",
+      "addStars": "1,360",
       "contributors": [],
       "source": "trendshift"
     },
@@ -296,9 +370,9 @@
       "description": "Darner: an emulator for Xbox Series X|S games on Windows PCs. Unofficial mirror synced hourly. Please report issues and submit PRs to the official repository.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,930",
-      "forks": "187",
-      "addStars": "1,858",
+      "stars": "1,979",
+      "forks": "247",
+      "addStars": "1,903",
       "contributors": [],
       "source": "trendshift"
     },
@@ -308,9 +382,9 @@
       "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "34,446",
+      "stars": "34,563",
       "forks": "2,729",
-      "addStars": "1,193",
+      "addStars": "1,297",
       "contributors": [],
       "source": "trendshift"
     },
@@ -320,9 +394,9 @@
       "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "21,748",
-      "forks": "1,872",
-      "addStars": "2,260",
+      "stars": "21,902",
+      "forks": "1,916",
+      "addStars": "2,389",
       "contributors": [],
       "source": "trendshift"
     },
@@ -332,9 +406,9 @@
       "description": "A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "16,309",
-      "forks": "804",
-      "addStars": "1,979",
+      "stars": "16,438",
+      "forks": "824",
+      "addStars": "2,088",
       "contributors": [],
       "source": "trendshift"
     },
@@ -344,9 +418,9 @@
       "description": "",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,098",
-      "forks": "224",
-      "addStars": "936",
+      "stars": "1,118",
+      "forks": "257",
+      "addStars": "954",
       "contributors": [],
       "source": "trendshift"
     },
@@ -356,9 +430,9 @@
       "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "25,036",
+      "stars": "25,111",
       "forks": "2,011",
-      "addStars": "2,297",
+      "addStars": "2,371",
       "contributors": [],
       "source": "trendshift"
     },
@@ -368,9 +442,21 @@
       "description": "BatteryHub - Rewritten in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,547",
-      "forks": "139",
-      "addStars": "1,074",
+      "stars": "1,578",
+      "forks": "146",
+      "addStars": "1,103",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "tarpetos/mimvox",
+      "url": "https://github.com/tarpetos/mimvox",
+      "description": "Clone your own voice on your own computer: speak any text in 60+ languages and dub videos into another language in your voice. Fully local. Early version.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "1,087",
+      "forks": "98",
+      "addStars": "920",
       "contributors": [],
       "source": "trendshift"
     },
@@ -392,21 +478,9 @@
       "description": "Durable Execution(D-EX). No Replay, Zero Dependencies. Forked from iWF of IndeedEng by the creator. ",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,098",
-      "forks": "16",
-      "addStars": "947",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "laravel/rust-framework",
-      "url": "https://github.com/laravel/rust-framework",
-      "description": "Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "1,036",
-      "forks": "222",
-      "addStars": "811",
+      "stars": "1,095",
+      "forks": "20",
+      "addStars": "944",
       "contributors": [],
       "source": "trendshift"
     }
