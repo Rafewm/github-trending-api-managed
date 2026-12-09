@@ -2,7 +2,7 @@
   "title": "GitHub Systemverilog Languages Weekly Trending",
   "description": "Weekly Trending of Systemverilog Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 08 Dec 2026 09:47:23 GMT",
+  "pubDate": "Tue, 08 Dec 2026 23:05:36 GMT",
   "items": [
     {
       "title": "verilator/verilator",
@@ -10,7 +10,7 @@
       "description": "Verilator open-source SystemVerilog simulator and lint system",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": "4,147",
+      "stars": "4,148",
       "forks": "1,045",
       "addStars": "27",
       "contributors": [
@@ -48,7 +48,7 @@
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
       "stars": "3,821",
-      "forks": "1,187",
+      "forks": "1,189",
       "addStars": "20",
       "contributors": [
         {
@@ -85,7 +85,7 @@
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
       "stars": "169",
-      "forks": "112",
+      "forks": "113",
       "addStars": "4",
       "contributors": [
         {
@@ -112,6 +112,38 @@
           "avatar": "https://avatars.githubusercontent.com/u/107714838?s=40&v=4",
           "name": "anjpar",
           "url": "https://github.com/anjpar"
+        }
+      ]
+    },
+    {
+      "title": "chipsalliance/caliptra-ss",
+      "url": "https://github.com/chipsalliance/caliptra-ss",
+      "description": "HW Design Collateral for Caliptra Subsystem, which comprises Caliptra RoT IP and additional manufacturer controls.",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": "58",
+      "forks": "70",
+      "addStars": "2",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11879229?s=40&v=4",
+          "name": "calebofearth",
+          "url": "https://github.com/calebofearth"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7507042?s=40&v=4",
+          "name": "clayton8",
+          "url": "https://github.com/clayton8"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/63821295?s=40&v=4",
+          "name": "ekarabu",
+          "url": "https://github.com/ekarabu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/142342517?s=40&v=4",
+          "name": "nileshbpat",
+          "url": "https://github.com/nileshbpat"
         }
       ]
     },
@@ -153,38 +185,6 @@
       ]
     },
     {
-      "title": "chipsalliance/caliptra-ss",
-      "url": "https://github.com/chipsalliance/caliptra-ss",
-      "description": "HW Design Collateral for Caliptra Subsystem, which comprises Caliptra RoT IP and additional manufacturer controls.",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": "58",
-      "forks": "70",
-      "addStars": "2",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11879229?s=40&v=4",
-          "name": "calebofearth",
-          "url": "https://github.com/calebofearth"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7507042?s=40&v=4",
-          "name": "clayton8",
-          "url": "https://github.com/clayton8"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/63821295?s=40&v=4",
-          "name": "ekarabu",
-          "url": "https://github.com/ekarabu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/142342517?s=40&v=4",
-          "name": "nileshbpat",
-          "url": "https://github.com/nileshbpat"
-        }
-      ]
-    },
-    {
       "title": "chipsalliance/i3c-core",
       "url": "https://github.com/chipsalliance/i3c-core",
       "description": "",
@@ -218,43 +218,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/120088471?s=40&v=4",
           "name": "mczyz-antmicro",
           "url": "https://github.com/mczyz-antmicro"
-        }
-      ]
-    },
-    {
-      "title": "openhwfoundation/cvw",
-      "url": "https://github.com/openhwfoundation/cvw",
-      "description": "CORE-V Wally is a configurable RISC-V Processor associated with RISC-V System-on-Chip Design textbook. Contains a 5-stage pipeline, support for A, B, C, D, F, M and Q extensions, and optional caches, BP, FPU, VM/MMU, AHB, RAMs, and peripherals.",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": "680",
-      "forks": "609",
-      "addStars": "5",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/74973295?s=40&v=4",
-          "name": "davidharrishmc",
-          "url": "https://github.com/davidharrishmc"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/568353?s=40&v=4",
-          "name": "rosethompson",
-          "url": "https://github.com/rosethompson"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25440394?s=40&v=4",
-          "name": "jordancarlin",
-          "url": "https://github.com/jordancarlin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/51968757?s=40&v=4",
-          "name": "BBracker",
-          "url": "https://github.com/BBracker"
         }
       ]
     },
@@ -296,82 +259,13 @@
       ]
     },
     {
-      "title": "adam-maj/tiny-gpu",
-      "url": "https://github.com/adam-maj/tiny-gpu",
-      "description": "A minimal GPU design in Verilog to learn how GPUs work from the ground up",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": "13,944",
-      "forks": "1,371",
-      "addStars": "64",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/64697628?s=40&v=4",
-          "name": "adam-maj",
-          "url": "https://github.com/adam-maj"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10238372?s=40&v=4",
-          "name": "ashaltu",
-          "url": "https://github.com/ashaltu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/22633385?s=40&v=4",
-          "name": "eltociear",
-          "url": "https://github.com/eltociear"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/38108242?s=40&v=4",
-          "name": "xianbaoqian",
-          "url": "https://github.com/xianbaoqian"
-        }
-      ]
-    },
-    {
-      "title": "chipsalliance/adams-bridge",
-      "url": "https://github.com/chipsalliance/adams-bridge",
-      "description": "Post-Quantum Cryptography IP Core (ML-DSA and ML-KEM)",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": "77",
-      "forks": "23",
-      "addStars": "3",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/108370498?s=40&v=4",
-          "name": "Nitsirks",
-          "url": "https://github.com/Nitsirks"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/102058313?s=40&v=4",
-          "name": "mojtaba-bisheh",
-          "url": "https://github.com/mojtaba-bisheh"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/63821295?s=40&v=4",
-          "name": "ekarabu",
-          "url": "https://github.com/ekarabu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/125604693?s=40&v=4",
-          "name": "upadhyayulakiran",
-          "url": "https://github.com/upadhyayulakiran"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11879229?s=40&v=4",
-          "name": "calebofearth",
-          "url": "https://github.com/calebofearth"
-        }
-      ]
-    },
-    {
       "title": "pulp-platform/axi",
       "url": "https://github.com/pulp-platform/axi",
       "description": "AXI SystemVerilog synthesizable IP modules and verification infrastructure for high-performance on-chip communication",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
       "stars": "1,781",
-      "forks": "384",
+      "forks": "385",
       "addStars": "13",
       "contributors": [
         {
@@ -398,6 +292,75 @@
           "avatar": "https://avatars.githubusercontent.com/u/57579812?s=40&v=4",
           "name": "imchenwu",
           "url": "https://github.com/imchenwu"
+        }
+      ]
+    },
+    {
+      "title": "openhwfoundation/cvw",
+      "url": "https://github.com/openhwfoundation/cvw",
+      "description": "CORE-V Wally is a configurable RISC-V Processor associated with RISC-V System-on-Chip Design textbook. Contains a 5-stage pipeline, support for A, B, C, D, F, M and Q extensions, and optional caches, BP, FPU, VM/MMU, AHB, RAMs, and peripherals.",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": "681",
+      "forks": "609",
+      "addStars": "5",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/74973295?s=40&v=4",
+          "name": "davidharrishmc",
+          "url": "https://github.com/davidharrishmc"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/568353?s=40&v=4",
+          "name": "rosethompson",
+          "url": "https://github.com/rosethompson"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25440394?s=40&v=4",
+          "name": "jordancarlin",
+          "url": "https://github.com/jordancarlin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/51968757?s=40&v=4",
+          "name": "BBracker",
+          "url": "https://github.com/BBracker"
+        }
+      ]
+    },
+    {
+      "title": "adam-maj/tiny-gpu",
+      "url": "https://github.com/adam-maj/tiny-gpu",
+      "description": "A minimal GPU design in Verilog to learn how GPUs work from the ground up",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": "13,947",
+      "forks": "1,372",
+      "addStars": "64",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/64697628?s=40&v=4",
+          "name": "adam-maj",
+          "url": "https://github.com/adam-maj"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10238372?s=40&v=4",
+          "name": "ashaltu",
+          "url": "https://github.com/ashaltu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/22633385?s=40&v=4",
+          "name": "eltociear",
+          "url": "https://github.com/eltociear"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/38108242?s=40&v=4",
+          "name": "xianbaoqian",
+          "url": "https://github.com/xianbaoqian"
         }
       ]
     },
@@ -435,6 +398,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/33124232?s=40&v=4",
           "name": "stmach",
           "url": "https://github.com/stmach"
+        }
+      ]
+    },
+    {
+      "title": "chipsalliance/adams-bridge",
+      "url": "https://github.com/chipsalliance/adams-bridge",
+      "description": "Post-Quantum Cryptography IP Core (ML-DSA and ML-KEM)",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": "77",
+      "forks": "23",
+      "addStars": "3",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/108370498?s=40&v=4",
+          "name": "Nitsirks",
+          "url": "https://github.com/Nitsirks"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/102058313?s=40&v=4",
+          "name": "mojtaba-bisheh",
+          "url": "https://github.com/mojtaba-bisheh"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/63821295?s=40&v=4",
+          "name": "ekarabu",
+          "url": "https://github.com/ekarabu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/125604693?s=40&v=4",
+          "name": "upadhyayulakiran",
+          "url": "https://github.com/upadhyayulakiran"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11879229?s=40&v=4",
+          "name": "calebofearth",
+          "url": "https://github.com/calebofearth"
         }
       ]
     }

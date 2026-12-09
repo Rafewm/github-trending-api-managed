@@ -2,7 +2,7 @@
   "title": "GitHub Hcl Languages Weekly Trending",
   "description": "Weekly Trending of Hcl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 08 Dec 2026 09:47:23 GMT",
+  "pubDate": "Tue, 08 Dec 2026 23:05:36 GMT",
   "items": [
     {
       "title": "terraform-google-modules/terraform-google-kubernetes-engine",
@@ -37,87 +37,13 @@
       ]
     },
     {
-      "title": "ministryofjustice/cloud-platform-environments",
-      "url": "https://github.com/ministryofjustice/cloud-platform-environments",
-      "description": "Environment configuration for the Cloud Platform",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": "88",
-      "forks": "39",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/105213050?s=40&v=4",
-          "name": "anthony-britton-moj",
-          "url": "https://github.com/anthony-britton-moj"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2338?s=40&v=4",
-          "name": "digitalronin",
-          "url": "https://github.com/digitalronin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/51327941?s=40&v=4",
-          "name": "simon-mitchell",
-          "url": "https://github.com/simon-mitchell"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5099053?s=40&v=4",
-          "name": "petergphillips",
-          "url": "https://github.com/petergphillips"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/51918433?s=40&v=4",
-          "name": "psoleckimoj",
-          "url": "https://github.com/psoleckimoj"
-        }
-      ]
-    },
-    {
-      "title": "terraform-aws-modules/terraform-aws-vpc",
-      "url": "https://github.com/terraform-aws-modules/terraform-aws-vpc",
-      "description": "Terraform module to create AWS VPC resources 🇺🇦",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": "3,288",
-      "forks": "4,621",
-      "addStars": "2",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/393243?s=40&v=4",
-          "name": "antonbabenko",
-          "url": "https://github.com/antonbabenko"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/32174276?s=40&v=4",
-          "name": "semantic-release-bot",
-          "url": "https://github.com/semantic-release-bot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10913471?s=40&v=4",
-          "name": "bryantbiggs",
-          "url": "https://github.com/bryantbiggs"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/33663870?s=40&v=4",
-          "name": "DrFaust92",
-          "url": "https://github.com/DrFaust92"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/28572351?s=40&v=4",
-          "name": "betajobot",
-          "url": "https://github.com/betajobot"
-        }
-      ]
-    },
-    {
       "title": "semgrep/semgrep-rules",
       "url": "https://github.com/semgrep/semgrep-rules",
       "description": "Semgrep Community Edition rules, maintained by Semgrep and the community. Free to use under the Semgrep Rules License.",
       "language": "HCL",
       "languageColor": "#844FBA",
       "stars": "1,321",
-      "forks": "642",
+      "forks": "643",
       "addStars": "8",
       "contributors": [
         {
@@ -148,12 +74,49 @@
       ]
     },
     {
+      "title": "terraform-aws-modules/terraform-aws-vpc",
+      "url": "https://github.com/terraform-aws-modules/terraform-aws-vpc",
+      "description": "Terraform module to create AWS VPC resources 🇺🇦",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": "3,288",
+      "forks": "4,620",
+      "addStars": "2",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/393243?s=40&v=4",
+          "name": "antonbabenko",
+          "url": "https://github.com/antonbabenko"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/32174276?s=40&v=4",
+          "name": "semantic-release-bot",
+          "url": "https://github.com/semantic-release-bot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10913471?s=40&v=4",
+          "name": "bryantbiggs",
+          "url": "https://github.com/bryantbiggs"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/33663870?s=40&v=4",
+          "name": "DrFaust92",
+          "url": "https://github.com/DrFaust92"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/28572351?s=40&v=4",
+          "name": "betajobot",
+          "url": "https://github.com/betajobot"
+        }
+      ]
+    },
+    {
       "title": "terraform-aws-modules/terraform-aws-eks",
       "url": "https://github.com/terraform-aws-modules/terraform-aws-eks",
       "description": "Terraform module to create Amazon Elastic Kubernetes (EKS) resources 🇺🇦",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": "5,019",
+      "stars": "5,020",
       "forks": "4,417",
       "addStars": "3",
       "contributors": [
@@ -222,19 +185,24 @@
       ]
     },
     {
-      "title": "bridgecrewio/checkov-action",
-      "url": "https://github.com/bridgecrewio/checkov-action",
-      "description": "This GitHub Action runs Checkov against infrastructure-as-code, open source packages, container images, and CI/CD configurations to identify misconfigurations, vulnerabilities, and license compliance issues.",
+      "title": "cloudposse/terraform-aws-iam-s3-user",
+      "url": "https://github.com/cloudposse/terraform-aws-iam-s3-user",
+      "description": "Terraform module to provision a basic IAM user with permissions to access S3 resources, e.g. to give the user read/write/delete access to the objects in an S3 bucket",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": "321",
-      "forks": "116",
+      "stars": "58",
+      "forks": "42",
       "addStars": "0",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/16308767?s=40&v=4",
-          "name": "nimrodkor",
-          "url": "https://github.com/nimrodkor"
+          "avatar": "https://avatars.githubusercontent.com/u/11232728?s=40&v=4",
+          "name": "cloudpossebot",
+          "url": "https://github.com/cloudpossebot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/52489?s=40&v=4",
+          "name": "osterman",
+          "url": "https://github.com/osterman"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&v=4",
@@ -242,19 +210,9 @@
           "url": "https://github.com/actions-user"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/12831217?s=40&v=4",
-          "name": "Saarett",
-          "url": "https://github.com/Saarett"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6033501?s=40&v=4",
-          "name": "schosterbarak",
-          "url": "https://github.com/schosterbarak"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/33207684?s=40&v=4",
-          "name": "gruebel",
-          "url": "https://github.com/gruebel"
+          "avatar": "https://avatars.githubusercontent.com/u/58130806?s=40&v=4",
+          "name": "actions-bot",
+          "url": "https://github.com/actions-bot"
         }
       ]
     },
@@ -296,24 +254,19 @@
       ]
     },
     {
-      "title": "cloudposse/terraform-aws-iam-s3-user",
-      "url": "https://github.com/cloudposse/terraform-aws-iam-s3-user",
-      "description": "Terraform module to provision a basic IAM user with permissions to access S3 resources, e.g. to give the user read/write/delete access to the objects in an S3 bucket",
+      "title": "bridgecrewio/checkov-action",
+      "url": "https://github.com/bridgecrewio/checkov-action",
+      "description": "This GitHub Action runs Checkov against infrastructure-as-code, open source packages, container images, and CI/CD configurations to identify misconfigurations, vulnerabilities, and license compliance issues.",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": "58",
-      "forks": "42",
+      "stars": "321",
+      "forks": "116",
       "addStars": "0",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/11232728?s=40&v=4",
-          "name": "cloudpossebot",
-          "url": "https://github.com/cloudpossebot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/52489?s=40&v=4",
-          "name": "osterman",
-          "url": "https://github.com/osterman"
+          "avatar": "https://avatars.githubusercontent.com/u/16308767?s=40&v=4",
+          "name": "nimrodkor",
+          "url": "https://github.com/nimrodkor"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&v=4",
@@ -321,9 +274,19 @@
           "url": "https://github.com/actions-user"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/58130806?s=40&v=4",
-          "name": "actions-bot",
-          "url": "https://github.com/actions-bot"
+          "avatar": "https://avatars.githubusercontent.com/u/12831217?s=40&v=4",
+          "name": "Saarett",
+          "url": "https://github.com/Saarett"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6033501?s=40&v=4",
+          "name": "schosterbarak",
+          "url": "https://github.com/schosterbarak"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/33207684?s=40&v=4",
+          "name": "gruebel",
+          "url": "https://github.com/gruebel"
         }
       ]
     }
