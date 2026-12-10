@@ -3,7 +3,7 @@
     <title>GitHub Php Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Php Languages in GitHub</description>
-    <pubDate>Thu, 10 Dec 2026 02:23:02 GMT</pubDate>
+    <pubDate>Thu, 10 Dec 2026 19:13:37 GMT</pubDate>
     <item>
       <title>laravel/framework</title>
       <link>https://github.com/laravel/framework</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/laravel/framework</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>35,411</stars>
+      <stars>35,415</stars>
       <forks>12,201</forks>
       <addStars>472</addStars>
       <contributors>
@@ -49,8 +49,8 @@
       <guid>https://github.com/nextcloud/server</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>37,774</stars>
-      <forks>5,464</forks>
+      <stars>37,782</stars>
+      <forks>5,466</forks>
       <addStars>412</addStars>
       <contributors>
         <contributor>
@@ -87,8 +87,8 @@
       <guid>https://github.com/coollabsio/coolify</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>68,113</stars>
-      <forks>6,263</forks>
+      <stars>68,142</stars>
+      <forks>6,264</forks>
       <addStars>2,417</addStars>
       <contributors>
         <contributor>
@@ -153,7 +153,7 @@
       <guid>https://github.com/glpi-project/glpi</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>6,727</stars>
+      <stars>6,731</stars>
       <forks>1,937</forks>
       <addStars>171</addStars>
       <contributors>
@@ -185,52 +185,14 @@
       </contributors>
     </item>
     <item>
-      <title>symfony/symfony</title>
-      <link>https://github.com/symfony/symfony</link>
-      <description>The Symfony PHP framework</description>
-      <guid>https://github.com/symfony/symfony</guid>
-      <language>PHP</language>
-      <languageColor>#4F5D95</languageColor>
-      <stars>31,534</stars>
-      <forks>10,025</forks>
-      <addStars>204</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/47313?s=40&amp;v=4</avatar>
-          <name>fabpot</name>
-          <url>https://github.com/fabpot</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/243674?s=40&amp;v=4</avatar>
-          <name>nicolas-grekas</name>
-          <url>https://github.com/nicolas-grekas</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1957048?s=40&amp;v=4</avatar>
-          <name>xabbuh</name>
-          <url>https://github.com/xabbuh</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1506493?s=40&amp;v=4</avatar>
-          <name>derrabus</name>
-          <url>https://github.com/derrabus</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/7502063?s=40&amp;v=4</avatar>
-          <name>chalasr</name>
-          <url>https://github.com/chalasr</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>MISP/MISP</title>
       <link>https://github.com/MISP/MISP</link>
       <description>MISP (core software) - Open Source Threat Intelligence and Sharing Platform</description>
       <guid>https://github.com/MISP/MISP</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>6,759</stars>
-      <forks>1,702</forks>
+      <stars>6,766</stars>
+      <forks>1,703</forks>
       <addStars>111</addStars>
       <contributors>
         <contributor>
@@ -261,14 +223,52 @@
       </contributors>
     </item>
     <item>
+      <title>symfony/symfony</title>
+      <link>https://github.com/symfony/symfony</link>
+      <description>The Symfony PHP framework</description>
+      <guid>https://github.com/symfony/symfony</guid>
+      <language>PHP</language>
+      <languageColor>#4F5D95</languageColor>
+      <stars>31,534</stars>
+      <forks>10,024</forks>
+      <addStars>204</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/47313?s=40&amp;v=4</avatar>
+          <name>fabpot</name>
+          <url>https://github.com/fabpot</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/243674?s=40&amp;v=4</avatar>
+          <name>nicolas-grekas</name>
+          <url>https://github.com/nicolas-grekas</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1957048?s=40&amp;v=4</avatar>
+          <name>xabbuh</name>
+          <url>https://github.com/xabbuh</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1506493?s=40&amp;v=4</avatar>
+          <name>derrabus</name>
+          <url>https://github.com/derrabus</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7502063?s=40&amp;v=4</avatar>
+          <name>chalasr</name>
+          <url>https://github.com/chalasr</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>vimeo/psalm</title>
       <link>https://github.com/vimeo/psalm</link>
       <description>A PHP static analysis tool for finding errors and security vulnerabilities in PHP applications</description>
       <guid>https://github.com/vimeo/psalm</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>5,945</stars>
-      <forks>769</forks>
+      <stars>5,946</stars>
+      <forks>770</forks>
       <addStars>35</addStars>
       <contributors>
         <contributor>
@@ -305,7 +305,7 @@
       <guid>https://github.com/espocrm/espocrm</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>3,716</stars>
+      <stars>3,717</stars>
       <forks>1,078</forks>
       <addStars>169</addStars>
       <contributors>
@@ -338,8 +338,8 @@
       <guid>https://github.com/filamentphp/filament</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>32,690</stars>
-      <forks>4,270</forks>
+      <stars>32,697</stars>
+      <forks>4,269</forks>
       <addStars>288</addStars>
       <contributors>
         <contributor>
@@ -370,52 +370,14 @@
       </contributors>
     </item>
     <item>
-      <title>roundcube/roundcubemail</title>
-      <link>https://github.com/roundcube/roundcubemail</link>
-      <description>The Roundcube Webmail suite</description>
-      <guid>https://github.com/roundcube/roundcubemail</guid>
-      <language>PHP</language>
-      <languageColor>#4F5D95</languageColor>
-      <stars>7,329</stars>
-      <forks>1,831</forks>
-      <addStars>72</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/546788?s=40&amp;v=4</avatar>
-          <name>alecpl</name>
-          <url>https://github.com/alecpl</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1577511?s=40&amp;v=4</avatar>
-          <name>thomascube</name>
-          <url>https://github.com/thomascube</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/88682?s=40&amp;v=4</avatar>
-          <name>johndoh</name>
-          <url>https://github.com/johndoh</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1578973?s=40&amp;v=4</avatar>
-          <name>yllar</name>
-          <url>https://github.com/yllar</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/27003?s=40&amp;v=4</avatar>
-          <name>till</name>
-          <url>https://github.com/till</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>mautic/mautic</title>
       <link>https://github.com/mautic/mautic</link>
       <description>Mautic: Open Source Marketing Automation Software.</description>
       <guid>https://github.com/mautic/mautic</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>11,199</stars>
-      <forks>3,598</forks>
+      <stars>11,209</stars>
+      <forks>3,602</forks>
       <addStars>251</addStars>
       <contributors>
         <contributor>
@@ -446,14 +408,128 @@
       </contributors>
     </item>
     <item>
+      <title>jez500/pricebuddy</title>
+      <link>https://github.com/jez500/pricebuddy</link>
+      <description>A self hostable app that tracks prices and sends you notifications when prices match your preferences</description>
+      <guid>https://github.com/jez500/pricebuddy</guid>
+      <language>PHP</language>
+      <languageColor>#4F5D95</languageColor>
+      <stars>1,812</stars>
+      <forks>131</forks>
+      <addStars>323</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/782823?s=40&amp;v=4</avatar>
+          <name>jez500</name>
+          <url>https://github.com/jez500</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/70891?s=40&amp;v=4</avatar>
+          <name>gheydon</name>
+          <url>https://github.com/gheydon</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/13939613?s=40&amp;v=4</avatar>
+          <name>brianpooe</name>
+          <url>https://github.com/brianpooe</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/36706555?s=40&amp;v=4</avatar>
+          <name>KindOfNerdy</name>
+          <url>https://github.com/KindOfNerdy</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>lizhipay/acg-faka</title>
+      <link>https://github.com/lizhipay/acg-faka</link>
+      <description>个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡</description>
+      <guid>https://github.com/lizhipay/acg-faka</guid>
+      <language>PHP</language>
+      <languageColor>#4F5D95</languageColor>
+      <stars>6,059</stars>
+      <forks>1,172</forks>
+      <addStars>176</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/68234346?s=40&amp;v=4</avatar>
+          <name>lizhipay</name>
+          <url>https://github.com/lizhipay</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/188125299?s=40&amp;v=4</avatar>
+          <name>xiamuceer-j</name>
+          <url>https://github.com/xiamuceer-j</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/301352434?s=40&amp;v=4</avatar>
+          <name>Alear030</name>
+          <url>https://github.com/Alear030</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/23120372?s=40&amp;v=4</avatar>
+          <name>cugxuan</name>
+          <url>https://github.com/cugxuan</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>grokability/snipe-it</title>
+      <link>https://github.com/grokability/snipe-it</link>
+      <description>A free open source IT asset/license management system</description>
+      <guid>https://github.com/grokability/snipe-it</guid>
+      <language>PHP</language>
+      <languageColor>#4F5D95</languageColor>
+      <stars>15,363</stars>
+      <forks>4,116</forks>
+      <addStars>224</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/197404?s=40&amp;v=4</avatar>
+          <name>snipe</name>
+          <url>https://github.com/snipe</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1141514?s=40&amp;v=4</avatar>
+          <name>marcusmoore</name>
+          <url>https://github.com/marcusmoore</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/47435081?s=40&amp;v=4</avatar>
+          <name>Godmartinz</name>
+          <url>https://github.com/Godmartinz</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/36335?s=40&amp;v=4</avatar>
+          <name>uberbrady</name>
+          <url>https://github.com/uberbrady</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7305753?s=40&amp;v=4</avatar>
+          <name>spencerrlongg</name>
+          <url>https://github.com/spencerrlongg</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>Dolibarr/dolibarr</title>
       <link>https://github.com/Dolibarr/dolibarr</link>
       <description>Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP) designed for businesses of any sizes, foundations and freelancers.</description>
       <guid>https://github.com/Dolibarr/dolibarr</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>7,952</stars>
-      <forks>3,658</forks>
+      <stars>7,954</stars>
+      <forks>3,657</forks>
       <addStars>120</addStars>
       <contributors>
         <contributor>
@@ -490,8 +566,8 @@
       <guid>https://github.com/cedar2025/Xboard</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>4,947</stars>
-      <forks>1,401</forks>
+      <stars>4,949</stars>
+      <forks>1,400</forks>
       <addStars>115</addStars>
       <contributors>
         <contributor>
@@ -522,40 +598,40 @@
       </contributors>
     </item>
     <item>
-      <title>grokability/snipe-it</title>
-      <link>https://github.com/grokability/snipe-it</link>
-      <description>A free open source IT asset/license management system</description>
-      <guid>https://github.com/grokability/snipe-it</guid>
+      <title>monicahq/monica</title>
+      <link>https://github.com/monicahq/monica</link>
+      <description>Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.</description>
+      <guid>https://github.com/monicahq/monica</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>15,354</stars>
-      <forks>4,113</forks>
-      <addStars>224</addStars>
+      <stars>25,998</stars>
+      <forks>2,652</forks>
+      <addStars>290</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/197404?s=40&amp;v=4</avatar>
-          <name>snipe</name>
-          <url>https://github.com/snipe</url>
+          <avatar>https://avatars.githubusercontent.com/u/61099?s=40&amp;v=4</avatar>
+          <name>djaiss</name>
+          <url>https://github.com/djaiss</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1141514?s=40&amp;v=4</avatar>
-          <name>marcusmoore</name>
-          <url>https://github.com/marcusmoore</url>
+          <avatar>https://avatars.githubusercontent.com/u/25419741?s=40&amp;v=4</avatar>
+          <name>asbiin</name>
+          <url>https://github.com/asbiin</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/47435081?s=40&amp;v=4</avatar>
-          <name>Godmartinz</name>
-          <url>https://github.com/Godmartinz</url>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/36335?s=40&amp;v=4</avatar>
-          <name>uberbrady</name>
-          <url>https://github.com/uberbrady</url>
+          <avatar>https://avatars.githubusercontent.com/u/26697790?s=40&amp;v=4</avatar>
+          <name>RamceI</name>
+          <url>https://github.com/RamceI</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/7305753?s=40&amp;v=4</avatar>
-          <name>spencerrlongg</name>
-          <url>https://github.com/spencerrlongg</url>
+          <avatar>https://avatars.githubusercontent.com/u/77952740?s=40&amp;v=4</avatar>
+          <name>sanketpatel32</name>
+          <url>https://github.com/sanketpatel32</url>
         </contributor>
       </contributors>
     </item>
@@ -566,8 +642,8 @@
       <guid>https://github.com/aureuserp/aureuserp</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>12,398</stars>
-      <forks>650</forks>
+      <stars>12,406</stars>
+      <forks>652</forks>
       <addStars>240</addStars>
       <contributors>
         <contributor>
@@ -598,40 +674,40 @@
       </contributors>
     </item>
     <item>
-      <title>phpmyadmin/phpmyadmin</title>
-      <link>https://github.com/phpmyadmin/phpmyadmin</link>
-      <description>A web interface for MySQL and MariaDB</description>
-      <guid>https://github.com/phpmyadmin/phpmyadmin</guid>
+      <title>opnsense/core</title>
+      <link>https://github.com/opnsense/core</link>
+      <description>OPNsense GUI, API and systems backend</description>
+      <guid>https://github.com/opnsense/core</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>7,989</stars>
-      <forks>3,636</forks>
-      <addStars>35</addStars>
+      <stars>4,892</stars>
+      <forks>1,053</forks>
+      <addStars>104</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/212189?s=40&amp;v=4</avatar>
-          <name>nijel</name>
-          <url>https://github.com/nijel</url>
+          <avatar>https://avatars.githubusercontent.com/u/1915288?s=40&amp;v=4</avatar>
+          <name>fichtner</name>
+          <url>https://github.com/fichtner</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/120970?s=40&amp;v=4</avatar>
-          <name>MauricioFauth</name>
-          <url>https://github.com/MauricioFauth</url>
+          <avatar>https://avatars.githubusercontent.com/u/9783985?s=40&amp;v=4</avatar>
+          <name>AdSchellevis</name>
+          <url>https://github.com/AdSchellevis</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1410004?s=40&amp;v=4</avatar>
-          <name>madhuracj</name>
-          <url>https://github.com/madhuracj</url>
+          <avatar>https://avatars.githubusercontent.com/u/33954429?s=40&amp;v=4</avatar>
+          <name>swhite2</name>
+          <url>https://github.com/swhite2</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/7784660?s=40&amp;v=4</avatar>
-          <name>williamdes</name>
-          <url>https://github.com/williamdes</url>
+          <avatar>https://avatars.githubusercontent.com/u/79600909?s=40&amp;v=4</avatar>
+          <name>Monviech</name>
+          <url>https://github.com/Monviech</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1607653?s=40&amp;v=4</avatar>
-          <name>weblate</name>
-          <url>https://github.com/weblate</url>
+          <avatar>https://avatars.githubusercontent.com/u/9606698?s=40&amp;v=4</avatar>
+          <name>jschellevis</name>
+          <url>https://github.com/jschellevis</url>
         </contributor>
       </contributors>
     </item>
@@ -643,7 +719,7 @@
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
       <stars>5,683</stars>
-      <forks>3,170</forks>
+      <forks>3,174</forks>
       <addStars>103</addStars>
       <contributors>
         <contributor>
@@ -669,52 +745,14 @@
       </contributors>
     </item>
     <item>
-      <title>mailcow/mailcow-dockerized</title>
-      <link>https://github.com/mailcow/mailcow-dockerized</link>
-      <description>mailcow: dockerized - 🐮 + 🐋 = 💕</description>
-      <guid>https://github.com/mailcow/mailcow-dockerized</guid>
-      <language>PHP</language>
-      <languageColor>#4F5D95</languageColor>
-      <stars>13,924</stars>
-      <forks>1,891</forks>
-      <addStars>182</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2972950?s=40&amp;v=4</avatar>
-          <name>andryyy</name>
-          <url>https://github.com/andryyy</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/75116288?s=40&amp;v=4</avatar>
-          <name>FreddleSpl0it</name>
-          <url>https://github.com/FreddleSpl0it</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/62480600?s=40&amp;v=4</avatar>
-          <name>DerLinkman</name>
-          <url>https://github.com/DerLinkman</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/91863860?s=40&amp;v=4</avatar>
-          <name>milkmaker</name>
-          <url>https://github.com/milkmaker</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3279213?s=40&amp;v=4</avatar>
-          <name>MAGICCC</name>
-          <url>https://github.com/MAGICCC</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>ChurchCRM/CRM</title>
       <link>https://github.com/ChurchCRM/CRM</link>
       <description>Free, open-source church management software for people, families, groups, events, attendance, giving, volunteers, and more. No subscription. Your data is yours.</description>
       <guid>https://github.com/ChurchCRM/CRM</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>1,014</stars>
-      <forks>646</forks>
+      <stars>1,015</stars>
+      <forks>651</forks>
       <addStars>28</addStars>
       <contributors>
         <contributor>
@@ -746,9 +784,9 @@
       <guid>https://github.com/freedns-my/freedns</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>1,143</stars>
+      <stars>1,290</stars>
       <forks>25</forks>
-      <addStars>735</addStars>
+      <addStars>879</addStars>
       <contributors/>
     </item>
     <item>
@@ -758,9 +796,9 @@
       <guid>https://github.com/madong-code/workflow-engine</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>437</stars>
+      <stars>439</stars>
       <forks>36</forks>
-      <addStars>280</addStars>
+      <addStars>281</addStars>
       <contributors/>
     </item>
     <item>
@@ -770,9 +808,9 @@
       <guid>https://github.com/Bubka/2FAuth</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>4,339</stars>
-      <forks>334</forks>
-      <addStars>91</addStars>
+      <stars>4,396</stars>
+      <forks>339</forks>
+      <addStars>149</addStars>
       <contributors/>
     </item>
     <item>
@@ -782,9 +820,9 @@
       <guid>https://github.com/danielmiessler/SecLists</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>75,221</stars>
-      <forks>25,216</forks>
-      <addStars>164</addStars>
+      <stars>75,244</stars>
+      <forks>25,217</forks>
+      <addStars>186</addStars>
       <contributors/>
     </item>
     <item>
@@ -794,33 +832,9 @@
       <guid>https://github.com/unopim/unopim</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>11,219</stars>
+      <stars>11,229</stars>
       <forks>216</forks>
-      <addStars>81</addStars>
-      <contributors/>
-    </item>
-    <item>
-      <title>monicahq/monica</title>
-      <link>https://github.com/monicahq/monica</link>
-      <description>Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.</description>
-      <guid>https://github.com/monicahq/monica</guid>
-      <language>PHP</language>
-      <languageColor>#4F5D95</languageColor>
-      <stars>25,981</stars>
-      <forks>2,714</forks>
-      <addStars>107</addStars>
-      <contributors/>
-    </item>
-    <item>
-      <title>jez500/pricebuddy</title>
-      <link>https://github.com/jez500/pricebuddy</link>
-      <description>A self hostable app that tracks prices and sends you notifications when prices match your preferences</description>
-      <guid>https://github.com/jez500/pricebuddy</guid>
-      <language>PHP</language>
-      <languageColor>#4F5D95</languageColor>
-      <stars>1,810</stars>
-      <forks>137</forks>
-      <addStars>100</addStars>
+      <addStars>91</addStars>
       <contributors/>
     </item>
     <item>
@@ -830,21 +844,9 @@
       <guid>https://github.com/boundwize/structarmed</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>158</stars>
-      <forks>9</forks>
-      <addStars>57</addStars>
-      <contributors/>
-    </item>
-    <item>
-      <title>hassanrazadev/LaravelInventoryWithPOS</title>
-      <link>https://github.com/hassanrazadev/LaravelInventoryWithPOS</link>
-      <description>Inventory Management System With POS in Laravel</description>
-      <guid>https://github.com/hassanrazadev/LaravelInventoryWithPOS</guid>
-      <language>PHP</language>
-      <languageColor>#4F5D95</languageColor>
-      <stars>166</stars>
-      <forks>33</forks>
-      <addStars>33</addStars>
+      <stars>163</stars>
+      <forks>10</forks>
+      <addStars>61</addStars>
       <contributors/>
     </item>
     <item>
@@ -854,93 +856,21 @@
       <guid>https://github.com/Qloapps/QloApps</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>14,596</stars>
-      <forks>852</forks>
-      <addStars>67</addStars>
+      <stars>14,604</stars>
+      <forks>853</forks>
+      <addStars>75</addStars>
       <contributors/>
     </item>
     <item>
-      <title>firefly-iii/firefly-iii</title>
-      <link>https://github.com/firefly-iii/firefly-iii</link>
-      <description>Firefly III: a personal finances manager</description>
-      <guid>https://github.com/firefly-iii/firefly-iii</guid>
+      <title>hassanrazadev/LaravelInventoryWithPOS</title>
+      <link>https://github.com/hassanrazadev/LaravelInventoryWithPOS</link>
+      <description>Inventory Management System With POS in Laravel</description>
+      <guid>https://github.com/hassanrazadev/LaravelInventoryWithPOS</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>25,457</stars>
-      <forks>2,573</forks>
-      <addStars>80</addStars>
-      <contributors/>
-    </item>
-    <item>
-      <title>krayin/laravel-crm</title>
-      <link>https://github.com/krayin/laravel-crm</link>
-      <description>Krayin CRM is Free &amp; Open Source CRM Built with Laravel for Customer, Lead, and Sales Management.</description>
-      <guid>https://github.com/krayin/laravel-crm</guid>
-      <language>PHP</language>
-      <languageColor>#4F5D95</languageColor>
-      <stars>24,310</stars>
-      <forks>1,797</forks>
-      <addStars>73</addStars>
-      <contributors/>
-    </item>
-    <item>
-      <title>bagisto/bagisto</title>
-      <link>https://github.com/bagisto/bagisto</link>
-      <description>Open Source eCommerce &amp; Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs</description>
-      <guid>https://github.com/bagisto/bagisto</guid>
-      <language>PHP</language>
-      <languageColor>#4F5D95</languageColor>
-      <stars>28,507</stars>
-      <forks>3,556</forks>
-      <addStars>69</addStars>
-      <contributors/>
-    </item>
-    <item>
-      <title>bootgly/bootgly</title>
-      <link>https://github.com/bootgly/bootgly</link>
-      <description>Base PHP Framework for Multi Projects</description>
-      <guid>https://github.com/bootgly/bootgly</guid>
-      <language>PHP</language>
-      <languageColor>#4F5D95</languageColor>
-      <stars>290</stars>
-      <forks>5</forks>
-      <addStars>28</addStars>
-      <contributors/>
-    </item>
-    <item>
-      <title>laravel/converse</title>
-      <link>https://github.com/laravel/converse</link>
-      <description>Laravel Converse provides a unified API for building chat applications with first-class support for Laravel AI agents.</description>
-      <guid>https://github.com/laravel/converse</guid>
-      <language>PHP</language>
-      <languageColor>#4F5D95</languageColor>
-      <stars>126</stars>
-      <forks>5</forks>
-      <addStars>25</addStars>
-      <contributors/>
-    </item>
-    <item>
-      <title>JawherKl/design-patterns-in-multiple-languages</title>
-      <link>https://github.com/JawherKl/design-patterns-in-multiple-languages</link>
-      <description>In this project, I will provide examples of all major design patterns and demonstrate how they are implemented in PHP, Go, Js and Java.</description>
-      <guid>https://github.com/JawherKl/design-patterns-in-multiple-languages</guid>
-      <language>PHP</language>
-      <languageColor>#4F5D95</languageColor>
-      <stars>104</stars>
-      <forks>20</forks>
-      <addStars>28</addStars>
-      <contributors/>
-    </item>
-    <item>
-      <title>lizhipay/acg-faka</title>
-      <link>https://github.com/lizhipay/acg-faka</link>
-      <description>个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡</description>
-      <guid>https://github.com/lizhipay/acg-faka</guid>
-      <language>PHP</language>
-      <languageColor>#4F5D95</languageColor>
-      <stars>6,050</stars>
-      <forks>1,220</forks>
-      <addStars>63</addStars>
+      <stars>169</stars>
+      <forks>33</forks>
+      <addStars>36</addStars>
       <contributors/>
     </item>
     <item>
@@ -950,9 +880,81 @@
       <guid>https://github.com/madong-code/madong-admin-saas</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>1,177</stars>
+      <stars>1,202</stars>
       <forks>154</forks>
-      <addStars>71</addStars>
+      <addStars>101</addStars>
+      <contributors/>
+    </item>
+    <item>
+      <title>bagisto/bagisto</title>
+      <link>https://github.com/bagisto/bagisto</link>
+      <description>Open Source eCommerce &amp; Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs</description>
+      <guid>https://github.com/bagisto/bagisto</guid>
+      <language>PHP</language>
+      <languageColor>#4F5D95</languageColor>
+      <stars>28,520</stars>
+      <forks>3,558</forks>
+      <addStars>83</addStars>
+      <contributors/>
+    </item>
+    <item>
+      <title>krayin/laravel-crm</title>
+      <link>https://github.com/krayin/laravel-crm</link>
+      <description>Krayin CRM is Free &amp; Open Source CRM Built with Laravel for Customer, Lead, and Sales Management.</description>
+      <guid>https://github.com/krayin/laravel-crm</guid>
+      <language>PHP</language>
+      <languageColor>#4F5D95</languageColor>
+      <stars>24,322</stars>
+      <forks>1,797</forks>
+      <addStars>86</addStars>
+      <contributors/>
+    </item>
+    <item>
+      <title>firefly-iii/firefly-iii</title>
+      <link>https://github.com/firefly-iii/firefly-iii</link>
+      <description>Firefly III: a personal finances manager</description>
+      <guid>https://github.com/firefly-iii/firefly-iii</guid>
+      <language>PHP</language>
+      <languageColor>#4F5D95</languageColor>
+      <stars>25,462</stars>
+      <forks>2,575</forks>
+      <addStars>83</addStars>
+      <contributors/>
+    </item>
+    <item>
+      <title>bootgly/bootgly</title>
+      <link>https://github.com/bootgly/bootgly</link>
+      <description>Base PHP Framework for Multi Projects</description>
+      <guid>https://github.com/bootgly/bootgly</guid>
+      <language>PHP</language>
+      <languageColor>#4F5D95</languageColor>
+      <stars>293</stars>
+      <forks>5</forks>
+      <addStars>31</addStars>
+      <contributors/>
+    </item>
+    <item>
+      <title>JawherKl/design-patterns-in-multiple-languages</title>
+      <link>https://github.com/JawherKl/design-patterns-in-multiple-languages</link>
+      <description>In this project, I will provide examples of all major design patterns and demonstrate how they are implemented in PHP, Go, Js and Java.</description>
+      <guid>https://github.com/JawherKl/design-patterns-in-multiple-languages</guid>
+      <language>PHP</language>
+      <languageColor>#4F5D95</languageColor>
+      <stars>109</stars>
+      <forks>20</forks>
+      <addStars>33</addStars>
+      <contributors/>
+    </item>
+    <item>
+      <title>laravel/converse</title>
+      <link>https://github.com/laravel/converse</link>
+      <description>Laravel Converse provides a unified API for building chat applications with first-class support for Laravel AI agents.</description>
+      <guid>https://github.com/laravel/converse</guid>
+      <language>PHP</language>
+      <languageColor>#4F5D95</languageColor>
+      <stars>128</stars>
+      <forks>5</forks>
+      <addStars>27</addStars>
       <contributors/>
     </item>
   </channel>
