@@ -2,7 +2,7 @@
   "title": "GitHub Solidity Languages Monthly Trending",
   "description": "Monthly Trending of Solidity Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 09:58:49 GMT",
+  "pubDate": "Sat, 12 Dec 2026 05:04:49 GMT",
   "items": [
     {
       "title": "OpenZeppelin/openzeppelin-contracts",
@@ -10,9 +10,9 @@
       "description": "OpenZeppelin Contracts is a library for secure smart contract development.",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": "27,387",
-      "forks": "12,432",
-      "addStars": "71",
+      "stars": "27,389",
+      "forks": "12,433",
+      "addStars": "75",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/481465?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "ERC4626 Property Tests",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": "226",
+      "stars": "227",
       "forks": "47",
-      "addStars": "2",
+      "addStars": "3",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5491770?s=40&v=4",
@@ -133,13 +133,50 @@
       ]
     },
     {
+      "title": "ethereum/ERCs",
+      "url": "https://github.com/ethereum/ERCs",
+      "description": "The Ethereum Request for Comment repository",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": "783",
+      "forks": "1,140",
+      "addStars": "13",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/45835846?s=40&v=4",
+          "name": "Pandapip1",
+          "url": "https://github.com/Pandapip1"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/57262657?s=40&v=4",
+          "name": "SamWilsn",
+          "url": "https://github.com/SamWilsn"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/14004106?s=40&v=4",
+          "name": "lightclient",
+          "url": "https://github.com/lightclient"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/85952233?s=40&v=4",
+          "name": "eth-bot",
+          "url": "https://github.com/eth-bot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/158211?s=40&v=4",
+          "name": "wanderer",
+          "url": "https://github.com/wanderer"
+        }
+      ]
+    },
+    {
       "title": "Vectorized/solady",
       "url": "https://github.com/Vectorized/solady",
       "description": "Optimized Solidity snippets.",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": "3,401",
-      "forks": "507",
+      "stars": "3,402",
+      "forks": "508",
       "addStars": "8",
       "contributors": [
         {
@@ -170,51 +207,14 @@
       ]
     },
     {
-      "title": "ethereum/ERCs",
-      "url": "https://github.com/ethereum/ERCs",
-      "description": "The Ethereum Request for Comment repository",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": "783",
-      "forks": "1,138",
-      "addStars": "14",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/45835846?s=40&v=4",
-          "name": "Pandapip1",
-          "url": "https://github.com/Pandapip1"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/57262657?s=40&v=4",
-          "name": "SamWilsn",
-          "url": "https://github.com/SamWilsn"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/14004106?s=40&v=4",
-          "name": "lightclient",
-          "url": "https://github.com/lightclient"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/85952233?s=40&v=4",
-          "name": "eth-bot",
-          "url": "https://github.com/eth-bot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/158211?s=40&v=4",
-          "name": "wanderer",
-          "url": "https://github.com/wanderer"
-        }
-      ]
-    },
-    {
       "title": "transmissions11/solmate",
       "url": "https://github.com/transmissions11/solmate",
       "description": "Modern, opinionated, and gas optimized building blocks for smart contract development.",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": "4,288",
+      "stars": "4,289",
       "forks": "707",
-      "addStars": "3",
+      "addStars": "5",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/26209401?s=40&v=4",
@@ -240,43 +240,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/5889274?s=40&v=4",
           "name": "Vectorized",
           "url": "https://github.com/Vectorized"
-        }
-      ]
-    },
-    {
-      "title": "bnb-chain/BEPs",
-      "url": "https://github.com/bnb-chain/BEPs",
-      "description": "BNB Evolution Proposals",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": "994",
-      "forks": "690",
-      "addStars": "6",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/45141191?s=40&v=4",
-          "name": "zlacfzy",
-          "url": "https://github.com/zlacfzy"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7995985?s=40&v=4",
-          "name": "buddh0",
-          "url": "https://github.com/buddh0"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/48426112?s=40&v=4",
-          "name": "chainwhisper",
-          "url": "https://github.com/chainwhisper"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/152148891?s=40&v=4",
-          "name": "zzzckck",
-          "url": "https://github.com/zzzckck"
         }
       ]
     },
@@ -313,39 +276,39 @@
       ]
     },
     {
-      "title": "Uniswap/permit2",
-      "url": "https://github.com/Uniswap/permit2",
-      "description": "🔑🔑🔑 next generation token approvals mechanism",
+      "title": "bnb-chain/BEPs",
+      "url": "https://github.com/bnb-chain/BEPs",
+      "description": "BNB Evolution Proposals",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": "957",
-      "forks": "311",
+      "stars": "994",
+      "forks": "690",
       "addStars": "7",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/30504811?s=40&v=4",
-          "name": "snreynolds",
-          "url": "https://github.com/snreynolds"
+          "avatar": "https://avatars.githubusercontent.com/u/45141191?s=40&v=4",
+          "name": "zlacfzy",
+          "url": "https://github.com/zlacfzy"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/26209401?s=40&v=4",
-          "name": "transmissions11",
-          "url": "https://github.com/transmissions11"
+          "avatar": "https://avatars.githubusercontent.com/u/7995985?s=40&v=4",
+          "name": "buddh0",
+          "url": "https://github.com/buddh0"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/40770586?s=40&v=4",
-          "name": "marktoda",
-          "url": "https://github.com/marktoda"
+          "avatar": "https://avatars.githubusercontent.com/u/48426112?s=40&v=4",
+          "name": "chainwhisper",
+          "url": "https://github.com/chainwhisper"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/3760414?s=40&v=4",
-          "name": "NoahZinsmeister",
-          "url": "https://github.com/NoahZinsmeister"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/8782666?s=40&v=4",
-          "name": "PaulRBerg",
-          "url": "https://github.com/PaulRBerg"
+          "avatar": "https://avatars.githubusercontent.com/u/152148891?s=40&v=4",
+          "name": "zzzckck",
+          "url": "https://github.com/zzzckck"
         }
       ]
     },
@@ -357,7 +320,7 @@
       "languageColor": "#AA6746",
       "stars": "2,561",
       "forks": "1,354",
-      "addStars": "6",
+      "addStars": "7",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/7897876?s=40&v=4",
@@ -387,76 +350,39 @@
       ]
     },
     {
-      "title": "SunWeb3Sec/DeFiHackLabs",
-      "url": "https://github.com/SunWeb3Sec/DeFiHackLabs",
-      "description": "Reproduce DeFi hacked incidents using Foundry.",
+      "title": "Uniswap/permit2",
+      "url": "https://github.com/Uniswap/permit2",
+      "description": "🔑🔑🔑 next generation token approvals mechanism",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": "6,860",
-      "forks": "1,493",
-      "addStars": "38",
+      "stars": "957",
+      "forks": "312",
+      "addStars": "7",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/107249780?s=40&v=4",
-          "name": "SunWeb3Sec",
-          "url": "https://github.com/SunWeb3Sec"
+          "avatar": "https://avatars.githubusercontent.com/u/30504811?s=40&v=4",
+          "name": "snreynolds",
+          "url": "https://github.com/snreynolds"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/53768199?s=40&v=4",
-          "name": "zhouxianyuan",
-          "url": "https://github.com/zhouxianyuan"
+          "avatar": "https://avatars.githubusercontent.com/u/26209401?s=40&v=4",
+          "name": "transmissions11",
+          "url": "https://github.com/transmissions11"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/209417172?s=40&v=4",
-          "name": "Z-Bra0",
-          "url": "https://github.com/Z-Bra0"
+          "avatar": "https://avatars.githubusercontent.com/u/40770586?s=40&v=4",
+          "name": "marktoda",
+          "url": "https://github.com/marktoda"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/152027898?s=40&v=4",
-          "name": "BhariGowda",
-          "url": "https://github.com/BhariGowda"
+          "avatar": "https://avatars.githubusercontent.com/u/3760414?s=40&v=4",
+          "name": "NoahZinsmeister",
+          "url": "https://github.com/NoahZinsmeister"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/224065307?s=40&v=4",
-          "name": "TracExp207",
-          "url": "https://github.com/TracExp207"
-        }
-      ]
-    },
-    {
-      "title": "coinbase/smart-wallet",
-      "url": "https://github.com/coinbase/smart-wallet",
-      "description": "",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": "491",
-      "forks": "179",
-      "addStars": "3",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6678357?s=40&v=4",
-          "name": "wilsoncusack",
-          "url": "https://github.com/wilsoncusack"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/33523487?s=40&v=4",
-          "name": "xenoliss",
-          "url": "https://github.com/xenoliss"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/84420280?s=40&v=4",
-          "name": "stevieraykatz",
-          "url": "https://github.com/stevieraykatz"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/58052996?s=40&v=4",
-          "name": "RedLikeRosesss",
-          "url": "https://github.com/RedLikeRosesss"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/24928141?s=40&v=4",
-          "name": "amiecorso",
-          "url": "https://github.com/amiecorso"
+          "avatar": "https://avatars.githubusercontent.com/u/8782666?s=40&v=4",
+          "name": "PaulRBerg",
+          "url": "https://github.com/PaulRBerg"
         }
       ]
     }
