@@ -2,7 +2,7 @@
   "title": "GitHub Scala Languages Monthly Trending",
   "description": "Monthly Trending of Scala Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 12 Dec 2026 23:41:24 GMT",
+  "pubDate": "Sun, 13 Dec 2026 11:39:44 GMT",
   "items": [
     {
       "title": "apache/spark",
@@ -10,9 +10,9 @@
       "description": "Apache Spark - A unified analytics engine for large-scale data processing",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "44,776",
-      "forks": "29,799",
-      "addStars": "388",
+      "stars": "44,778",
+      "forks": "29,567",
+      "addStars": "375",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/9700541?s=40&v=4",
@@ -48,8 +48,8 @@
       "language": "Scala",
       "languageColor": "#c22d40",
       "stars": "19,116",
-      "forks": "2,842",
-      "addStars": "173",
+      "forks": "2,845",
+      "addStars": "171",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/140370?s=40&v=4",
@@ -75,6 +75,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/19309705?s=40&v=4",
           "name": "benediktwerner",
           "url": "https://github.com/benediktwerner"
+        }
+      ]
+    },
+    {
+      "title": "NVIDIA/cudf-spark",
+      "url": "https://github.com/NVIDIA/cudf-spark",
+      "description": "NVIDIA cuDF for Apache Spark plugin - accelerate Apache Spark with GPUs",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": "1,023",
+      "forks": "351",
+      "addStars": "10",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/70000568?s=40&v=4",
+          "name": "nvauto",
+          "url": "https://github.com/nvauto"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1360766?s=40&v=4",
+          "name": "jlowe",
+          "url": "https://github.com/jlowe"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3441321?s=40&v=4",
+          "name": "revans2",
+          "url": "https://github.com/revans2"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/934084?s=40&v=4",
+          "name": "andygrove",
+          "url": "https://github.com/andygrove"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4563792?s=40&v=4",
+          "name": "tgravescs",
+          "url": "https://github.com/tgravescs"
         }
       ]
     },
@@ -121,9 +158,9 @@
       "description": "Open-source high-performance RISC-V processor",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "7,466",
-      "forks": "998",
-      "addStars": "81",
+      "stars": "7,469",
+      "forks": "999",
+      "addStars": "80",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/14199583?s=40&v=4",
@@ -158,9 +195,9 @@
       "description": "Scala 3 and JVM toolkit for LLM applications: one client for OpenAI, Anthropic, Gemini, Ollama and more, with agents, tool calling, RAG and MCP",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "292",
+      "stars": "293",
       "forks": "173",
-      "addStars": "12",
+      "addStars": "13",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/39022252?s=40&v=4",
@@ -178,41 +215,14 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/595111?s=40&v=4",
-          "name": "vim89",
-          "url": "https://github.com/vim89"
-        },
-        {
           "avatar": "https://avatars.githubusercontent.com/u/214598503?s=40&v=4",
           "name": "dhananjay-123",
           "url": "https://github.com/dhananjay-123"
-        }
-      ]
-    },
-    {
-      "title": "twitter/the-algorithm",
-      "url": "https://github.com/twitter/the-algorithm",
-      "description": "Source code for the X Recommendation Algorithm",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": "74,134",
-      "forks": "13,213",
-      "addStars": "170",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25687?s=40&v=4",
-          "name": "dzhao",
-          "url": "https://github.com/dzhao"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/20663776?s=40&v=4",
-          "name": "pouriya",
-          "url": "https://github.com/pouriya"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/35087590?s=40&v=4",
-          "name": "anqueue",
-          "url": "https://github.com/anqueue"
+          "avatar": "https://avatars.githubusercontent.com/u/595111?s=40&v=4",
+          "name": "vim89",
+          "url": "https://github.com/vim89"
         }
       ]
     },
@@ -254,14 +264,41 @@
       ]
     },
     {
+      "title": "twitter/the-algorithm",
+      "url": "https://github.com/twitter/the-algorithm",
+      "description": "Source code for the X Recommendation Algorithm",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": "74,137",
+      "forks": "13,214",
+      "addStars": "164",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25687?s=40&v=4",
+          "name": "dzhao",
+          "url": "https://github.com/dzhao"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/20663776?s=40&v=4",
+          "name": "pouriya",
+          "url": "https://github.com/pouriya"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/35087590?s=40&v=4",
+          "name": "anqueue",
+          "url": "https://github.com/anqueue"
+        }
+      ]
+    },
+    {
       "title": "scala-native/scala-native",
       "url": "https://github.com/scala-native/scala-native",
       "description": "Your favorite language gets closer to bare metal.",
       "language": "Scala",
       "languageColor": "#c22d40",
       "stars": "4,720",
-      "forks": "413",
-      "addStars": "13",
+      "forks": "412",
+      "addStars": "17",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/19353690?s=40&v=4",
@@ -296,9 +333,9 @@
       "description": "Berkeley's Spatial Array Generator",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "1,629",
-      "forks": "314",
-      "addStars": "61",
+      "stars": "1,630",
+      "forks": "315",
+      "addStars": "65",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/13737642?s=40&v=4",
@@ -328,6 +365,43 @@
       ]
     },
     {
+      "title": "joernio/joern",
+      "url": "https://github.com/joernio/joern",
+      "description": "Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs. Discord https://discord.gg/vv4MH284Hc",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": "3,707",
+      "forks": "480",
+      "addStars": "73",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1417198?s=40&v=4",
+          "name": "max-leuthaeuser",
+          "url": "https://github.com/max-leuthaeuser"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1379115?s=40&v=4",
+          "name": "fabsx00",
+          "url": "https://github.com/fabsx00"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/497951?s=40&v=4",
+          "name": "ursachec",
+          "url": "https://github.com/ursachec"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3519109?s=40&v=4",
+          "name": "xavierpinho",
+          "url": "https://github.com/xavierpinho"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/506752?s=40&v=4",
+          "name": "mpollmeier",
+          "url": "https://github.com/mpollmeier"
+        }
+      ]
+    },
+    {
       "title": "delta-io/delta",
       "url": "https://github.com/delta-io/delta",
       "description": "An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs",
@@ -335,7 +409,7 @@
       "languageColor": "#c22d40",
       "stars": "9,104",
       "forks": "2,236",
-      "addStars": "40",
+      "addStars": "39",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/59617782?s=40&v=4",
@@ -361,6 +435,38 @@
           "avatar": "https://avatars.githubusercontent.com/u/1000778?s=40&v=4",
           "name": "zsxwing",
           "url": "https://github.com/zsxwing"
+        }
+      ]
+    },
+    {
+      "title": "apache/datafusion-comet",
+      "url": "https://github.com/apache/datafusion-comet",
+      "description": "Apache DataFusion Comet Spark Accelerator",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": "1,333",
+      "forks": "430",
+      "addStars": "13",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/934084?s=40&v=4",
+          "name": "andygrove",
+          "url": "https://github.com/andygrove"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10247224?s=40&v=4",
+          "name": "comphead",
+          "url": "https://github.com/comphead"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/68855?s=40&v=4",
+          "name": "viirya",
+          "url": "https://github.com/viirya"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6855576?s=40&v=4",
+          "name": "mbutrovich",
+          "url": "https://github.com/mbutrovich"
         }
       ]
     },
@@ -398,112 +504,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/16938405?s=40&v=4",
           "name": "garanews",
           "url": "https://github.com/garanews"
-        }
-      ]
-    },
-    {
-      "title": "joernio/joern",
-      "url": "https://github.com/joernio/joern",
-      "description": "Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs. Discord https://discord.gg/vv4MH284Hc",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": "3,707",
-      "forks": "480",
-      "addStars": "74",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1417198?s=40&v=4",
-          "name": "max-leuthaeuser",
-          "url": "https://github.com/max-leuthaeuser"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1379115?s=40&v=4",
-          "name": "fabsx00",
-          "url": "https://github.com/fabsx00"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/497951?s=40&v=4",
-          "name": "ursachec",
-          "url": "https://github.com/ursachec"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3519109?s=40&v=4",
-          "name": "xavierpinho",
-          "url": "https://github.com/xavierpinho"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/506752?s=40&v=4",
-          "name": "mpollmeier",
-          "url": "https://github.com/mpollmeier"
-        }
-      ]
-    },
-    {
-      "title": "apache/datafusion-comet",
-      "url": "https://github.com/apache/datafusion-comet",
-      "description": "Apache DataFusion Comet Spark Accelerator",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": "1,333",
-      "forks": "430",
-      "addStars": "14",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/934084?s=40&v=4",
-          "name": "andygrove",
-          "url": "https://github.com/andygrove"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10247224?s=40&v=4",
-          "name": "comphead",
-          "url": "https://github.com/comphead"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/68855?s=40&v=4",
-          "name": "viirya",
-          "url": "https://github.com/viirya"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6855576?s=40&v=4",
-          "name": "mbutrovich",
-          "url": "https://github.com/mbutrovich"
-        }
-      ]
-    },
-    {
-      "title": "ucb-bar/chipyard",
-      "url": "https://github.com/ucb-bar/chipyard",
-      "description": "An Agile RISC-V SoC Design Framework with in-order cores, out-of-order cores, accelerators, and more",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": "2,488",
-      "forks": "957",
-      "addStars": "33",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/14086183?s=40&v=4",
-          "name": "jerryz123",
-          "url": "https://github.com/jerryz123"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8823803?s=40&v=4",
-          "name": "abejgonzalez",
-          "url": "https://github.com/abejgonzalez"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5404010?s=40&v=4",
-          "name": "hansungk",
-          "url": "https://github.com/hansungk"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6775168?s=40&v=4",
-          "name": "davidbiancolin",
-          "url": "https://github.com/davidbiancolin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/21228757?s=40&v=4",
-          "name": "alonamid",
-          "url": "https://github.com/alonamid"
         }
       ]
     }
