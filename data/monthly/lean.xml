@@ -3,7 +3,7 @@
     <title>GitHub Lean Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Lean Languages in GitHub</description>
-    <pubDate>Sat, 12 Dec 2026 05:04:49 GMT</pubDate>
+    <pubDate>Sat, 12 Dec 2026 23:41:24 GMT</pubDate>
     <item>
       <title>anthropics/formal-math</title>
       <link>https://github.com/anthropics/formal-math</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/anthropics/formal-math</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>2,425</stars>
-      <forks>295</forks>
+      <stars>2,436</stars>
+      <forks>297</forks>
       <addStars>1,971</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/leanprover/lean4</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>10,885</stars>
-      <forks>1,195</forks>
+      <stars>10,908</stars>
+      <forks>1,197</forks>
       <addStars>949</addStars>
       <contributors>
         <contributor>
@@ -87,8 +87,8 @@
       <guid>https://github.com/leanprover-community/mathlib4</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>4,829</stars>
-      <forks>2,050</forks>
+      <stars>4,832</stars>
+      <forks>2,052</forks>
       <addStars>367</addStars>
       <contributors>
         <contributor>
@@ -125,8 +125,8 @@
       <guid>https://github.com/google-deepmind/formal-conjectures</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>1,521</stars>
-      <forks>869</forks>
+      <stars>1,524</stars>
+      <forks>876</forks>
       <addStars>170</addStars>
       <contributors>
         <contributor>
@@ -163,7 +163,7 @@
       <guid>https://github.com/leanprover/cslib</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>899</stars>
+      <stars>900</stars>
       <forks>250</forks>
       <addStars>97</addStars>
       <contributors>
@@ -271,44 +271,6 @@
       </contributors>
     </item>
     <item>
-      <title>leanprover/lean4-cli</title>
-      <link>https://github.com/leanprover/lean4-cli</link>
-      <description>A Lean 4 library for configuring Command Line Interfaces and parsing command line arguments.</description>
-      <guid>https://github.com/leanprover/lean4-cli</guid>
-      <language>Lean</language>
-      <languageColor>#3d6ac9</languageColor>
-      <stars>133</stars>
-      <forks>31</forks>
-      <addStars>8</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/10852073?s=40&amp;v=4</avatar>
-          <name>mhuisi</name>
-          <url>https://github.com/mhuisi</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/477956?s=40&amp;v=4</avatar>
-          <name>kim-em</name>
-          <url>https://github.com/kim-em</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/11077553?s=40&amp;v=4</avatar>
-          <name>Garmelon</name>
-          <url>https://github.com/Garmelon</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2116570?s=40&amp;v=4</avatar>
-          <name>Vierkantor</name>
-          <url>https://github.com/Vierkantor</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5636705?s=40&amp;v=4</avatar>
-          <name>jcommelin</name>
-          <url>https://github.com/jcommelin</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>leanprover-community/quote4</title>
       <link>https://github.com/leanprover-community/quote4</link>
       <description>Intuitive, type-safe expression quotations for Lean 4.</description>
@@ -343,6 +305,44 @@
           <avatar>https://avatars.githubusercontent.com/u/2116570?s=40&amp;v=4</avatar>
           <name>Vierkantor</name>
           <url>https://github.com/Vierkantor</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>leanprover/lean4-cli</title>
+      <link>https://github.com/leanprover/lean4-cli</link>
+      <description>A Lean 4 library for configuring Command Line Interfaces and parsing command line arguments.</description>
+      <guid>https://github.com/leanprover/lean4-cli</guid>
+      <language>Lean</language>
+      <languageColor>#3d6ac9</languageColor>
+      <stars>132</stars>
+      <forks>31</forks>
+      <addStars>8</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/10852073?s=40&amp;v=4</avatar>
+          <name>mhuisi</name>
+          <url>https://github.com/mhuisi</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/477956?s=40&amp;v=4</avatar>
+          <name>kim-em</name>
+          <url>https://github.com/kim-em</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/11077553?s=40&amp;v=4</avatar>
+          <name>Garmelon</name>
+          <url>https://github.com/Garmelon</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2116570?s=40&amp;v=4</avatar>
+          <name>Vierkantor</name>
+          <url>https://github.com/Vierkantor</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5636705?s=40&amp;v=4</avatar>
+          <name>jcommelin</name>
+          <url>https://github.com/jcommelin</url>
         </contributor>
       </contributors>
     </item>
@@ -430,7 +430,7 @@
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
       <stars>42</stars>
-      <forks>13</forks>
+      <forks>14</forks>
       <addStars>4</addStars>
       <contributors>
         <contributor>
@@ -505,7 +505,7 @@
       <guid>https://github.com/leanprover-community/physlib</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>957</stars>
+      <stars>961</stars>
       <forks>282</forks>
       <addStars>127</addStars>
       <contributors>
@@ -537,51 +537,13 @@
       </contributors>
     </item>
     <item>
-      <title>josevalim/lynx</title>
-      <link>https://github.com/josevalim/lynx</link>
-      <description>Formally verify Erlang/Elixir programs through embedded LEAN proofs</description>
-      <guid>https://github.com/josevalim/lynx</guid>
-      <language>Lean</language>
-      <languageColor>#3d6ac9</languageColor>
-      <stars>404</stars>
-      <forks>28</forks>
-      <addStars>199</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/9582?s=40&amp;v=4</avatar>
-          <name>josevalim</name>
-          <url>https://github.com/josevalim</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/923630?s=40&amp;v=4</avatar>
-          <name>rparcus</name>
-          <url>https://github.com/rparcus</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/316890?s=40&amp;v=4</avatar>
-          <name>ericmj</name>
-          <url>https://github.com/ericmj</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/17477730?s=40&amp;v=4</avatar>
-          <name>jeroen11dijk</name>
-          <url>https://github.com/jeroen11dijk</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>lean-dojo/TorchLean</title>
       <link>https://github.com/lean-dojo/TorchLean</link>
       <description>TorchLean is the first unified Lean 4 framework for neural-network specification, execution, and verification.</description>
       <guid>https://github.com/lean-dojo/TorchLean</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>241</stars>
+      <stars>243</stars>
       <forks>28</forks>
       <addStars>34</addStars>
       <contributors>
@@ -609,6 +571,44 @@
           <avatar>https://avatars.githubusercontent.com/u/110626982?s=40&amp;v=4</avatar>
           <name>Code4me2</name>
           <url>https://github.com/Code4me2</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>leanEthereum/leanVM</title>
+      <link>https://github.com/leanEthereum/leanVM</link>
+      <description>Minimal zkVM for Ethereum.</description>
+      <guid>https://github.com/leanEthereum/leanVM</guid>
+      <language>Lean</language>
+      <languageColor>#3d6ac9</languageColor>
+      <stars>225</stars>
+      <forks>119</forks>
+      <addStars>39</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/101908066?s=40&amp;v=4</avatar>
+          <name>TomWambsgans</name>
+          <url>https://github.com/TomWambsgans</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/60488569?s=40&amp;v=4</avatar>
+          <name>tcoratger</name>
+          <url>https://github.com/tcoratger</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/37423678?s=40&amp;v=4</avatar>
+          <name>kevaundray</name>
+          <url>https://github.com/kevaundray</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/34778974?s=40&amp;v=4</avatar>
+          <name>scaraven</name>
+          <url>https://github.com/scaraven</url>
         </contributor>
       </contributors>
     </item>
