@@ -2,7 +2,7 @@
   "title": "GitHub Cuda Languages Monthly Trending",
   "description": "Monthly Trending of Cuda Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 03:13:37 GMT",
+  "pubDate": "Mon, 14 Dec 2026 20:25:16 GMT",
   "items": [
     {
       "title": "karpathy/llm.c",
@@ -10,8 +10,8 @@
       "description": "LLM training in simple, raw C/CUDA",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "31,699",
-      "forks": "3,853",
+      "stars": "31,706",
+      "forks": "3,852",
       "addStars": "264",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and Neuro.",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "7,859",
-      "forks": "978",
+      "stars": "7,861",
+      "forks": "979",
       "addStars": "170",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "FlashInfer: Kernel Library for LLM Serving",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "7,104",
-      "forks": "1,937",
+      "stars": "7,113",
+      "forks": "1,943",
       "addStars": "194",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "DeepEP: an efficient expert-parallel communication library",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "10,518",
-      "forks": "1,578",
+      "stars": "10,520",
+      "forks": "1,580",
       "addStars": "88",
       "contributors": [
         {
@@ -195,8 +195,8 @@
       "description": "[ICLR2025, ICML2025, NeurIPS2025 Spotlight] Quantized Attention achieves speedup of 2-5x compared to FlashAttention, without losing end-to-end metrics across language, image, and video models.",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "4,042",
-      "forks": "579",
+      "stars": "4,044",
+      "forks": "580",
       "addStars": "44",
       "contributors": [
         {
@@ -232,8 +232,8 @@
       "description": "DeepGEMM: clean and efficient BLAS kernel library on GPU",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "9,276",
-      "forks": "1,593",
+      "stars": "9,279",
+      "forks": "1,595",
       "addStars": "102",
       "contributors": [
         {
@@ -264,12 +264,49 @@
       ]
     },
     {
+      "title": "NVIDIA/nccl-tests",
+      "url": "https://github.com/NVIDIA/nccl-tests",
+      "description": "NCCL Tests",
+      "language": "Cuda",
+      "languageColor": "#3A4E3A",
+      "stars": "1,720",
+      "forks": "415",
+      "addStars": "19",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2538330?s=40&v=4",
+          "name": "AddyLaddy",
+          "url": "https://github.com/AddyLaddy"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/24571836?s=40&v=4",
+          "name": "shanedsnyder",
+          "url": "https://github.com/shanedsnyder"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12857445?s=40&v=4",
+          "name": "sjeaugey",
+          "url": "https://github.com/sjeaugey"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/29100714?s=40&v=4",
+          "name": "kgioioso",
+          "url": "https://github.com/kgioioso"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/24669680?s=40&v=4",
+          "name": "Bonjourz",
+          "url": "https://github.com/Bonjourz"
+        }
+      ]
+    },
+    {
       "title": "mirage-project/mirage",
       "url": "https://github.com/mirage-project/mirage",
       "description": "Mirage Persistent Kernel: Compiling LLMs into a MegaKernel",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "2,663",
+      "stars": "2,665",
       "forks": "289",
       "addStars": "54",
       "contributors": [
@@ -306,8 +343,8 @@
       "description": "GPU accelerated decision optimization",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "1,153",
-      "forks": "273",
+      "stars": "1,155",
+      "forks": "274",
       "addStars": "44",
       "contributors": [
         {
@@ -338,49 +375,12 @@
       ]
     },
     {
-      "title": "NVIDIA/nccl-tests",
-      "url": "https://github.com/NVIDIA/nccl-tests",
-      "description": "NCCL Tests",
-      "language": "Cuda",
-      "languageColor": "#3A4E3A",
-      "stars": "1,718",
-      "forks": "415",
-      "addStars": "19",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2538330?s=40&v=4",
-          "name": "AddyLaddy",
-          "url": "https://github.com/AddyLaddy"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/24571836?s=40&v=4",
-          "name": "shanedsnyder",
-          "url": "https://github.com/shanedsnyder"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/12857445?s=40&v=4",
-          "name": "sjeaugey",
-          "url": "https://github.com/sjeaugey"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/29100714?s=40&v=4",
-          "name": "kgioioso",
-          "url": "https://github.com/kgioioso"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/24669680?s=40&v=4",
-          "name": "Bonjourz",
-          "url": "https://github.com/Bonjourz"
-        }
-      ]
-    },
-    {
       "title": "NVlabs/instant-ngp",
       "url": "https://github.com/NVlabs/instant-ngp",
       "description": "Instant neural graphics primitives: lightning fast NeRF and more",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "17,624",
+      "stars": "17,627",
       "forks": "2,067",
       "addStars": "40",
       "contributors": [
