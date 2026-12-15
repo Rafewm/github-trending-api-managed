@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Daily Trending",
   "description": "Daily Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 20:25:16 GMT",
+  "pubDate": "Tue, 15 Dec 2026 18:17:27 GMT",
   "items": [
     {
       "title": "horizon-rust/horizon",
@@ -10,9 +10,9 @@
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "12,749",
-      "forks": "2,493",
-      "addStars": "131",
+      "stars": "13,769",
+      "forks": "2,546",
+      "addStars": "1,215",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/136255825?s=40&v=4",
@@ -42,14 +42,51 @@
       ]
     },
     {
+      "title": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "1,682",
+      "forks": "201",
+      "addStars": "616",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/30751516?s=40&v=4",
+          "name": "danieldaeschle",
+          "url": "https://github.com/danieldaeschle"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5613114?s=40&v=4",
+          "name": "d0dg3r",
+          "url": "https://github.com/d0dg3r"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/264106285?s=40&v=4",
+          "name": "cseda-gullivernet",
+          "url": "https://github.com/cseda-gullivernet"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5001801?s=40&v=4",
+          "name": "sedax90",
+          "url": "https://github.com/sedax90"
+        }
+      ]
+    },
+    {
       "title": "AlexsJones/llmfit",
       "url": "https://github.com/AlexsJones/llmfit",
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "40,692",
-      "forks": "2,919",
-      "addStars": "553",
+      "stars": "41,111",
+      "forks": "2,955",
+      "addStars": "529",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1235925?s=40&v=4",
@@ -69,14 +106,110 @@
       ]
     },
     {
-      "title": "openai/codex",
-      "url": "https://github.com/openai/codex",
-      "description": "Lightweight coding agent that runs in your terminal",
+      "title": "malisper/pgrust",
+      "url": "https://github.com/malisper/pgrust",
+      "description": "Postgres rewritten in Rust, now faster than Postgres and Clickhouse",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "138,477",
-      "forks": "21,923",
-      "addStars": "255",
+      "stars": "6,681",
+      "forks": "277",
+      "addStars": "49",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6210567?s=40&v=4",
+          "name": "malisper",
+          "url": "https://github.com/malisper"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
+      "title": "longbridge/gpui-kit",
+      "url": "https://github.com/longbridge/gpui-kit",
+      "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "22,953",
+      "forks": "1,443",
+      "addStars": "490",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5518?s=40&v=4",
+          "name": "huacnlee",
+          "url": "https://github.com/huacnlee"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/28998859?s=40&v=4",
+          "name": "madcodelife",
+          "url": "https://github.com/madcodelife"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/151820093?s=40&v=4",
+          "name": "MSedgeMC",
+          "url": "https://github.com/MSedgeMC"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/267193182?s=40&v=4",
+          "name": "codex",
+          "url": "https://github.com/codex"
+        }
+      ]
+    },
+    {
+      "title": "cjpais/Handy",
+      "url": "https://github.com/cjpais/Handy",
+      "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "42,704",
+      "forks": "4,082",
+      "addStars": "162",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1559480?s=40&v=4",
+          "name": "cjpais",
+          "url": "https://github.com/cjpais"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/914320?s=40&v=4",
+          "name": "vladstudio",
+          "url": "https://github.com/vladstudio"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9982364?s=40&v=4",
+          "name": "xilec",
+          "url": "https://github.com/xilec"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10460518?s=40&v=4",
+          "name": "VirenMohindra",
+          "url": "https://github.com/VirenMohindra"
+        }
+      ]
+    },
+    {
+      "title": "openai/codex",
+      "url": "https://github.com/openai/codex",
+      "description": "Coding agent that runs in your terminal",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "138,646",
+      "forks": "21,944",
+      "addStars": "193",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/230027070?s=40&v=4",
@@ -106,19 +239,56 @@
       ]
     },
     {
-      "title": "Ray-lea/Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "title": "rust-lang/rust",
+      "url": "https://github.com/rust-lang/rust",
+      "description": "Empowering everyone to build reliable and efficient software.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "19,691",
-      "forks": "656",
-      "addStars": "2,047",
+      "stars": "121,514",
+      "forks": "16,534",
+      "addStars": "67",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/101520596?s=40&v=4",
-          "name": "Ray-lea",
-          "url": "https://github.com/Ray-lea"
+          "avatar": "https://avatars.githubusercontent.com/u/3372342?s=40&v=4",
+          "name": "bors",
+          "url": "https://github.com/bors"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/476013?s=40&v=4",
+          "name": "matthiaskrgr",
+          "url": "https://github.com/matthiaskrgr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/330628?s=40&v=4",
+          "name": "RalfJung",
+          "url": "https://github.com/RalfJung"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3050060?s=40&v=4",
+          "name": "GuillaumeGomez",
+          "url": "https://github.com/GuillaumeGomez"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1711539?s=40&v=4",
+          "name": "matklad",
+          "url": "https://github.com/matklad"
+        }
+      ]
+    },
+    {
+      "title": "NextAgentX/qoder-trae-workbuddy-switch",
+      "url": "https://github.com/NextAgentX/qoder-trae-workbuddy-switch",
+      "description": "WorkBuddy / Trae / Qoder国内和国际版账号切换桌面 App（Tauri），支持积分到期监控/签到/转Api。 WorkBuddy / Trae / Qoder domestic and international version account switching desktop app (Tauri), supports points expiration monitoring / check-in / transfer to API.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "625",
+      "forks": "129",
+      "addStars": "25",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/167732972?s=40&v=4",
+          "name": "NextAgentX",
+          "url": "https://github.com/NextAgentX"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -126,162 +296,19 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/264752859?s=40&v=4",
-          "name": "bronyaicu",
-          "url": "https://github.com/bronyaicu"
+          "avatar": "https://avatars.githubusercontent.com/u/123923333?s=40&v=4",
+          "name": "mfkeeq199458",
+          "url": "https://github.com/mfkeeq199458"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/133905554?s=40&v=4",
-          "name": "hayxe1",
-          "url": "https://github.com/hayxe1"
+          "avatar": "https://avatars.githubusercontent.com/u/115892874?s=40&v=4",
+          "name": "for13to1",
+          "url": "https://github.com/for13to1"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/225719517?s=40&v=4",
-          "name": "digital-bombyx",
-          "url": "https://github.com/digital-bombyx"
-        }
-      ]
-    },
-    {
-      "title": "GeorgeXie2333/usque-app",
-      "url": "https://github.com/GeorgeXie2333/usque-app",
-      "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "1,548",
-      "forks": "243",
-      "addStars": "152",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/65408965?s=40&v=4",
-          "name": "GeorgeXie2333",
-          "url": "https://github.com/GeorgeXie2333"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/29148882?s=40&v=4",
-          "name": "Diniboy1123",
-          "url": "https://github.com/Diniboy1123"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20227709?s=40&v=4",
-          "name": "HynoR",
-          "url": "https://github.com/HynoR"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/48514997?s=40&v=4",
-          "name": "DevonTM",
-          "url": "https://github.com/DevonTM"
-        }
-      ]
-    },
-    {
-      "title": "cube-js/cube",
-      "url": "https://github.com/cube-js/cube",
-      "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "21,402",
-      "forks": "2,222",
-      "addStars": "13",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/323320?s=40&v=4",
-          "name": "paveltiunov",
-          "url": "https://github.com/paveltiunov"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/572096?s=40&v=4",
-          "name": "ovr",
-          "url": "https://github.com/ovr"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3852894?s=40&v=4",
-          "name": "igorlukanin",
-          "url": "https://github.com/igorlukanin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4973437?s=40&v=4",
-          "name": "vasilev-alex",
-          "url": "https://github.com/vasilev-alex"
-        }
-      ]
-    },
-    {
-      "title": "zed-industries/gpui",
-      "url": "https://github.com/zed-industries/gpui",
-      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "6,689",
-      "forks": "394",
-      "addStars": "310",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3757771?s=40&v=4",
-          "name": "Veykril",
-          "url": "https://github.com/Veykril"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/56899983?s=40&v=4",
-          "name": "Anthony-Eid",
-          "url": "https://github.com/Anthony-Eid"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/27514983?s=40&v=4",
-          "name": "reflectronic",
-          "url": "https://github.com/reflectronic"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2690773?s=40&v=4",
-          "name": "SomeoneToIgnore",
-          "url": "https://github.com/SomeoneToIgnore"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/94272?s=40&v=4",
-          "name": "ConradIrwin",
-          "url": "https://github.com/ConradIrwin"
-        }
-      ]
-    },
-    {
-      "title": "nautechsystems/nautilus_trader",
-      "url": "https://github.com/nautechsystems/nautilus_trader",
-      "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "32,324",
-      "forks": "4,475",
-      "addStars": "44",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/22510164?s=40&v=4",
-          "name": "cjdsellers",
-          "url": "https://github.com/cjdsellers"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/893862?s=40&v=4",
-          "name": "faysou",
-          "url": "https://github.com/faysou"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4816153?s=40&v=4",
-          "name": "limx0",
-          "url": "https://github.com/limx0"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16453976?s=40&v=4",
-          "name": "filipmacek",
-          "url": "https://github.com/filipmacek"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/49148?s=40&v=4",
-          "name": "davidsblom",
-          "url": "https://github.com/davidsblom"
+          "avatar": "https://avatars.githubusercontent.com/u/82299267?s=40&v=4",
+          "name": "xiaoka520",
+          "url": "https://github.com/xiaoka520"
         }
       ]
     },
@@ -291,57 +318,9 @@
       "description": "Visual Studio Code, rebuilt in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,793",
-      "forks": "436",
-      "addStars": "3,306",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "clipy-recorder/clipy",
-      "url": "https://github.com/clipy-recorder/clipy",
-      "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "3,805",
-      "forks": "4,833",
-      "addStars": "1,129",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "wrong-nebula/sculta",
-      "url": "https://github.com/wrong-nebula/sculta",
-      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "25,959",
-      "forks": "2,019",
-      "addStars": "2,569",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "gelenmedya/rustyfiles",
-      "url": "https://github.com/gelenmedya/rustyfiles",
-      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "10,271",
-      "forks": "598",
-      "addStars": "1,284",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "danieldaeschle/rusty-teams",
-      "url": "https://github.com/danieldaeschle/rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "1,092",
-      "forks": "140",
-      "addStars": "699",
+      "stars": "10,435",
+      "forks": "577",
+      "addStars": "2,155",
       "contributors": [],
       "source": "trendshift"
     },
@@ -351,57 +330,57 @@
       "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "13,776",
-      "forks": "587",
-      "addStars": "1,290",
+      "stars": "14,927",
+      "forks": "629",
+      "addStars": "1,105",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "longbridge/gpui-kit",
-      "url": "https://github.com/longbridge/gpui-kit",
-      "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
+      "title": "gelenmedya/rustyfiles",
+      "url": "https://github.com/gelenmedya/rustyfiles",
+      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "22,632",
-      "forks": "1,477",
-      "addStars": "249",
+      "stars": "11,431",
+      "forks": "673",
+      "addStars": "964",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "erkamyaman/sleepytoken",
-      "url": "https://github.com/erkamyaman/sleepytoken",
-      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "title": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,532",
-      "forks": "146",
-      "addStars": "321",
+      "stars": "27,987",
+      "forks": "2,139",
+      "addStars": "1,860",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "Lemxy/WinRust",
-      "url": "https://github.com/Lemxy/WinRust",
-      "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+      "title": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,063",
-      "forks": "334",
-      "addStars": "383",
+      "stars": "21,032",
+      "forks": "700",
+      "addStars": "1,259",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "ComputerUseAgent/AutoCua",
-      "url": "https://github.com/ComputerUseAgent/AutoCua",
-      "description": "Computer-use ecosystem for every OS: agent to control your phone, browser, code, and PC",
+      "title": "JJordan0C/owlr-ai",
+      "url": "https://github.com/JJordan0C/owlr-ai",
+      "description": "Watch Claude Code and Codex edit your code live in VS Code: every edit replayed, one group per prompt.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,847",
-      "forks": "85",
-      "addStars": "227",
+      "stars": "543",
+      "forks": "26",
+      "addStars": "293",
       "contributors": [],
       "source": "trendshift"
     },
@@ -411,9 +390,21 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "19,530",
-      "forks": "1,745",
-      "addStars": "533",
+      "stars": "20,316",
+      "forks": "1,804",
+      "addStars": "689",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "NORMAL-EX/LetRecovery",
+      "url": "https://github.com/NORMAL-EX/LetRecovery",
+      "description": "一款免费开源的 Windows 系统重装工具",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "3,511",
+      "forks": "379",
+      "addStars": "260",
       "contributors": [],
       "source": "trendshift"
     },
@@ -423,33 +414,33 @@
       "description": "winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,500",
-      "forks": "360",
-      "addStars": "239",
+      "stars": "3,776",
+      "forks": "373",
+      "addStars": "276",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "gokayfem/shader-skills",
-      "url": "https://github.com/gokayfem/shader-skills",
-      "description": "Procedural GLSL for AI coding agents. Includes 197 distinct function names across 21 modules, 27 interactive Shadertoy/WebGL2 studies, two WebGPU worlds, a shader bundler and a checker.",
+      "title": "HACKER2025998/cvedeck",
+      "url": "https://github.com/HACKER2025998/cvedeck",
+      "description": "Every public vulnerability, exploit and patch in one offline desktop library for CTF players and pentesters: NVD, KEV, EPSS, Exploit-DB, Metasploit, nuclei, ATT&CK, Vulhub, Claude assistant.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,122",
-      "forks": "79",
-      "addStars": "182",
+      "stars": "425",
+      "forks": "96",
+      "addStars": "199",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "pbakaus/impeccable",
-      "url": "https://github.com/pbakaus/impeccable",
-      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "title": "ComputerUseAgent/AutoCua",
+      "url": "https://github.com/ComputerUseAgent/AutoCua",
+      "description": "Computer-use ecosystem for every OS: agent to control your phone, browser, code, and PC",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "126,517",
-      "forks": "8,437",
-      "addStars": "384",
+      "stars": "2,204",
+      "forks": "85",
+      "addStars": "210",
       "contributors": [],
       "source": "trendshift"
     },
@@ -459,33 +450,9 @@
       "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "161,228",
-      "forks": "11,390",
-      "addStars": "295",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "storytold/pdfcraft",
-      "url": "https://github.com/storytold/pdfcraft",
-      "description": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "23,252",
-      "forks": "8,522",
-      "addStars": "170",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "anomalyco/baku",
-      "url": "https://github.com/anomalyco/baku",
-      "description": "Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "598",
-      "forks": "24",
-      "addStars": "153",
+      "stars": "161,531",
+      "forks": "11,415",
+      "addStars": "294",
       "contributors": [],
       "source": "trendshift"
     },
@@ -495,21 +462,21 @@
       "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,407",
-      "forks": "2,097",
-      "addStars": "333",
+      "stars": "24,798",
+      "forks": "2,115",
+      "addStars": "342",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "slatedb/slatedb",
-      "url": "https://github.com/slatedb/slatedb",
-      "description": "A cloud native embedded storage engine built on object storage.",
+      "title": "Lemxy/WinRust",
+      "url": "https://github.com/Lemxy/WinRust",
+      "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,895",
-      "forks": "376",
-      "addStars": "149",
+      "stars": "5,363",
+      "forks": "357",
+      "addStars": "274",
       "contributors": [],
       "source": "trendshift"
     },
@@ -519,21 +486,81 @@
       "description": "指尖即达，零滞后真高清 全平台跨端远控引擎。",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "438",
-      "forks": "34",
-      "addStars": "133",
+      "stars": "580",
+      "forks": "70",
+      "addStars": "139",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "flectar/mail",
-      "url": "https://github.com/flectar/mail",
-      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "title": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "4,584",
-      "forks": "392",
-      "addStars": "264",
+      "stars": "126,854",
+      "forks": "8,487",
+      "addStars": "295",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "t8y2/dbx",
+      "url": "https://github.com/t8y2/dbx",
+      "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "33,375",
+      "forks": "3,497",
+      "addStars": "162",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "Clash-Projects/LastWave-Desktop",
+      "url": "https://github.com/Clash-Projects/LastWave-Desktop",
+      "description": "YouTube Client built with Rust & Tauri - infinite customization via community plugins.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "3,048",
+      "forks": "67",
+      "addStars": "203",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "reductstore/reductstore",
+      "url": "https://github.com/reductstore/reductstore",
+      "description": "High-performance, time-indexed object storage for robotics and industrial IoT",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "581",
+      "forks": "59",
+      "addStars": "108",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "anomalyco/opencode",
+      "url": "https://github.com/anomalyco/opencode",
+      "description": "The open source coding agent.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "233,303",
+      "forks": "31,906",
+      "addStars": "213",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "erkamyaman/sleepytoken",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "1,767",
+      "forks": "178",
+      "addStars": "209",
       "contributors": [],
       "source": "trendshift"
     }
