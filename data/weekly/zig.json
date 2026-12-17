@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Weekly Trending",
   "description": "Weekly Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 14:51:44 GMT",
+  "pubDate": "Thu, 17 Dec 2026 20:17:12 GMT",
   "items": [
     {
       "title": "lightpanda-io/browser",
@@ -10,8 +10,8 @@
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,439",
-      "forks": "2,228",
+      "stars": "43,441",
+      "forks": "2,227",
       "addStars": "332",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,906",
+      "stars": "2,907",
       "forks": "329",
       "addStars": "95",
       "contributors": [
@@ -79,8 +79,8 @@
       "description": "Unix like coding agent",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "4,367",
-      "forks": "509",
+      "stars": "4,369",
+      "forks": "510",
       "addStars": "114",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "65,250",
-      "forks": "4,084",
+      "stars": "65,258",
+      "forks": "4,086",
       "addStars": "282",
       "contributors": [
         {
@@ -180,8 +180,8 @@
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,776",
-      "forks": "604",
+      "stars": "2,777",
+      "forks": "603",
       "addStars": "96",
       "contributors": [
         {
@@ -286,7 +286,7 @@
       "description": "Any model. Any hardware. Zero compromise. Built with @ziglang / @openxla / MLIR / @bazelbuild",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "4,539",
+      "stars": "4,540",
       "forks": "226",
       "addStars": "12",
       "contributors": [
@@ -323,7 +323,7 @@
       "description": "Toolkit for building native desktop apps",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "7,892",
+      "stars": "7,893",
       "forks": "338",
       "addStars": "12",
       "contributors": [
@@ -360,7 +360,7 @@
       "description": "A CLI tool to switch and manage Codex accounts",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,927",
+      "stars": "2,928",
       "forks": "170",
       "addStars": "18",
       "contributors": [
@@ -392,7 +392,7 @@
       "description": "An ultra-high performance and flexible EVM. Written in zig",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "179",
+      "stars": "180",
       "forks": "6",
       "addStars": "0",
       "contributors": [
@@ -429,7 +429,7 @@
       "description": "A fast, friendly, functional language.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "6,366",
+      "stars": "6,367",
       "forks": "442",
       "addStars": "22",
       "contributors": [
@@ -503,9 +503,9 @@
       "description": "A Ruby implementation in Zig",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "367",
+      "stars": "370",
       "forks": "17",
-      "addStars": "243",
+      "addStars": "246",
       "contributors": [],
       "source": "trendshift"
     },
@@ -515,9 +515,9 @@
       "description": "Ultra-light, blazing-fast screenshot and pin tool",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "1,251",
+      "stars": "1,254",
       "forks": "112",
-      "addStars": "190",
+      "addStars": "192",
       "contributors": [],
       "source": "trendshift"
     },
@@ -527,9 +527,9 @@
       "description": "A Rex-Native frontend for Neovim. ",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "405",
+      "stars": "406",
       "forks": "24",
-      "addStars": "28",
+      "addStars": "30",
       "contributors": [],
       "source": "trendshift"
     },
@@ -539,9 +539,9 @@
       "description": "Gooey is a hybrid immediate/retained mode UI library designed for building fast, GPU-rendered cross-platform applications",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "729",
+      "stars": "730",
       "forks": "22",
-      "addStars": "18",
+      "addStars": "20",
       "contributors": [],
       "source": "trendshift"
     },
@@ -558,6 +558,18 @@
       "source": "trendshift"
     },
     {
+      "title": "sleep3r/mtproto.zig",
+      "url": "https://github.com/sleep3r/mtproto.zig",
+      "description": "Keep the people you love connected — a tiny self-hosted Telegram proxy that hides in plain HTTPS",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "2,077",
+      "forks": "148",
+      "addStars": "27",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
       "title": "davidtai/turbonax",
       "url": "https://github.com/davidtai/turbonax",
       "description": "Shape-tuned int8 and bf16 GEMM kernels for the Apple M5 GPU matrix units (NAX), for MLX",
@@ -570,14 +582,14 @@
       "source": "trendshift"
     },
     {
-      "title": "sleep3r/mtproto.zig",
-      "url": "https://github.com/sleep3r/mtproto.zig",
-      "description": "Keep the people you love connected — a tiny self-hosted Telegram proxy that hides in plain HTTPS",
+      "title": "dmtrKovalenko/odiff",
+      "url": "https://github.com/dmtrKovalenko/odiff",
+      "description": "A very fast SIMD-first image comparison library (with nodejs API)",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,075",
-      "forks": "148",
-      "addStars": "26",
+      "stars": "3,326",
+      "forks": "122",
+      "addStars": "9",
       "contributors": [],
       "source": "trendshift"
     },
@@ -606,18 +618,6 @@
       "source": "trendshift"
     },
     {
-      "title": "dmtrKovalenko/odiff",
-      "url": "https://github.com/dmtrKovalenko/odiff",
-      "description": "A very fast SIMD-first image comparison library (with nodejs API)",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "3,325",
-      "forks": "122",
-      "addStars": "8",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
       "title": "zig-utils/zig-js",
       "url": "https://github.com/zig-utils/zig-js",
       "description": "A JavaScript engine in pure Zig.",
@@ -626,6 +626,30 @@
       "stars": "36",
       "forks": "0",
       "addStars": "1",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "Shoestring-dev/StrixFold",
+      "url": "https://github.com/Shoestring-dev/StrixFold",
+      "description": "Strixfold: DeepSeek-V4.1-Flash on two AMD Strix Halo boxes over USB4. A HIP backend and Strix Halo kernels for TensorFold.",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "127",
+      "forks": "21",
+      "addStars": "9",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "Seafoam-Labs/Shelly-ALPM",
+      "url": "https://github.com/Seafoam-Labs/Shelly-ALPM",
+      "description": "Pacman alternative for ArchLinux, designed with you in mind.",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "1,328",
+      "forks": "174",
+      "addStars": "8",
       "contributors": [],
       "source": "trendshift"
     },
@@ -642,6 +666,18 @@
       "source": "trendshift"
     },
     {
+      "title": "amanthanvi/noctty",
+      "url": "https://github.com/amanthanvi/noctty",
+      "description": "A fast, native terminal for Windows. Formerly winghostty. 🌙",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "618",
+      "forks": "28",
+      "addStars": "6",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
       "title": "MiaAI-Lab/Qwen4-35B-FP8-DGX-Spark",
       "url": "https://github.com/MiaAI-Lab/Qwen4-35B-FP8-DGX-Spark",
       "description": "Qwen4-35B-A3B FP8 for DGX Spark with Cyber Ablitirated lane",
@@ -650,42 +686,6 @@
       "stars": "82",
       "forks": "18",
       "addStars": "8",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "Shoestring-dev/StrixFold",
-      "url": "https://github.com/Shoestring-dev/StrixFold",
-      "description": "Strixfold: DeepSeek-V4.1-Flash on two AMD Strix Halo boxes over USB4. A HIP backend and Strix Halo kernels for TensorFold.",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "125",
-      "forks": "21",
-      "addStars": "7",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "beetlebugorg/ztcl",
-      "url": "https://github.com/beetlebugorg/ztcl",
-      "description": "ztcl is a Tcl interpreter in Zig. One project, every platform: build for desktop, mobile, and the web, with a JIT, AOT, and WebAssembly, and modules for PDF, tensors, VMs, and more.",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "9",
-      "forks": "0",
-      "addStars": "1",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "Seafoam-Labs/Shelly-ALPM",
-      "url": "https://github.com/Seafoam-Labs/Shelly-ALPM",
-      "description": "Pacman alternative for ArchLinux, designed with you in mind.",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "1,327",
-      "forks": "174",
-      "addStars": "7",
       "contributors": [],
       "source": "trendshift"
     }

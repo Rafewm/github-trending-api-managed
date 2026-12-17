@@ -2,7 +2,7 @@
   "title": "GitHub C# Languages Weekly Trending",
   "description": "Weekly Trending of C# Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 14:51:44 GMT",
+  "pubDate": "Thu, 17 Dec 2026 20:17:12 GMT",
   "items": [
     {
       "title": "VirtualBox/virtualbox",
@@ -10,8 +10,8 @@
       "description": "Source code for Oracle VirtualBox",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,620",
-      "forks": "317",
+      "stars": "1,631",
+      "forks": "321",
       "addStars": "20",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Zstandard - Fast real-time compression algorithm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "28,515",
+      "stars": "28,516",
       "forks": "2,774",
       "addStars": "8",
       "contributors": [
@@ -84,8 +84,8 @@
       "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "56,929",
-      "forks": "6,872",
+      "stars": "56,969",
+      "forks": "6,877",
       "addStars": "193",
       "contributors": [
         {
@@ -122,7 +122,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "6,488",
-      "forks": "3,417",
+      "forks": "3,418",
       "addStars": "2",
       "contributors": [
         {
@@ -195,8 +195,8 @@
       "description": "The PHP Interpreter",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "41,922",
-      "forks": "8,557",
+      "stars": "41,926",
+      "forks": "8,560",
       "addStars": "9",
       "contributors": [
         {
@@ -232,7 +232,7 @@
       "description": "Cross-platform asynchronous I/O",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "27,386",
+      "stars": "27,387",
       "forks": "4,042",
       "addStars": "4",
       "contributors": [
@@ -270,7 +270,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "7,126",
-      "forks": "3,060",
+      "forks": "3,061",
       "addStars": "1",
       "contributors": [
         {
@@ -306,7 +306,7 @@
       "description": "Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux. Bring your own dump: no game files, keys or dumping tools included.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "6,054",
+      "stars": "6,061",
       "forks": "352",
       "addStars": "48",
       "contributors": [
@@ -343,7 +343,7 @@
       "description": "Eclipse Mosquitto - An open source MQTT broker",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "11,576",
+      "stars": "11,580",
       "forks": "2,689",
       "addStars": "7",
       "contributors": [
@@ -380,7 +380,7 @@
       "description": "Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "17,373",
+      "stars": "17,376",
       "forks": "10,753",
       "addStars": "6",
       "contributors": [
@@ -417,8 +417,8 @@
       "description": "UNIX-like reverse engineering framework and command-line toolset",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,664",
-      "forks": "3,495",
+      "stars": "25,667",
+      "forks": "3,496",
       "addStars": "15",
       "contributors": [
         {
@@ -492,7 +492,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "12,684",
-      "forks": "2,732",
+      "forks": "2,733",
       "addStars": "8",
       "contributors": [
         {
@@ -528,9 +528,9 @@
       "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
       "language": "C#",
       "languageColor": "#7355dd",
-      "stars": "2,054",
+      "stars": "2,090",
       "forks": "149",
-      "addStars": "955",
+      "addStars": "984",
       "contributors": [],
       "source": "trendshift"
     },
@@ -540,9 +540,9 @@
       "description": "Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..",
       "language": "C#",
       "languageColor": "#7355dd",
-      "stars": "37,212",
+      "stars": "37,234",
       "forks": "2,152",
-      "addStars": "1,245",
+      "addStars": "1,273",
       "contributors": [],
       "source": "trendshift"
     },
@@ -552,21 +552,9 @@
       "description": "Pure C# cross-platform UI engine: .awaui components, CSS, self-drawn rendering, and built-in DevTools.",
       "language": "C#",
       "languageColor": "#7355dd",
-      "stars": "366",
+      "stars": "369",
       "forks": "38",
-      "addStars": "215",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "zheznanohana/nekodrop",
-      "url": "https://github.com/zheznanohana/nekodrop",
-      "description": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac",
-      "language": "C#",
-      "languageColor": "#7355dd",
-      "stars": "4,198",
-      "forks": "290",
-      "addStars": "605",
+      "addStars": "221",
       "contributors": [],
       "source": "trendshift"
     },
@@ -576,9 +564,21 @@
       "description": "鸽子下载 —— Windows 上的四网盘下载器，支持夸克、UC、阿里云盘、迅雷云盘，可分享链接解析、免转存直链、多连接并发、边下边播与断点续传。",
       "language": "C#",
       "languageColor": "#7355dd",
-      "stars": "5,864",
+      "stars": "5,873",
       "forks": "597",
-      "addStars": "562",
+      "addStars": "576",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "zheznanohana/nekodrop",
+      "url": "https://github.com/zheznanohana/nekodrop",
+      "description": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac",
+      "language": "C#",
+      "languageColor": "#7355dd",
+      "stars": "4,201",
+      "forks": "290",
+      "addStars": "613",
       "contributors": [],
       "source": "trendshift"
     },
@@ -588,9 +588,9 @@
       "description": "A free, open-source Windows desktop organizer with native-feeling WinUI 3 widgets.",
       "language": "C#",
       "languageColor": "#7355dd",
-      "stars": "11,356",
+      "stars": "11,366",
       "forks": "658",
-      "addStars": "361",
+      "addStars": "372",
       "contributors": [],
       "source": "trendshift"
     },
@@ -600,9 +600,9 @@
       "description": "Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy of Kenshi.",
       "language": "C#",
       "languageColor": "#7355dd",
-      "stars": "339",
+      "stars": "346",
       "forks": "69",
-      "addStars": "130",
+      "addStars": "136",
       "contributors": [],
       "source": "trendshift"
     },
@@ -612,9 +612,9 @@
       "description": "SixM launcher: Windows installer and updater source (MPL-2.0) and alpha releases",
       "language": "C#",
       "languageColor": "#7355dd",
-      "stars": "312",
+      "stars": "323",
       "forks": "2",
-      "addStars": "209",
+      "addStars": "215",
       "contributors": [],
       "source": "trendshift"
     },
@@ -624,21 +624,9 @@
       "description": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
       "language": "C#",
       "languageColor": "#7355dd",
-      "stars": "123,043",
+      "stars": "123,054",
       "forks": "17,089",
-      "addStars": "310",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "BYTEX-TRADE/bytex",
-      "url": "https://github.com/BYTEX-TRADE/bytex",
-      "description": "Event-driven algorithmic trading engine for .NET. Write a strategy once and run it unchanged in backtest, paper and live trading, deterministic, with fixed-point money and adapters for Binance, Bybit, OKX, Kraken, Bitget, Gate, KuCoin and Hyperliquid.",
-      "language": "C#",
-      "languageColor": "#7355dd",
-      "stars": "744",
-      "forks": "178",
-      "addStars": "179",
+      "addStars": "327",
       "contributors": [],
       "source": "trendshift"
     },
@@ -648,9 +636,21 @@
       "description": "",
       "language": "C#",
       "languageColor": "#7355dd",
-      "stars": "265",
+      "stars": "280",
       "forks": "20",
-      "addStars": "140",
+      "addStars": "164",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "BYTEX-TRADE/bytex",
+      "url": "https://github.com/BYTEX-TRADE/bytex",
+      "description": "Event-driven algorithmic trading engine for .NET. Write a strategy once and run it unchanged in backtest, paper and live trading, deterministic, with fixed-point money and adapters for Binance, Bybit, OKX, Kraken, Bitget, Gate, KuCoin and Hyperliquid.",
+      "language": "C#",
+      "languageColor": "#7355dd",
+      "stars": "754",
+      "forks": "178",
+      "addStars": "187",
       "contributors": [],
       "source": "trendshift"
     },
@@ -667,6 +667,30 @@
       "source": "trendshift"
     },
     {
+      "title": "ycnaFancy/dshlauncher",
+      "url": "https://github.com/ycnaFancy/dshlauncher",
+      "description": "",
+      "language": "C#",
+      "languageColor": "#7355dd",
+      "stars": "358",
+      "forks": "13",
+      "addStars": "141",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "Yourkaikai/Melos",
+      "url": "https://github.com/Yourkaikai/Melos",
+      "description": "Windows 10/11 原生任务栏音乐胶囊、独立桌面卡片与 3D 逐字歌词伴侣（水波纹调音 · 28 款动态光影专注模式 · 零注入）| Native Windows taskbar lyrics & floating music companion",
+      "language": "C#",
+      "languageColor": "#7355dd",
+      "stars": "142",
+      "forks": "4",
+      "addStars": "89",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
       "title": "jhxrzs/UIManager",
       "url": "https://github.com/jhxrzs/UIManager",
       "description": "基于 UniTask 的轻量级 Unity UI 管理库，支持父子界面联动、分组互斥、优先级抢占及可取消的异步显隐。内置缓动过渡，支持自定义效果，通过 Unity Package Manager 集成。",
@@ -679,38 +703,26 @@
       "source": "trendshift"
     },
     {
-      "title": "ycnaFancy/dshlauncher",
-      "url": "https://github.com/ycnaFancy/dshlauncher",
-      "description": "",
-      "language": "C#",
-      "languageColor": "#7355dd",
-      "stars": "352",
-      "forks": "13",
-      "addStars": "132",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
       "title": "krezio/roomy",
       "url": "https://github.com/krezio/roomy",
       "description": "Your C: drive is full. Let's fix that. See what's eating your space in plain English and clean the safe stuff in one click.",
       "language": "C#",
       "languageColor": "#7355dd",
-      "stars": "1,847",
+      "stars": "1,861",
       "forks": "86",
-      "addStars": "212",
+      "addStars": "221",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "Yourkaikai/Melos",
-      "url": "https://github.com/Yourkaikai/Melos",
-      "description": "Windows 10/11 原生任务栏音乐胶囊、独立桌面卡片与 3D 逐字歌词伴侣（水波纹调音 · 28 款动态光影专注模式 · 零注入）| Native Windows taskbar lyrics & floating music companion",
+      "title": "Goblinmine/homelab-diagram",
+      "url": "https://github.com/Goblinmine/homelab-diagram",
+      "description": "Browser editor for homelab network diagrams that knows switch ports, VLANs, servers and VMs. Describe your lab or let an AI do it, then fine-tune by drag and drop. C#/Blazor.",
       "language": "C#",
       "languageColor": "#7355dd",
-      "stars": "125",
-      "forks": "4",
-      "addStars": "70",
+      "stars": "2,611",
+      "forks": "224",
+      "addStars": "164",
       "contributors": [],
       "source": "trendshift"
     },
@@ -720,9 +732,9 @@
       "description": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built in.",
       "language": "C#",
       "languageColor": "#7355dd",
-      "stars": "3,434",
+      "stars": "3,436",
       "forks": "308",
-      "addStars": "216",
+      "addStars": "218",
       "contributors": [],
       "source": "trendshift"
     },
@@ -732,9 +744,9 @@
       "description": "The finest Windows Optimizer",
       "language": "C#",
       "languageColor": "#7355dd",
-      "stars": "18,797",
+      "stars": "18,801",
       "forks": "1,295",
-      "addStars": "137",
+      "addStars": "143",
       "contributors": [],
       "source": "trendshift"
     },
@@ -745,7 +757,7 @@
       "language": "C#",
       "languageColor": "#7355dd",
       "stars": "376",
-      "forks": "41",
+      "forks": "42",
       "addStars": "82",
       "contributors": [],
       "source": "trendshift"
@@ -756,9 +768,9 @@
       "description": "🛠「Watt Toolkit」是一个开源跨平台的多功能 Steam 工具箱。",
       "language": "C#",
       "languageColor": "#7355dd",
-      "stars": "28,403",
+      "stars": "28,405",
       "forks": "1,850",
-      "addStars": "137",
+      "addStars": "140",
       "contributors": [],
       "source": "trendshift"
     },
@@ -768,9 +780,9 @@
       "description": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.",
       "language": "C#",
       "languageColor": "#7355dd",
-      "stars": "42,351",
+      "stars": "42,352",
       "forks": "4,213",
-      "addStars": "160",
+      "addStars": "163",
       "contributors": [],
       "source": "trendshift"
     },
@@ -780,9 +792,9 @@
       "description": "📦BetterGI · 更好的原神 - 自动拾取 | 自动剧情 | 全自动钓鱼(AI) | 全自动七圣召唤 | 自动伐木 | 自动刷本 | 自动采集/挖矿/锄地 | 一条龙 | 全连音游 | 自动烹饪 | 桌面分身 - UI Automation Testing Tools For Genshin Impact",
       "language": "C#",
       "languageColor": "#7355dd",
-      "stars": "18,866",
+      "stars": "18,867",
       "forks": "1,526",
-      "addStars": "120",
+      "addStars": "123",
       "contributors": [],
       "source": "trendshift"
     },
@@ -792,9 +804,9 @@
       "description": "Windows/macOS/Linux GUI client for GIT users",
       "language": "C#",
       "languageColor": "#7355dd",
-      "stars": "6,825",
+      "stars": "6,828",
       "forks": "727",
-      "addStars": "92",
+      "addStars": "96",
       "contributors": [],
       "source": "trendshift"
     },
@@ -804,21 +816,9 @@
       "description": "Build Cloudflare Workers in C# / .NET compiled ahead-of-time to WebAssembly.",
       "language": "C#",
       "languageColor": "#7355dd",
-      "stars": "77",
+      "stars": "78",
       "forks": "1",
-      "addStars": "60",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "CoplayDev/unity-mcp",
-      "url": "https://github.com/CoplayDev/unity-mcp",
-      "description": "Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity.",
-      "language": "C#",
-      "languageColor": "#7355dd",
-      "stars": "16,768",
-      "forks": "1,950",
-      "addStars": "113",
+      "addStars": "65",
       "contributors": [],
       "source": "trendshift"
     }
