@@ -2,15 +2,52 @@
   "title": "GitHub C Languages Weekly Trending",
   "description": "Weekly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 10:19:14 GMT",
+  "pubDate": "Fri, 18 Dec 2026 17:22:33 GMT",
   "items": [
+    {
+      "title": "Genymobile/scrcpy",
+      "url": "https://github.com/Genymobile/scrcpy",
+      "description": "Display and control your Android device",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "158,485",
+      "forks": "14,484",
+      "addStars": "1,433",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/543275?s=40&v=4",
+          "name": "rom1v",
+          "url": "https://github.com/rom1v"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1330321?s=40&v=4",
+          "name": "yume-chan",
+          "url": "https://github.com/yume-chan"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5494432?s=40&v=4",
+          "name": "npes87184",
+          "url": "https://github.com/npes87184"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/639467?s=40&v=4",
+          "name": "brunoais",
+          "url": "https://github.com/brunoais"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/209740551?s=40&v=4",
+          "name": "DavidEide",
+          "url": "https://github.com/DavidEide"
+        }
+      ]
+    },
     {
       "title": "Gamer92000/echo-dot-assist",
       "url": "https://github.com/Gamer92000/echo-dot-assist",
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,532",
+      "stars": "2,541",
       "forks": "224",
       "addStars": "561",
       "contributors": [
@@ -42,50 +79,13 @@
       ]
     },
     {
-      "title": "Genymobile/scrcpy",
-      "url": "https://github.com/Genymobile/scrcpy",
-      "description": "Display and control your Android device",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "158,456",
-      "forks": "14,482",
-      "addStars": "1,433",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/543275?s=40&v=4",
-          "name": "rom1v",
-          "url": "https://github.com/rom1v"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1330321?s=40&v=4",
-          "name": "yume-chan",
-          "url": "https://github.com/yume-chan"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5494432?s=40&v=4",
-          "name": "npes87184",
-          "url": "https://github.com/npes87184"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/639467?s=40&v=4",
-          "name": "brunoais",
-          "url": "https://github.com/brunoais"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/209740551?s=40&v=4",
-          "name": "DavidEide",
-          "url": "https://github.com/DavidEide"
-        }
-      ]
-    },
-    {
       "title": "Zagitta/gpu-unlock",
       "url": "https://github.com/Zagitta/gpu-unlock",
       "description": "Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "24,235",
-      "forks": "2,508",
+      "stars": "24,275",
+      "forks": "2,511",
       "addStars": "1,404",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "Open source SDK to build Muse gadgets",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,298",
-      "forks": "806",
+      "stars": "3,305",
+      "forks": "808",
       "addStars": "168",
       "contributors": [
         {
@@ -153,50 +153,13 @@
       ]
     },
     {
-      "title": "libuv/libuv",
-      "url": "https://github.com/libuv/libuv",
-      "description": "Cross-platform asynchronous I/O",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "27,391",
-      "forks": "4,042",
-      "addStars": "19",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/275871?s=40&v=4",
-          "name": "bnoordhuis",
-          "url": "https://github.com/bnoordhuis"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/218257?s=40&v=4",
-          "name": "piscisaureus",
-          "url": "https://github.com/piscisaureus"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/317464?s=40&v=4",
-          "name": "saghul",
-          "url": "https://github.com/saghul"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/80?s=40&v=4",
-          "name": "ry",
-          "url": "https://github.com/ry"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2512748?s=40&v=4",
-          "name": "cjihrig",
-          "url": "https://github.com/cjihrig"
-        }
-      ]
-    },
-    {
       "title": "daijro/camoucat",
       "url": "https://github.com/daijro/camoucat",
       "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "14,817",
-      "forks": "1,334",
+      "stars": "14,841",
+      "forks": "1,335",
       "addStars": "417",
       "contributors": [
         {
@@ -227,13 +190,50 @@
       ]
     },
     {
+      "title": "libuv/libuv",
+      "url": "https://github.com/libuv/libuv",
+      "description": "Cross-platform asynchronous I/O",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "27,391",
+      "forks": "4,043",
+      "addStars": "19",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/275871?s=40&v=4",
+          "name": "bnoordhuis",
+          "url": "https://github.com/bnoordhuis"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/218257?s=40&v=4",
+          "name": "piscisaureus",
+          "url": "https://github.com/piscisaureus"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/317464?s=40&v=4",
+          "name": "saghul",
+          "url": "https://github.com/saghul"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/80?s=40&v=4",
+          "name": "ry",
+          "url": "https://github.com/ry"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2512748?s=40&v=4",
+          "name": "cjihrig",
+          "url": "https://github.com/cjihrig"
+        }
+      ]
+    },
+    {
       "title": "VirtualBox/virtualbox",
       "url": "https://github.com/VirtualBox/virtualbox",
       "description": "Source code for Oracle VirtualBox",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,649",
-      "forks": "327",
+      "stars": "1,668",
+      "forks": "352",
       "addStars": "96",
       "contributors": [
         {
@@ -264,103 +264,39 @@
       ]
     },
     {
-      "title": "effekseer/Effekseer",
-      "url": "https://github.com/effekseer/Effekseer",
-      "description": "",
+      "title": "PureDarwin/PureDarwin",
+      "url": "https://github.com/PureDarwin/PureDarwin",
+      "description": "Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,718",
-      "forks": "440",
-      "addStars": "228",
+      "stars": "3,348",
+      "forks": "276",
+      "addStars": "316",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5775729?s=40&v=4",
-          "name": "durswd",
-          "url": "https://github.com/durswd"
+          "avatar": "https://avatars.githubusercontent.com/u/78507032?s=40&v=4",
+          "name": "Vali0004",
+          "url": "https://github.com/Vali0004"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1732153?s=40&v=4",
-          "name": "ueshita",
-          "url": "https://github.com/ueshita"
+          "avatar": "https://avatars.githubusercontent.com/u/1915951?s=40&v=4",
+          "name": "wjk",
+          "url": "https://github.com/wjk"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/59052150?s=40&v=4",
-          "name": "OmaeY",
-          "url": "https://github.com/OmaeY"
+          "avatar": "https://avatars.githubusercontent.com/u/6336819?s=40&v=4",
+          "name": "TheNightmanCodeth",
+          "url": "https://github.com/TheNightmanCodeth"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/8991185?s=40&v=4",
-          "name": "lriki",
-          "url": "https://github.com/lriki"
-        }
-      ]
-    },
-    {
-      "title": "bmdhacks/malisx2",
-      "url": "https://github.com/bmdhacks/malisx2",
-      "description": "Vulkan driver for Arm Mali v7, v9 and v11 on the stock kbase kernel driver, built for the ARMSX2 PS2 emulator",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "325",
-      "forks": "32",
-      "addStars": "48",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1010987?s=40&v=4",
-          "name": "bmdhacks",
-          "url": "https://github.com/bmdhacks"
+          "avatar": "https://avatars.githubusercontent.com/u/19699320?s=40&v=4",
+          "name": "RossComputerGuy",
+          "url": "https://github.com/RossComputerGuy"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/747936?s=40&v=4",
-          "name": "pjperez",
-          "url": "https://github.com/pjperez"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/116582950?s=40&v=4",
-          "name": "TheGammaSqueeze",
-          "url": "https://github.com/TheGammaSqueeze"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6930286?s=40&v=4",
-          "name": "yourlin",
-          "url": "https://github.com/yourlin"
-        }
-      ]
-    },
-    {
-      "title": "stackia/rtp2httpd",
-      "url": "https://github.com/stackia/rtp2httpd",
-      "description": "Multicast RTP/RTSP to Unicast HTTP stream converter, with built-in web player, status dashboard, fast channel change support, and more!",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "2,826",
-      "forks": "425",
-      "addStars": "114",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5107241?s=40&v=4",
-          "name": "stackia",
-          "url": "https://github.com/stackia"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-          "name": "cursoragent",
-          "url": "https://github.com/cursoragent"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/31075951?s=40&v=4",
-          "name": "laozhoubuluo",
-          "url": "https://github.com/laozhoubuluo"
+          "avatar": "https://avatars.githubusercontent.com/u/13679472?s=40&v=4",
+          "name": "csekel",
+          "url": "https://github.com/csekel"
         }
       ]
     },
@@ -370,8 +306,8 @@
       "description": "FreeRDP is a free remote desktop protocol library and clients",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "14,183",
-      "forks": "15,636",
+      "stars": "14,186",
+      "forks": "15,637",
       "addStars": "66",
       "contributors": [
         {
@@ -402,113 +338,145 @@
       ]
     },
     {
-      "title": "xiaojieonly/Ehviewer_CN_SXJ",
-      "url": "https://github.com/xiaojieonly/Ehviewer_CN_SXJ",
-      "description": "ehviewer，用爱发电，快乐前行",
+      "title": "effekseer/Effekseer",
+      "url": "https://github.com/effekseer/Effekseer",
+      "description": "",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "30,639",
-      "forks": "820",
-      "addStars": "416",
+      "stars": "2,721",
+      "forks": "441",
+      "addStars": "228",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/49278135?s=40&v=4",
-          "name": "xiaojieonly",
-          "url": "https://github.com/xiaojieonly"
+          "avatar": "https://avatars.githubusercontent.com/u/5775729?s=40&v=4",
+          "name": "durswd",
+          "url": "https://github.com/durswd"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/125150101?s=40&v=4",
-          "name": "UjuiUjuMandan",
-          "url": "https://github.com/UjuiUjuMandan"
+          "avatar": "https://avatars.githubusercontent.com/u/1732153?s=40&v=4",
+          "name": "ueshita",
+          "url": "https://github.com/ueshita"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/26041764?s=40&v=4",
-          "name": "Maoweicao",
-          "url": "https://github.com/Maoweicao"
+          "avatar": "https://avatars.githubusercontent.com/u/59052150?s=40&v=4",
+          "name": "OmaeY",
+          "url": "https://github.com/OmaeY"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/26220729?s=40&v=4",
-          "name": "wyapx",
-          "url": "https://github.com/wyapx"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/61046297?s=40&v=4",
-          "name": "zhao-ng327",
-          "url": "https://github.com/zhao-ng327"
+          "avatar": "https://avatars.githubusercontent.com/u/8991185?s=40&v=4",
+          "name": "lriki",
+          "url": "https://github.com/lriki"
         }
       ]
     },
     {
-      "title": "Mbed-TLS/mbedtls",
-      "url": "https://github.com/Mbed-TLS/mbedtls",
-      "description": "An open source, portable, easy to use, readable and flexible TLS library, and reference implementation of the PSA Cryptography API. Releases are on a varying cadence, typically around 3 - 6 months between releases.",
+      "title": "openzfs/zfs",
+      "url": "https://github.com/openzfs/zfs",
+      "description": "OpenZFS on Linux and FreeBSD",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "7,125",
-      "forks": "3,063",
-      "addStars": "15",
+      "stars": "12,642",
+      "forks": "2,127",
+      "addStars": "23",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/26596258?s=40&v=4",
-          "name": "gilles-peskine-arm",
-          "url": "https://github.com/gilles-peskine-arm"
+          "avatar": "https://avatars.githubusercontent.com/u/148917?s=40&v=4",
+          "name": "behlendorf",
+          "url": "https://github.com/behlendorf"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/60640?s=40&v=4",
-          "name": "mpg",
-          "url": "https://github.com/mpg"
+          "avatar": "https://avatars.githubusercontent.com/u/130670?s=40&v=4",
+          "name": "robn",
+          "url": "https://github.com/robn"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/39518861?s=40&v=4",
-          "name": "ronald-cron-arm",
-          "url": "https://github.com/ronald-cron-arm"
+          "avatar": "https://avatars.githubusercontent.com/u/6709544?s=40&v=4",
+          "name": "nabijaczleweli",
+          "url": "https://github.com/nabijaczleweli"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/92275829?s=40&v=4",
-          "name": "valeriosetti",
-          "url": "https://github.com/valeriosetti"
+          "avatar": "https://avatars.githubusercontent.com/u/5219480?s=40&v=4",
+          "name": "amotin",
+          "url": "https://github.com/amotin"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/407459?s=40&v=4",
-          "name": "daverodgman",
-          "url": "https://github.com/daverodgman"
+          "avatar": "https://avatars.githubusercontent.com/u/1386373?s=40&v=4",
+          "name": "ryao",
+          "url": "https://github.com/ryao"
         }
       ]
     },
     {
-      "title": "CTCaer/hekate",
-      "url": "https://github.com/CTCaer/hekate",
-      "description": "hekate - A GUI based Nintendo Switch Bootloader",
+      "title": "openwrt/openwrt",
+      "url": "https://github.com/openwrt/openwrt",
+      "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "9,155",
-      "forks": "718",
-      "addStars": "51",
+      "stars": "29,711",
+      "forks": "13,714",
+      "addStars": "135",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/3665130?s=40&v=4",
-          "name": "CTCaer",
-          "url": "https://github.com/CTCaer"
+          "avatar": "https://avatars.githubusercontent.com/u/19352056?s=40&v=4",
+          "name": "juhosg",
+          "url": "https://github.com/juhosg"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/205276?s=40&v=4",
-          "name": "rajkosto",
-          "url": "https://github.com/rajkosto"
+          "avatar": "https://avatars.githubusercontent.com/u/2529314?s=40&v=4",
+          "name": "nbd168",
+          "url": "https://github.com/nbd168"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1523956?s=40&v=4",
-          "name": "balika011",
-          "url": "https://github.com/balika011"
+          "avatar": "https://avatars.githubusercontent.com/u/1110044?s=40&v=4",
+          "name": "ffainelli",
+          "url": "https://github.com/ffainelli"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/697668?s=40&v=4",
-          "name": "nicholemattera",
-          "url": "https://github.com/nicholemattera"
+          "avatar": "https://avatars.githubusercontent.com/u/78494?s=40&v=4",
+          "name": "hauke",
+          "url": "https://github.com/hauke"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/6677048?s=40&v=4",
-          "name": "st4rk",
-          "url": "https://github.com/st4rk"
+          "avatar": "https://avatars.githubusercontent.com/u/2528802?s=40&v=4",
+          "name": "jow-",
+          "url": "https://github.com/jow-"
+        }
+      ]
+    },
+    {
+      "title": "libsdl-org/SDL",
+      "url": "https://github.com/libsdl-org/SDL",
+      "description": "Simple DirectMedia Layer",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "17,231",
+      "forks": "3,246",
+      "addStars": "61",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2100061?s=40&v=4",
+          "name": "slouken",
+          "url": "https://github.com/slouken"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/673562?s=40&v=4",
+          "name": "icculus",
+          "url": "https://github.com/icculus"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4138939?s=40&v=4",
+          "name": "madebr",
+          "url": "https://github.com/madebr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4222725?s=40&v=4",
+          "name": "sezero",
+          "url": "https://github.com/sezero"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/79332339?s=40&v=4",
+          "name": "SDLWikiBot",
+          "url": "https://github.com/SDLWikiBot"
         }
       ]
     },
@@ -518,69 +486,9 @@
       "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "10,620",
+      "stars": "10,941",
       "forks": "813",
-      "addStars": "9,036",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "fxfall/ZWRT",
-      "url": "https://github.com/fxfall/ZWRT",
-      "description": "Unified ImmortalWrt (Linux 7.3) for ZTE ZX279133/ZX279132 routers & 10G PON ONUs  — NPU hardware offload, native XG-PON/10G-EPON + BOSA calibration, Smart SQM, BTTL SEC crypto & IPTV suite.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "664",
-      "forks": "332",
-      "addStars": "334",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "JustVugg/colibri",
-      "url": "https://github.com/JustVugg/colibri",
-      "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "57,031",
-      "forks": "7,310",
-      "addStars": "789",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "PureDarwin/PureDarwin",
-      "url": "https://github.com/PureDarwin/PureDarwin",
-      "description": "Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "3,337",
-      "forks": "280",
-      "addStars": "302",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "RemiFM/USB-LiDAR-VL53L9",
-      "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
-      "description": "USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) & 6-axis IMU",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "2,112",
-      "forks": "159",
-      "addStars": "495",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "FFmpeg/FFmpeg",
-      "url": "https://github.com/FFmpeg/FFmpeg",
-      "description": "Mirror of https://git.ffmpeg.org/ffmpeg.git",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "69,780",
-      "forks": "13,561",
-      "addStars": "390",
+      "addStars": "9,312",
       "contributors": [],
       "source": "trendshift"
     },
@@ -590,21 +498,57 @@
       "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "180",
+      "stars": "1,278",
       "forks": "0",
-      "addStars": "289",
+      "addStars": "1,390",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "microsoft/PowerToys",
-      "url": "https://github.com/microsoft/PowerToys",
-      "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
+      "title": "JustVugg/colibri",
+      "url": "https://github.com/JustVugg/colibri",
+      "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "142,502",
-      "forks": "9,361",
-      "addStars": "306",
+      "stars": "57,088",
+      "forks": "7,310",
+      "addStars": "843",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "fxfall/ZWRT",
+      "url": "https://github.com/fxfall/ZWRT",
+      "description": "Unified ImmortalWrt (Linux 7.3) for ZTE ZX279133/ZX279132 routers & 10G PON ONUs  — NPU hardware offload, native XG-PON/10G-EPON + BOSA calibration, Smart SQM, BTTL SEC crypto & IPTV suite.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "675",
+      "forks": "332",
+      "addStars": "346",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "RemiFM/USB-LiDAR-VL53L9",
+      "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+      "description": "USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) & 6-axis IMU",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "2,175",
+      "forks": "159",
+      "addStars": "546",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "FFmpeg/FFmpeg",
+      "url": "https://github.com/FFmpeg/FFmpeg",
+      "description": "Mirror of https://git.ffmpeg.org/ffmpeg.git",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "69,825",
+      "forks": "13,561",
+      "addStars": "428",
       "contributors": [],
       "source": "trendshift"
     },
@@ -614,21 +558,33 @@
       "description": "Linux kernel source tree",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "257,140",
+      "stars": "257,183",
       "forks": "63,669",
-      "addStars": "373",
+      "addStars": "409",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "igawa6/peanuts-native",
-      "url": "https://github.com/igawa6/peanuts-native",
-      "description": "",
+      "title": "microsoft/PowerToys",
+      "url": "https://github.com/microsoft/PowerToys",
+      "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,624",
-      "forks": "448",
-      "addStars": "351",
+      "stars": "142,513",
+      "forks": "9,361",
+      "addStars": "317",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "marcoarment/flame",
+      "url": "https://github.com/marcoarment/flame",
+      "description": "Forecast's modifications to the LAME MP3 encoder",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "303",
+      "forks": "0",
+      "addStars": "283",
       "contributors": [],
       "source": "trendshift"
     },
@@ -638,9 +594,33 @@
       "description": "Real Windows 10 on a jailbroken PS4 Pro: not an emulator, not a VM",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "162",
+      "stars": "171",
       "forks": "10",
-      "addStars": "129",
+      "addStars": "138",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "igawa6/peanuts-native",
+      "url": "https://github.com/igawa6/peanuts-native",
+      "description": "",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "3,640",
+      "forks": "448",
+      "addStars": "365",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "obsproject/obs-studio",
+      "url": "https://github.com/obsproject/obs-studio",
+      "description": "OBS Studio - Free and open source software for live streaming and screen recording",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "81,166",
+      "forks": "11,952",
+      "addStars": "269",
       "contributors": [],
       "source": "trendshift"
     },
@@ -657,26 +637,26 @@
       "source": "trendshift"
     },
     {
-      "title": "obsproject/obs-studio",
-      "url": "https://github.com/obsproject/obs-studio",
-      "description": "OBS Studio - Free and open source software for live streaming and screen recording",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "81,135",
-      "forks": "11,952",
-      "addStars": "247",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
       "title": "jhaizhou-ops/pal98-hd",
       "url": "https://github.com/jhaizhou-ops/pal98-hd",
       "description": "仙剑奇侠传98柔情版高清重制（SDLPAL 分支）",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "196",
+      "stars": "205",
       "forks": "25",
-      "addStars": "109",
+      "addStars": "117",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "ESPARGOS/esp-sdr",
+      "url": "https://github.com/ESPARGOS/esp-sdr",
+      "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "1,563",
+      "forks": "209",
+      "addStars": "105",
       "contributors": [],
       "source": "trendshift"
     },
@@ -686,21 +666,33 @@
       "description": "Switch 2 games, and a growing set of Switch 1 games, from your own dumps on Android.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "268",
+      "stars": "273",
       "forks": "6",
-      "addStars": "141",
+      "addStars": "145",
       "contributors": [],
       "source": "trendshift"
     },
     {
       "title": "MehaanM/Operation-Phantom32",
       "url": "https://github.com/MehaanM/Operation-Phantom32",
-      "description": "ESP32 embedded security research toolkit — 13-board CI matrix, IModule architecture, DiagnosticsEngine, 85% test coverage, SBOM, web flasher, no drivers required. Has all good features from all esp32 firmwares. Even includes an AI pwngotchi!",
+      "description": "All-in-one ESP32 wireless security firmware. WiFi deauth, BLE attacks, AirTag scanning, skimmer detection, and 1400+ more tools in one flash. Web dashboard, browser flasher, 13 boards supported.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "612",
+      "stars": "618",
       "forks": "115",
-      "addStars": "212",
+      "addStars": "218",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "xiaojieonly/Ehviewer_CN_SXJ",
+      "url": "https://github.com/xiaojieonly/Ehviewer_CN_SXJ",
+      "description": "ehviewer，用爱发电，快乐前行",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "30,649",
+      "forks": "838",
+      "addStars": "248",
       "contributors": [],
       "source": "trendshift"
     },
@@ -710,33 +702,9 @@
       "description": "Dude Tested DipStick: easy handheld antenna analyzer firmware for the NanoVNA-H4. Ports on top, pick a band, read the SWR. Guided OPEN/SHORT/LOAD calibration with an arrow to the port. Based on NanoVNA-D",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "837",
+      "stars": "853",
       "forks": "111",
-      "addStars": "249",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "OpenSmash-Ultimate/OpenSmash-Ultimate",
-      "url": "https://github.com/OpenSmash-Ultimate/OpenSmash-Ultimate",
-      "description": "Super Smash Bros. Ultimate as a native PC program by static recompilation: WindowSmash and ssbu-recomp merged. Bring your own dump. Discord: discord.gg/pkgyYGf3YB",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "540",
-      "forks": "66",
-      "addStars": "120",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "SamuelTulach/obfuscator-samples",
-      "url": "https://github.com/SamuelTulach/obfuscator-samples",
-      "description": "",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "136",
-      "forks": "17",
-      "addStars": "94",
+      "addStars": "264",
       "contributors": [],
       "source": "trendshift"
     }
