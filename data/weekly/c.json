@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Weekly Trending",
   "description": "Weekly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 20:17:12 GMT",
+  "pubDate": "Fri, 18 Dec 2026 03:54:22 GMT",
   "items": [
     {
       "title": "Gamer92000/echo-dot-assist",
@@ -10,9 +10,9 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,505",
-      "forks": "223",
-      "addStars": "568",
+      "stars": "2,521",
+      "forks": "224",
+      "addStars": "561",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/42619277?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "158,396",
-      "forks": "14,479",
-      "addStars": "1,408",
+      "stars": "158,425",
+      "forks": "14,480",
+      "addStars": "1,433",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/543275?s=40&v=4",
@@ -79,14 +79,51 @@
       ]
     },
     {
+      "title": "Zagitta/gpu-unlock",
+      "url": "https://github.com/Zagitta/gpu-unlock",
+      "description": "Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "24,213",
+      "forks": "2,507",
+      "addStars": "1,404",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/865977?s=40&v=4",
+          "name": "Zagitta",
+          "url": "https://github.com/Zagitta"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/158827?s=40&v=4",
+          "name": "jesvs",
+          "url": "https://github.com/jesvs"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/64496590?s=40&v=4",
+          "name": "randomizedcoder",
+          "url": "https://github.com/randomizedcoder"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1146028?s=40&v=4",
+          "name": "foureight84",
+          "url": "https://github.com/foureight84"
+        }
+      ]
+    },
+    {
       "title": "facebookincubator/muse-gadget-sdk",
       "url": "https://github.com/facebookincubator/muse-gadget-sdk",
       "description": "Open source SDK to build Muse gadgets",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,288",
-      "forks": "800",
-      "addStars": "177",
+      "stars": "3,293",
+      "forks": "803",
+      "addStars": "168",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/37190?s=40&v=4",
@@ -121,9 +158,9 @@
       "description": "Cross-platform asynchronous I/O",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "27,387",
+      "stars": "27,389",
       "forks": "4,042",
-      "addStars": "18",
+      "addStars": "19",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/275871?s=40&v=4",
@@ -158,9 +195,9 @@
       "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "14,764",
-      "forks": "1,332",
-      "addStars": "405",
+      "stars": "14,791",
+      "forks": "1,333",
+      "addStars": "417",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/72637910?s=40&v=4",
@@ -195,9 +232,9 @@
       "description": "Source code for Oracle VirtualBox",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,631",
-      "forks": "321",
-      "addStars": "71",
+      "stars": "1,644",
+      "forks": "324",
+      "addStars": "96",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/15661096?s=40&v=4",
@@ -232,9 +269,9 @@
       "description": "",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,715",
-      "forks": "437",
-      "addStars": "231",
+      "stars": "2,716",
+      "forks": "440",
+      "addStars": "228",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5775729?s=40&v=4",
@@ -264,9 +301,9 @@
       "description": "Vulkan driver for Arm Mali v7, v9 and v11 on the stock kbase kernel driver, built for the ARMSX2 PS2 emulator",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "321",
+      "stars": "323",
       "forks": "31",
-      "addStars": "56",
+      "addStars": "48",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1010987?s=40&v=4",
@@ -301,9 +338,9 @@
       "description": "Multicast RTP/RTSP to Unicast HTTP stream converter, with built-in web player, status dashboard, fast channel change support, and more!",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,821",
+      "stars": "2,822",
       "forks": "425",
-      "addStars": "267",
+      "addStars": "114",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5107241?s=40&v=4",
@@ -333,7 +370,7 @@
       "description": "FreeRDP is a free remote desktop protocol library and clients",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "14,179",
+      "stars": "14,180",
       "forks": "15,635",
       "addStars": "66",
       "contributors": [
@@ -370,9 +407,9 @@
       "description": "ehviewer，用爱发电，快乐前行",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "30,615",
+      "stars": "30,623",
       "forks": "820",
-      "addStars": "430",
+      "addStars": "416",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/49278135?s=40&v=4",
@@ -407,9 +444,9 @@
       "description": "An open source, portable, easy to use, readable and flexible TLS library, and reference implementation of the PSA Cryptography API. Releases are on a varying cadence, typically around 3 - 6 months between releases.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "7,126",
+      "stars": "7,125",
       "forks": "3,061",
-      "addStars": "17",
+      "addStars": "15",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/26596258?s=40&v=4",
@@ -444,9 +481,9 @@
       "description": "hekate - A GUI based Nintendo Switch Bootloader",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "9,153",
+      "stars": "9,155",
       "forks": "718",
-      "addStars": "50",
+      "addStars": "51",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3665130?s=40&v=4",
@@ -481,9 +518,9 @@
       "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "9,907",
+      "stars": "10,208",
       "forks": "813",
-      "addStars": "8,286",
+      "addStars": "8,700",
       "contributors": [],
       "source": "trendshift"
     },
@@ -493,9 +530,9 @@
       "description": "Unified ImmortalWrt (Linux 7.3) for ZTE ZX279133/ZX279132 routers & 10G PON ONUs  — NPU hardware offload, native XG-PON/10G-EPON + BOSA calibration, Smart SQM, BTTL SEC crypto & IPTV suite.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "653",
+      "stars": "662",
       "forks": "332",
-      "addStars": "326",
+      "addStars": "332",
       "contributors": [],
       "source": "trendshift"
     },
@@ -505,9 +542,9 @@
       "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "56,965",
+      "stars": "57,011",
       "forks": "7,286",
-      "addStars": "721",
+      "addStars": "767",
       "contributors": [],
       "source": "trendshift"
     },
@@ -517,81 +554,9 @@
       "description": "Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,292",
+      "stars": "3,322",
       "forks": "277",
-      "addStars": "261",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "FFmpeg/FFmpeg",
-      "url": "https://github.com/FFmpeg/FFmpeg",
-      "description": "Mirror of https://git.ffmpeg.org/ffmpeg.git",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "69,725",
-      "forks": "13,546",
-      "addStars": "331",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "microsoft/PowerToys",
-      "url": "https://github.com/microsoft/PowerToys",
-      "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "142,470",
-      "forks": "9,357",
-      "addStars": "276",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "woshimaniubi8/CVE-2026-43499-root-KernelSU",
-      "url": "https://github.com/woshimaniubi8/CVE-2026-43499-root-KernelSU",
-      "description": "基于内核漏洞CVE-2026-43499的本地提权适配，集成嵌入式 KernelSU.CVE-2026-43499+KernelSU越狱模式 ",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "706",
-      "forks": "123",
-      "addStars": "119",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "blue0x1/WinFour",
-      "url": "https://github.com/blue0x1/WinFour",
-      "description": "Real Windows 10 on a jailbroken PS4 Pro: not an emulator, not a VM",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "154",
-      "forks": "10",
-      "addStars": "121",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "torvalds/linux",
-      "url": "https://github.com/torvalds/linux",
-      "description": "Linux kernel source tree",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "257,080",
-      "forks": "63,647",
-      "addStars": "314",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "igawa6/peanuts-native",
-      "url": "https://github.com/igawa6/peanuts-native",
-      "description": "",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "3,583",
-      "forks": "448",
-      "addStars": "316",
+      "addStars": "288",
       "contributors": [],
       "source": "trendshift"
     },
@@ -601,9 +566,81 @@
       "description": "USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) & 6-axis IMU",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,830",
+      "stars": "2,061",
       "forks": "159",
-      "addStars": "289",
+      "addStars": "445",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "FFmpeg/FFmpeg",
+      "url": "https://github.com/FFmpeg/FFmpeg",
+      "description": "Mirror of https://git.ffmpeg.org/ffmpeg.git",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "69,754",
+      "forks": "13,561",
+      "addStars": "365",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "microsoft/PowerToys",
+      "url": "https://github.com/microsoft/PowerToys",
+      "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "142,486",
+      "forks": "9,361",
+      "addStars": "298",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "torvalds/linux",
+      "url": "https://github.com/torvalds/linux",
+      "description": "Linux kernel source tree",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "257,121",
+      "forks": "63,669",
+      "addStars": "354",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "blue0x1/WinFour",
+      "url": "https://github.com/blue0x1/WinFour",
+      "description": "Real Windows 10 on a jailbroken PS4 Pro: not an emulator, not a VM",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "157",
+      "forks": "10",
+      "addStars": "125",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "woshimaniubi8/CVE-2026-43499-root-KernelSU",
+      "url": "https://github.com/woshimaniubi8/CVE-2026-43499-root-KernelSU",
+      "description": "基于内核漏洞CVE-2026-43499的本地提权适配，集成嵌入式 KernelSU.CVE-2026-43499+KernelSU越狱模式 ",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "707",
+      "forks": "123",
+      "addStars": "120",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "igawa6/peanuts-native",
+      "url": "https://github.com/igawa6/peanuts-native",
+      "description": "",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "3,605",
+      "forks": "448",
+      "addStars": "329",
       "contributors": [],
       "source": "trendshift"
     },
@@ -613,21 +650,9 @@
       "description": "仙剑奇侠传98柔情版高清重制（SDLPAL 分支）",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "190",
+      "stars": "191",
       "forks": "25",
-      "addStars": "100",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "SamuelTulach/obfuscator-samples",
-      "url": "https://github.com/SamuelTulach/obfuscator-samples",
-      "description": "",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "135",
-      "forks": "17",
-      "addStars": "93",
+      "addStars": "104",
       "contributors": [],
       "source": "trendshift"
     },
@@ -637,9 +662,9 @@
       "description": "OBS Studio - Free and open source software for live streaming and screen recording",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "81,112",
-      "forks": "11,940",
-      "addStars": "218",
+      "stars": "81,122",
+      "forks": "11,952",
+      "addStars": "229",
       "contributors": [],
       "source": "trendshift"
     },
@@ -649,33 +674,9 @@
       "description": "ESP32 embedded security research toolkit — 13-board CI matrix, IModule architecture, DiagnosticsEngine, 85% test coverage, SBOM, web flasher, no drivers required. Has all good features from all esp32 firmwares. Even includes an AI pwngotchi!",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "592",
+      "stars": "604",
       "forks": "115",
-      "addStars": "194",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "HamRadioDude/NanoVNA-DipStick",
-      "url": "https://github.com/HamRadioDude/NanoVNA-DipStick",
-      "description": "Dude Tested DipStick: easy handheld antenna analyzer firmware for the NanoVNA-H4. Ports on top, pick a band, read the SWR. Guided OPEN/SHORT/LOAD calibration with an arrow to the port. Based on NanoVNA-D",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "821",
-      "forks": "111",
-      "addStars": "233",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "OpenSmash-Ultimate/OpenSmash-Ultimate",
-      "url": "https://github.com/OpenSmash-Ultimate/OpenSmash-Ultimate",
-      "description": "Super Smash Bros. Ultimate as a native PC program by static recompilation: WindowSmash and ssbu-recomp merged. Bring your own dump. Discord: discord.gg/pkgyYGf3YB",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "533",
-      "forks": "66",
-      "addStars": "112",
+      "addStars": "204",
       "contributors": [],
       "source": "trendshift"
     },
@@ -685,21 +686,45 @@
       "description": "Switch 2 games, and a growing set of Switch 1 games, from your own dumps on Android.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "249",
+      "stars": "259",
       "forks": "6",
-      "addStars": "125",
+      "addStars": "135",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "Zagitta/gpu-unlock",
-      "url": "https://github.com/Zagitta/gpu-unlock",
-      "description": "Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
+      "title": "HamRadioDude/NanoVNA-DipStick",
+      "url": "https://github.com/HamRadioDude/NanoVNA-DipStick",
+      "description": "Dude Tested DipStick: easy handheld antenna analyzer firmware for the NanoVNA-H4. Ports on top, pick a band, read the SWR. Guided OPEN/SHORT/LOAD calibration with an arrow to the port. Based on NanoVNA-D",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "24,188",
-      "forks": "2,519",
-      "addStars": "268",
+      "stars": "832",
+      "forks": "111",
+      "addStars": "243",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "SamuelTulach/obfuscator-samples",
+      "url": "https://github.com/SamuelTulach/obfuscator-samples",
+      "description": "",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "136",
+      "forks": "17",
+      "addStars": "94",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "OpenSmash-Ultimate/OpenSmash-Ultimate",
+      "url": "https://github.com/OpenSmash-Ultimate/OpenSmash-Ultimate",
+      "description": "Super Smash Bros. Ultimate as a native PC program by static recompilation: WindowSmash and ssbu-recomp merged. Bring your own dump. Discord: discord.gg/pkgyYGf3YB",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "538",
+      "forks": "66",
+      "addStars": "116",
       "contributors": [],
       "source": "trendshift"
     },
@@ -709,9 +734,9 @@
       "description": "build-once run-anywhere c library",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "21,951",
+      "stars": "21,964",
       "forks": "825",
-      "addStars": "185",
+      "addStars": "196",
       "contributors": [],
       "source": "trendshift"
     }
