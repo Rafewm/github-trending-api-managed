@@ -3,7 +3,7 @@
     <title>GitHub Nix Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Nix Languages in GitHub</description>
-    <pubDate>Sat, 19 Dec 2026 09:51:53 GMT</pubDate>
+    <pubDate>Sat, 19 Dec 2026 16:30:33 GMT</pubDate>
     <item>
       <title>NixOS/nixpkgs</title>
       <link>https://github.com/NixOS/nixpkgs</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/NixOS/nixpkgs</guid>
       <language>Nix</language>
       <languageColor>#7e7eff</languageColor>
-      <stars>27,212</stars>
-      <forks>21,132</forks>
+      <stars>27,217</stars>
+      <forks>21,134</forks>
       <addStars>87</addStars>
       <contributors>
         <contributor>
@@ -39,39 +39,6 @@
           <avatar>https://avatars.githubusercontent.com/u/131599?s=40&amp;v=4</avatar>
           <name>mweinelt</name>
           <url>https://github.com/mweinelt</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>nix-darwin/nix-darwin</title>
-      <link>https://github.com/nix-darwin/nix-darwin</link>
-      <description>Manage your macOS using Nix</description>
-      <guid>https://github.com/nix-darwin/nix-darwin</guid>
-      <language>Nix</language>
-      <languageColor>#7e7eff</languageColor>
-      <stars>6,151</stars>
-      <forks>687</forks>
-      <addStars>17</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/689294?s=40&amp;v=4</avatar>
-          <name>LnL7</name>
-          <url>https://github.com/LnL7</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/10492681?s=40&amp;v=4</avatar>
-          <name>Enzime</name>
-          <url>https://github.com/Enzime</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/18535642?s=40&amp;v=4</avatar>
-          <name>emilazy</name>
-          <url>https://github.com/emilazy</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/126339?s=40&amp;v=4</avatar>
-          <name>domenkozar</name>
-          <url>https://github.com/domenkozar</url>
         </contributor>
       </contributors>
     </item>
@@ -104,25 +71,106 @@
       </contributors>
     </item>
     <item>
-      <title>Mic92/sops-nix</title>
-      <link>https://github.com/Mic92/sops-nix</link>
-      <description>Atomic secret provisioning for NixOS based on sops</description>
-      <guid>https://github.com/Mic92/sops-nix</guid>
+      <title>nix-darwin/nix-darwin</title>
+      <link>https://github.com/nix-darwin/nix-darwin</link>
+      <description>Manage your macOS using Nix</description>
+      <guid>https://github.com/nix-darwin/nix-darwin</guid>
       <language>Nix</language>
       <languageColor>#7e7eff</languageColor>
-      <stars>3,352</stars>
-      <forks>249</forks>
-      <addStars>15</addStars>
+      <stars>6,153</stars>
+      <forks>687</forks>
+      <addStars>17</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/96200?s=40&amp;v=4</avatar>
-          <name>Mic92</name>
-          <url>https://github.com/Mic92</url>
+          <avatar>https://avatars.githubusercontent.com/u/689294?s=40&amp;v=4</avatar>
+          <name>LnL7</name>
+          <url>https://github.com/LnL7</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4971975?s=40&amp;v=4</avatar>
-          <name>dasJ</name>
-          <url>https://github.com/dasJ</url>
+          <avatar>https://avatars.githubusercontent.com/u/10492681?s=40&amp;v=4</avatar>
+          <name>Enzime</name>
+          <url>https://github.com/Enzime</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/18535642?s=40&amp;v=4</avatar>
+          <name>emilazy</name>
+          <url>https://github.com/emilazy</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/126339?s=40&amp;v=4</avatar>
+          <name>domenkozar</name>
+          <url>https://github.com/domenkozar</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>microvm-nix/microvm.nix</title>
+      <link>https://github.com/microvm-nix/microvm.nix</link>
+      <description>NixOS MicroVMs</description>
+      <guid>https://github.com/microvm-nix/microvm.nix</guid>
+      <language>Nix</language>
+      <languageColor>#7e7eff</languageColor>
+      <stars>3,167</stars>
+      <forks>252</forks>
+      <addStars>19</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/12923?s=40&amp;v=4</avatar>
+          <name>astro</name>
+          <url>https://github.com/astro</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7258858?s=40&amp;v=4</avatar>
+          <name>SuperSandro2000</name>
+          <url>https://github.com/SuperSandro2000</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/14830?s=40&amp;v=4</avatar>
+          <name>Ramblurr</name>
+          <url>https://github.com/Ramblurr</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/50653293?s=40&amp;v=4</avatar>
+          <name>mksafavi</name>
+          <url>https://github.com/mksafavi</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>nix-community/home-manager</title>
+      <link>https://github.com/nix-community/home-manager</link>
+      <description>Manage a user environment using Nix [maintainer=@khaneliman, @rycee]</description>
+      <guid>https://github.com/nix-community/home-manager</guid>
+      <language>Nix</language>
+      <languageColor>#7e7eff</languageColor>
+      <stars>10,621</stars>
+      <forks>2,544</forks>
+      <addStars>16</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1778670?s=40&amp;v=4</avatar>
+          <name>khaneliman</name>
+          <url>https://github.com/khaneliman</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/798147?s=40&amp;v=4</avatar>
+          <name>rycee</name>
+          <url>https://github.com/rycee</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/886074?s=40&amp;v=4</avatar>
+          <name>teto</name>
+          <url>https://github.com/teto</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4323933?s=40&amp;v=4</avatar>
+          <name>ncfavier</name>
+          <url>https://github.com/ncfavier</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/20448408?s=40&amp;v=4</avatar>
+          <name>berbiche</name>
+          <url>https://github.com/berbiche</url>
         </contributor>
       </contributors>
     </item>
@@ -133,7 +181,7 @@
       <guid>https://github.com/NixOS/nixos-hardware</guid>
       <language>Nix</language>
       <languageColor>#7e7eff</languageColor>
-      <stars>3,390</stars>
+      <stars>3,391</stars>
       <forks>1,017</forks>
       <addStars>9</addStars>
       <contributors>
@@ -156,6 +204,29 @@
           <avatar>https://avatars.githubusercontent.com/u/10998835?s=40&amp;v=4</avatar>
           <name>doronbehar</name>
           <url>https://github.com/doronbehar</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>Mic92/sops-nix</title>
+      <link>https://github.com/Mic92/sops-nix</link>
+      <description>Atomic secret provisioning for NixOS based on sops</description>
+      <guid>https://github.com/Mic92/sops-nix</guid>
+      <language>Nix</language>
+      <languageColor>#7e7eff</languageColor>
+      <stars>3,352</stars>
+      <forks>249</forks>
+      <addStars>15</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/96200?s=40&amp;v=4</avatar>
+          <name>Mic92</name>
+          <url>https://github.com/Mic92</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4971975?s=40&amp;v=4</avatar>
+          <name>dasJ</name>
+          <url>https://github.com/dasJ</url>
         </contributor>
       </contributors>
     </item>

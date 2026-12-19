@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Monthly Trending",
   "description": "Monthly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 09:51:53 GMT",
+  "pubDate": "Sat, 19 Dec 2026 16:30:33 GMT",
   "items": [
     {
       "title": "LadybirdBrowser/ladybird",
@@ -10,8 +10,8 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "72,267",
-      "forks": "3,494",
+      "stars": "72,306",
+      "forks": "3,495",
       "addStars": "5,331",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "136,327",
-      "forks": "22,515",
+      "stars": "136,384",
+      "forks": "22,518",
       "addStars": "6,558",
       "contributors": [
         {
@@ -79,13 +79,50 @@
       ]
     },
     {
+      "title": "longbridge/nsh",
+      "url": "https://github.com/longbridge/nsh",
+      "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "5,185",
+      "forks": "444",
+      "addStars": "2,032",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5518?s=40&v=4",
+          "name": "huacnlee",
+          "url": "https://github.com/huacnlee"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/28998859?s=40&v=4",
+          "name": "madcodelife",
+          "url": "https://github.com/madcodelife"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/20092316?s=40&v=4",
+          "name": "sunli829",
+          "url": "https://github.com/sunli829"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/292541160?s=40&v=4",
+          "name": "yerlytech",
+          "url": "https://github.com/yerlytech"
+        }
+      ]
+    },
+    {
       "title": "anomalyco/hex",
       "url": "https://github.com/anomalyco/hex",
       "description": "Local voice dictation for mac, windows and linux",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "11,138",
-      "forks": "861",
+      "stars": "11,171",
+      "forks": "865",
       "addStars": "3,711",
       "contributors": [
         {
@@ -116,8 +153,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "22,577",
-      "forks": "1,870",
+      "stars": "22,765",
+      "forks": "1,887",
       "addStars": "14,331",
       "contributors": [
         {
@@ -148,8 +185,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "26,741",
-      "forks": "906",
+      "stars": "27,286",
+      "forks": "920",
       "addStars": "23,631",
       "contributors": [
         {
@@ -180,50 +217,13 @@
       ]
     },
     {
-      "title": "andrewyng/openworker",
-      "url": "https://github.com/andrewyng/openworker",
-      "description": "",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "23,970",
-      "forks": "3,394",
-      "addStars": "4,559",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1796239?s=40&v=4",
-          "name": "rohitprasad15",
-          "url": "https://github.com/rohitprasad15"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/41356850?s=40&v=4",
-          "name": "devikaverma",
-          "url": "https://github.com/devikaverma"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13429181?s=40&v=4",
-          "name": "rkfshakti",
-          "url": "https://github.com/rkfshakti"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/147244828?s=40&v=4",
-          "name": "Ayushdevo",
-          "url": "https://github.com/Ayushdevo"
-        }
-      ]
-    },
-    {
       "title": "FortoGraphy/prism-download-manager",
       "url": "https://github.com/FortoGraphy/prism-download-manager",
       "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,771",
-      "forks": "322",
+      "stars": "5,829",
+      "forks": "327",
       "addStars": "4,691",
       "contributors": [
         {
@@ -254,13 +254,50 @@
       ]
     },
     {
+      "title": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "23,977",
+      "forks": "3,393",
+      "addStars": "4,559",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1796239?s=40&v=4",
+          "name": "rohitprasad15",
+          "url": "https://github.com/rohitprasad15"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/41356850?s=40&v=4",
+          "name": "devikaverma",
+          "url": "https://github.com/devikaverma"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13429181?s=40&v=4",
+          "name": "rkfshakti",
+          "url": "https://github.com/rkfshakti"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/147244828?s=40&v=4",
+          "name": "Ayushdevo",
+          "url": "https://github.com/Ayushdevo"
+        }
+      ]
+    },
+    {
       "title": "herdrdev/herdr-core",
       "url": "https://github.com/herdrdev/herdr-core",
       "description": "herdr-core: terminals for coding agents",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,298",
-      "forks": "393",
+      "stars": "1,306",
+      "forks": "395",
       "addStars": "492",
       "contributors": [
         {
@@ -296,7 +333,7 @@
       "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "35,746",
+      "stars": "35,762",
       "forks": "3,713",
       "addStars": "2,619",
       "contributors": [
@@ -333,8 +370,8 @@
       "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "26,795",
-      "forks": "2,662",
+      "stars": "26,810",
+      "forks": "2,669",
       "addStars": "1,603",
       "contributors": [
         {
@@ -370,8 +407,8 @@
       "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,311",
-      "forks": "279",
+      "stars": "7,326",
+      "forks": "282",
       "addStars": "4,421",
       "contributors": [
         {
@@ -402,71 +439,39 @@
       ]
     },
     {
-      "title": "vectordotdev/vector",
-      "url": "https://github.com/vectordotdev/vector",
-      "description": "A high-performance observability data pipeline.",
+      "title": "bevyengine/bevy",
+      "url": "https://github.com/bevyengine/bevy",
+      "description": "A refreshingly simple data-driven game engine built in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "23,140",
-      "forks": "2,475",
-      "addStars": "376",
+      "stars": "50,605",
+      "forks": "5,211",
+      "addStars": "856",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/316880?s=40&v=4",
-          "name": "jszwedko",
-          "url": "https://github.com/jszwedko"
+          "avatar": "https://avatars.githubusercontent.com/u/2694663?s=40&v=4",
+          "name": "cart",
+          "url": "https://github.com/cart"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1138161?s=40&v=4",
-          "name": "pront",
-          "url": "https://github.com/pront"
+          "avatar": "https://avatars.githubusercontent.com/u/3579909?s=40&v=4",
+          "name": "alice-i-cecile",
+          "url": "https://github.com/alice-i-cecile"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1663286?s=40&v=4",
-          "name": "binarylogic",
-          "url": "https://github.com/binarylogic"
+          "avatar": "https://avatars.githubusercontent.com/u/8672791?s=40&v=4",
+          "name": "mockersf",
+          "url": "https://github.com/mockersf"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/38295417?s=40&v=4",
-          "name": "thomasqueirozb",
-          "url": "https://github.com/thomasqueirozb"
-        }
-      ]
-    },
-    {
-      "title": "ardia-browser/ardia",
-      "url": "https://github.com/ardia-browser/ardia",
-      "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "4,824",
-      "forks": "633",
-      "addStars": "2,256",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/87142457?s=40&v=4",
-          "name": "mantrakp04",
-          "url": "https://github.com/mantrakp04"
+          "avatar": "https://avatars.githubusercontent.com/u/27962798?s=40&v=4",
+          "name": "ickshonpe",
+          "url": "https://github.com/ickshonpe"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/91240327?s=40&v=4",
-          "name": "shivamhwp",
-          "url": "https://github.com/shivamhwp"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/191039812?s=40&v=4",
-          "name": "araeyn",
-          "url": "https://github.com/araeyn"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/61931072?s=40&v=4",
-          "name": "narasaka",
-          "url": "https://github.com/narasaka"
+          "avatar": "https://avatars.githubusercontent.com/u/11307157?s=40&v=4",
+          "name": "atlv24",
+          "url": "https://github.com/atlv24"
         }
       ]
     },
@@ -476,8 +481,8 @@
       "description": "The open-source CapCut alternative (with MCP).",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "28,483",
-      "forks": "3,478",
+      "stars": "28,541",
+      "forks": "3,486",
       "addStars": "9,931",
       "contributors": [
         {
@@ -508,76 +513,66 @@
       ]
     },
     {
-      "title": "ViceVerse-cz/Serein",
-      "url": "https://github.com/ViceVerse-cz/Serein",
-      "description": "Tiny, Performant & 100% Native client for Discord made in Rust",
+      "title": "vectordotdev/vector",
+      "url": "https://github.com/vectordotdev/vector",
+      "description": "A high-performance observability data pipeline.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "2,455",
-      "forks": "282",
-      "addStars": "1,074",
+      "stars": "23,141",
+      "forks": "2,475",
+      "addStars": "376",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/67194087?s=40&v=4",
-          "name": "dfrnoch",
-          "url": "https://github.com/dfrnoch"
+          "avatar": "https://avatars.githubusercontent.com/u/316880?s=40&v=4",
+          "name": "jszwedko",
+          "url": "https://github.com/jszwedko"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/1138161?s=40&v=4",
+          "name": "pront",
+          "url": "https://github.com/pront"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/64079894?s=40&v=4",
-          "name": "Atsukoro1",
-          "url": "https://github.com/Atsukoro1"
+          "avatar": "https://avatars.githubusercontent.com/u/1663286?s=40&v=4",
+          "name": "binarylogic",
+          "url": "https://github.com/binarylogic"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/26310745?s=40&v=4",
-          "name": "Undefined3301",
-          "url": "https://github.com/Undefined3301"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/86740031?s=40&v=4",
-          "name": "A0928560096",
-          "url": "https://github.com/A0928560096"
+          "avatar": "https://avatars.githubusercontent.com/u/38295417?s=40&v=4",
+          "name": "thomasqueirozb",
+          "url": "https://github.com/thomasqueirozb"
         }
       ]
     },
     {
-      "title": "longbridge/nsh",
-      "url": "https://github.com/longbridge/nsh",
-      "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
+      "title": "biomejs/biome",
+      "url": "https://github.com/biomejs/biome",
+      "description": "A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,146",
-      "forks": "444",
-      "addStars": "2,032",
+      "stars": "26,411",
+      "forks": "1,480",
+      "addStars": "457",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5518?s=40&v=4",
-          "name": "huacnlee",
-          "url": "https://github.com/huacnlee"
+          "avatar": "https://avatars.githubusercontent.com/u/602478?s=40&v=4",
+          "name": "ematipico",
+          "url": "https://github.com/ematipico"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/1808807?s=40&v=4",
+          "name": "dyc3",
+          "url": "https://github.com/dyc3"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/28998859?s=40&v=4",
-          "name": "madcodelife",
-          "url": "https://github.com/madcodelife"
+          "avatar": "https://avatars.githubusercontent.com/u/2358560?s=40&v=4",
+          "name": "Conaclos",
+          "url": "https://github.com/Conaclos"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/20092316?s=40&v=4",
-          "name": "sunli829",
-          "url": "https://github.com/sunli829"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/292541160?s=40&v=4",
-          "name": "yerlytech",
-          "url": "https://github.com/yerlytech"
+          "avatar": "https://avatars.githubusercontent.com/u/853712?s=40&v=4",
+          "name": "sebmck",
+          "url": "https://github.com/sebmck"
         }
       ]
     },
@@ -587,9 +582,9 @@
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "32,547",
-      "forks": "2,463",
-      "addStars": "31,841",
+      "stars": "32,893",
+      "forks": "2,510",
+      "addStars": "32,118",
       "contributors": [],
       "source": "trendshift"
     },
@@ -599,9 +594,9 @@
       "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "18,620",
-      "forks": "776",
-      "addStars": "16,352",
+      "stars": "19,361",
+      "forks": "808",
+      "addStars": "17,034",
       "contributors": [],
       "source": "trendshift"
     },
@@ -611,9 +606,9 @@
       "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,137",
-      "forks": "900",
-      "addStars": "13,161",
+      "stars": "15,428",
+      "forks": "939",
+      "addStars": "13,480",
       "contributors": [],
       "source": "trendshift"
     },
@@ -623,21 +618,9 @@
       "description": "Visual Studio Code, rebuilt in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "13,573",
-      "forks": "801",
-      "addStars": "12,963",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "nvdriver/nvdriver",
-      "url": "https://github.com/nvdriver/nvdriver",
-      "description": "",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "9,505",
-      "forks": "1,204",
-      "addStars": "7,909",
+      "stars": "13,672",
+      "forks": "821",
+      "addStars": "13,067",
       "contributors": [],
       "source": "trendshift"
     },
@@ -647,9 +630,21 @@
       "description": "",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "13,075",
-      "forks": "0",
-      "addStars": "13,929",
+      "stars": "17,974",
+      "forks": "1,071",
+      "addStars": "18,151",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "nvdriver/nvdriver",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "description": "",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "9,536",
+      "forks": "1,224",
+      "addStars": "7,940",
       "contributors": [],
       "source": "trendshift"
     },
@@ -659,9 +654,9 @@
       "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,524",
-      "forks": "450",
-      "addStars": "4,688",
+      "stars": "6,682",
+      "forks": "484",
+      "addStars": "4,857",
       "contributors": [],
       "source": "trendshift"
     },
@@ -671,9 +666,9 @@
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,837",
-      "forks": "742",
-      "addStars": "5,088",
+      "stars": "7,929",
+      "forks": "767",
+      "addStars": "5,164",
       "contributors": [],
       "source": "trendshift"
     },
@@ -683,9 +678,9 @@
       "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,269",
-      "forks": "361",
-      "addStars": "3,156",
+      "stars": "3,356",
+      "forks": "370",
+      "addStars": "3,238",
       "contributors": [],
       "source": "trendshift"
     },
@@ -695,9 +690,9 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "128,256",
+      "stars": "128,407",
       "forks": "8,632",
-      "addStars": "8,690",
+      "addStars": "8,837",
       "contributors": [],
       "source": "trendshift"
     },
@@ -707,9 +702,9 @@
       "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,087",
-      "forks": "426",
-      "addStars": "3,002",
+      "stars": "5,109",
+      "forks": "430",
+      "addStars": "3,020",
       "contributors": [],
       "source": "trendshift"
     },
@@ -719,9 +714,9 @@
       "description": "MCP Filesystem Tools",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "4,093",
+      "stars": "4,102",
       "forks": "231",
-      "addStars": "4,060",
+      "addStars": "4,068",
       "contributors": [],
       "source": "trendshift"
     },
@@ -731,9 +726,9 @@
       "description": "winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,036",
-      "forks": "455",
-      "addStars": "3,412",
+      "stars": "5,095",
+      "forks": "476",
+      "addStars": "3,483",
       "contributors": [],
       "source": "trendshift"
     },
@@ -743,9 +738,9 @@
       "description": "Craft Anything: understand how any software works, and craft your own.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "53,997",
-      "forks": "10,753",
-      "addStars": "7,691",
+      "stars": "54,073",
+      "forks": "10,783",
+      "addStars": "7,770",
       "contributors": [],
       "source": "trendshift"
     },
@@ -755,9 +750,9 @@
       "description": "Native desktop apps in Rust, rendered on the CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "2,397",
-      "forks": "146",
-      "addStars": "2,259",
+      "stars": "2,415",
+      "forks": "151",
+      "addStars": "2,271",
       "contributors": [],
       "source": "trendshift"
     },
@@ -767,9 +762,9 @@
       "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,297",
-      "forks": "413",
-      "addStars": "3,295",
+      "stars": "3,304",
+      "forks": "417",
+      "addStars": "3,301",
       "contributors": [],
       "source": "trendshift"
     },
@@ -779,9 +774,9 @@
       "description": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,584",
-      "forks": "356",
-      "addStars": "3,630",
+      "stars": "3,836",
+      "forks": "418",
+      "addStars": "3,834",
       "contributors": [],
       "source": "trendshift"
     },
@@ -791,9 +786,9 @@
       "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "17,497",
-      "forks": "1,513",
-      "addStars": "5,465",
+      "stars": "17,562",
+      "forks": "1,526",
+      "addStars": "5,514",
       "contributors": [],
       "source": "trendshift"
     },
@@ -803,9 +798,9 @@
       "description": "YouTube Client built with Rust & Tauri - infinite customization via community plugins.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,595",
+      "stars": "3,653",
       "forks": "76",
-      "addStars": "2,098",
+      "addStars": "2,143",
       "contributors": [],
       "source": "trendshift"
     },

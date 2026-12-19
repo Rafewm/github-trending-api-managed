@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Daily Trending",
   "description": "Daily Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 09:51:53 GMT",
+  "pubDate": "Sat, 19 Dec 2026 16:30:33 GMT",
   "items": [
     {
       "title": "fastrepl/anarlog",
@@ -10,9 +10,9 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,777",
-      "forks": "892",
-      "addStars": "24",
+      "stars": "10,934",
+      "forks": "894",
+      "addStars": "598",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/61503739?s=40&v=4",
@@ -37,19 +37,61 @@
       ]
     },
     {
-      "title": "pbakaus/impeccable",
-      "url": "https://github.com/pbakaus/impeccable",
-      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "title": "anomalyco/opencode",
+      "url": "https://github.com/anomalyco/opencode",
+      "description": "The open source coding agent.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "128,282",
-      "forks": "7,834",
-      "addStars": "418",
+      "stars": "234,450",
+      "forks": "32,240",
+      "addStars": "337",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/43004?s=40&v=4",
-          "name": "pbakaus",
-          "url": "https://github.com/pbakaus"
+          "avatar": "https://avatars.githubusercontent.com/u/63023139?s=40&v=4",
+          "name": "rekram1-node",
+          "url": "https://github.com/rekram1-node"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/826656?s=40&v=4",
+          "name": "thdxr",
+          "url": "https://github.com/thdxr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10430890?s=40&v=4",
+          "name": "Hona",
+          "url": "https://github.com/Hona"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2363879?s=40&v=4",
+          "name": "adamdotdevin",
+          "url": "https://github.com/adamdotdevin"
+        }
+      ]
+    },
+    {
+      "title": "cube-js/cube",
+      "url": "https://github.com/cube-js/cube",
+      "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "21,596",
+      "forks": "2,254",
+      "addStars": "113",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/323320?s=40&v=4",
+          "name": "paveltiunov",
+          "url": "https://github.com/paveltiunov"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/572096?s=40&v=4",
+          "name": "ovr",
+          "url": "https://github.com/ovr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3852894?s=40&v=4",
+          "name": "igorlukanin",
+          "url": "https://github.com/igorlukanin"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -57,14 +99,9 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/32850166?s=40&v=4",
-          "name": "abdulwahabone",
-          "url": "https://github.com/abdulwahabone"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-          "name": "cursoragent",
-          "url": "https://github.com/cursoragent"
+          "avatar": "https://avatars.githubusercontent.com/u/4973437?s=40&v=4",
+          "name": "vasilev-alex",
+          "url": "https://github.com/vasilev-alex"
         }
       ]
     },
@@ -74,9 +111,9 @@
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "4,824",
-      "forks": "633",
-      "addStars": "185",
+      "stars": "4,870",
+      "forks": "638",
+      "addStars": "122",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/87142457?s=40&v=4",
@@ -106,83 +143,14 @@
       ]
     },
     {
-      "title": "trycua/cua",
-      "url": "https://github.com/trycua/cua",
-      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "36,381",
-      "forks": "2,749",
-      "addStars": "123",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/195596869?s=40&v=4",
-          "name": "f-trycua",
-          "url": "https://github.com/f-trycua"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3820588?s=40&v=4",
-          "name": "ddupont808",
-          "url": "https://github.com/ddupont808"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/44902825?s=40&v=4",
-          "name": "injaneity",
-          "url": "https://github.com/injaneity"
-        }
-      ]
-    },
-    {
-      "title": "grapedjuice/ytm-rs",
-      "url": "https://github.com/grapedjuice/ytm-rs",
-      "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "5,154",
-      "forks": "464",
-      "addStars": "92",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/82706397?s=40&v=4",
-          "name": "grapedjuice",
-          "url": "https://github.com/grapedjuice"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/63070779?s=40&v=4",
-          "name": "Sukooo",
-          "url": "https://github.com/Sukooo"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/88944321?s=40&v=4",
-          "name": "Ninso112",
-          "url": "https://github.com/Ninso112"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/45769595?s=40&v=4",
-          "name": "Pelotrio",
-          "url": "https://github.com/Pelotrio"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/156310846?s=40&v=4",
-          "name": "Twil3akine",
-          "url": "https://github.com/Twil3akine"
-        }
-      ]
-    },
-    {
       "title": "longbridge/nsh",
       "url": "https://github.com/longbridge/nsh",
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,146",
+      "stars": "5,185",
       "forks": "444",
-      "addStars": "155",
+      "addStars": "124",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5518?s=40&v=4",
@@ -212,19 +180,19 @@
       ]
     },
     {
-      "title": "akitaonrails/ai-memory",
-      "url": "https://github.com/akitaonrails/ai-memory",
-      "description": "Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors",
+      "title": "degenview/degenview",
+      "url": "https://github.com/degenview/degenview",
+      "description": "Open-source TradingView alternative with Pine Script & MT5 support",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "17,146",
-      "forks": "1,353",
-      "addStars": "43",
+      "stars": "553",
+      "forks": "137",
+      "addStars": "50",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2840?s=40&v=4",
-          "name": "akitaonrails",
-          "url": "https://github.com/akitaonrails"
+          "avatar": "https://avatars.githubusercontent.com/u/205852?s=40&v=4",
+          "name": "nicoSWD",
+          "url": "https://github.com/nicoSWD"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -232,105 +200,31 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/123646616?s=40&v=4",
-          "name": "samirhvbr",
-          "url": "https://github.com/samirhvbr"
+          "avatar": "https://avatars.githubusercontent.com/u/181229696?s=40&v=4",
+          "name": "sandri-kun",
+          "url": "https://github.com/sandri-kun"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/95101505?s=40&v=4",
-          "name": "viniciusdsandrade",
-          "url": "https://github.com/viniciusdsandrade"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/65840136?s=40&v=4",
-          "name": "matheus-rodrigues00",
-          "url": "https://github.com/matheus-rodrigues00"
+          "avatar": "https://avatars.githubusercontent.com/u/40859223?s=40&v=4",
+          "name": "c-surfer",
+          "url": "https://github.com/c-surfer"
         }
       ]
     },
     {
-      "title": "oxc-project/oxc",
-      "url": "https://github.com/oxc-project/oxc",
-      "description": "⚓ A collection of high-performance JavaScript tools.",
+      "title": "FortoGraphy/prism-download-manager",
+      "url": "https://github.com/FortoGraphy/prism-download-manager",
+      "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "23,919",
-      "forks": "1,546",
-      "addStars": "26",
+      "stars": "5,829",
+      "forks": "327",
+      "addStars": "236",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1430279?s=40&v=4",
-          "name": "Boshen",
-          "url": "https://github.com/Boshen"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/557937?s=40&v=4",
-          "name": "overlookmotel",
-          "url": "https://github.com/overlookmotel"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/18101008?s=40&v=4",
-          "name": "camc314",
-          "url": "https://github.com/camc314"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/29533304?s=40&v=4",
-          "name": "Dunqing",
-          "url": "https://github.com/Dunqing"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6259812?s=40&v=4",
-          "name": "leaysgur",
-          "url": "https://github.com/leaysgur"
-        }
-      ]
-    },
-    {
-      "title": "anomalyco/opencode",
-      "url": "https://github.com/anomalyco/opencode",
-      "description": "The open source coding agent.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "234,352",
-      "forks": "32,222",
-      "addStars": "398",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/63023139?s=40&v=4",
-          "name": "rekram1-node",
-          "url": "https://github.com/rekram1-node"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/826656?s=40&v=4",
-          "name": "thdxr",
-          "url": "https://github.com/thdxr"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10430890?s=40&v=4",
-          "name": "Hona",
-          "url": "https://github.com/Hona"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2363879?s=40&v=4",
-          "name": "adamdotdevin",
-          "url": "https://github.com/adamdotdevin"
-        }
-      ]
-    },
-    {
-      "title": "peetzweg/opendisplay",
-      "url": "https://github.com/peetzweg/opendisplay",
-      "description": "Turn any screen into a second monitor: use an iPhone, iPad, Android device or spare laptop as a true extended display for your Mac or Linux computer.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "7,032",
-      "forks": "527",
-      "addStars": "27",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/839848?s=40&v=4",
-          "name": "peetzweg",
-          "url": "https://github.com/peetzweg"
+          "avatar": "https://avatars.githubusercontent.com/u/102880056?s=40&v=4",
+          "name": "FortoGraphy",
+          "url": "https://github.com/FortoGraphy"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -338,14 +232,19 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/150329?s=40&v=4",
-          "name": "jlfwong",
-          "url": "https://github.com/jlfwong"
+          "avatar": "https://avatars.githubusercontent.com/u/41591815?s=40&v=4",
+          "name": "Illumye",
+          "url": "https://github.com/Illumye"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1628422?s=40&v=4",
-          "name": "valeraOlexienko",
-          "url": "https://github.com/valeraOlexienko"
+          "avatar": "https://avatars.githubusercontent.com/u/1025552?s=40&v=4",
+          "name": "limburatorul",
+          "url": "https://github.com/limburatorul"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/95988430?s=40&v=4",
+          "name": "Vemast",
+          "url": "https://github.com/Vemast"
         }
       ]
     },
@@ -355,9 +254,9 @@
       "description": "💥 Fast State-of-the-Art Tokenizers optimized for Research and Production",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "11,433",
+      "stars": "11,437",
       "forks": "1,327",
-      "addStars": "10",
+      "addStars": "14",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1217986?s=40&v=4",
@@ -387,113 +286,29 @@
       ]
     },
     {
-      "title": "lexmount/moli",
-      "url": "https://github.com/lexmount/moli",
-      "description": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
+      "title": "GyulyVGC/sniffnet",
+      "url": "https://github.com/GyulyVGC/sniffnet",
+      "description": "Comfortably monitor your network traffic 🕵️‍♂️",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "25,264",
-      "forks": "746",
-      "addStars": "39",
+      "stars": "44,039",
+      "forks": "2,016",
+      "addStars": "42",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/31354274?s=40&v=4",
-          "name": "ldm0",
-          "url": "https://github.com/ldm0"
+          "avatar": "https://avatars.githubusercontent.com/u/100347457?s=40&v=4",
+          "name": "GyulyVGC",
+          "url": "https://github.com/GyulyVGC"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/270302213?s=40&v=4",
-          "name": "lanyue-llk",
-          "url": "https://github.com/lanyue-llk"
+          "avatar": "https://avatars.githubusercontent.com/u/101053125?s=40&v=4",
+          "name": "Crirock",
+          "url": "https://github.com/Crirock"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/13846998?s=40&v=4",
-          "name": "neosun100",
-          "url": "https://github.com/neosun100"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/157008492?s=40&v=4",
-          "name": "BibekPathak",
-          "url": "https://github.com/BibekPathak"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        }
-      ]
-    },
-    {
-      "title": "danieldaeschle/rusty-teams",
-      "url": "https://github.com/danieldaeschle/rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "3,283",
-      "forks": "350",
-      "addStars": "283",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/30751516?s=40&v=4",
-          "name": "danieldaeschle",
-          "url": "https://github.com/danieldaeschle"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5613114?s=40&v=4",
-          "name": "d0dg3r",
-          "url": "https://github.com/d0dg3r"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/264106285?s=40&v=4",
-          "name": "cseda-gullivernet",
-          "url": "https://github.com/cseda-gullivernet"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5001801?s=40&v=4",
-          "name": "sedax90",
-          "url": "https://github.com/sedax90"
-        }
-      ]
-    },
-    {
-      "title": "lencx/ChatGPT",
-      "url": "https://github.com/lencx/ChatGPT",
-      "description": "❄️ ChatGPT Desktop Application (Mac, Windows and Linux)",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "54,783",
-      "forks": "6,158",
-      "addStars": "15",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16164244?s=40&v=4",
-          "name": "lencx",
-          "url": "https://github.com/lencx"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4404609?s=40&v=4",
-          "name": "tk103331",
-          "url": "https://github.com/tk103331"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/61578883?s=40&v=4",
-          "name": "yixinBC",
-          "url": "https://github.com/yixinBC"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/49938263?s=40&v=4",
-          "name": "asheroto",
-          "url": "https://github.com/asheroto"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6962246?s=40&v=4",
-          "name": "djdarcy",
-          "url": "https://github.com/djdarcy"
+          "avatar": "https://avatars.githubusercontent.com/u/48846352?s=40&v=4",
+          "name": "joshuamegnauth54",
+          "url": "https://github.com/joshuamegnauth54"
         }
       ]
     },
@@ -503,33 +318,9 @@
       "description": "",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "13,075",
-      "forks": "0",
-      "addStars": "5,713",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "lymvista/DeskDive",
-      "url": "https://github.com/lymvista/DeskDive",
-      "description": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "3,584",
-      "forks": "356",
-      "addStars": "347",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "anomalyco/darkline",
-      "url": "https://github.com/anomalyco/darkline",
-      "description": "Darkline: a free, native PDF reader and editor",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "532",
-      "forks": "2",
-      "addStars": "148",
+      "stars": "17,974",
+      "forks": "1,071",
+      "addStars": "10,280",
       "contributors": [],
       "source": "trendshift"
     },
@@ -539,33 +330,9 @@
       "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "18,620",
-      "forks": "776",
-      "addStars": "410",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "Ray-lea/Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "26,609",
-      "forks": "877",
-      "addStars": "606",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "Minireel/HGhub",
-      "url": "https://github.com/Minireel/HGhub",
-      "description": "Plug-in media player",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "14,914",
-      "forks": "5,495",
-      "addStars": "198",
+      "stars": "19,361",
+      "forks": "808",
+      "addStars": "1,122",
       "contributors": [],
       "source": "trendshift"
     },
@@ -575,21 +342,57 @@
       "description": "Rune: Native UI framework",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "12,306",
-      "forks": "571",
-      "addStars": "189",
+      "stars": "12,537",
+      "forks": "594",
+      "addStars": "464",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "Lemxy/WinRust",
-      "url": "https://github.com/Lemxy/WinRust",
-      "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+      "title": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,524",
-      "forks": "450",
-      "addStars": "197",
+      "stars": "27,248",
+      "forks": "913",
+      "addStars": "1,171",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "description": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "3,836",
+      "forks": "418",
+      "addStars": "570",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "Minireel/HGhub",
+      "url": "https://github.com/Minireel/HGhub",
+      "description": "Plug-in media player",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "15,023",
+      "forks": "5,577",
+      "addStars": "305",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "anomalyco/darkline",
+      "url": "https://github.com/anomalyco/darkline",
+      "description": "Darkline: a free, native PDF reader and editor",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "664",
+      "forks": "34",
+      "addStars": "269",
       "contributors": [],
       "source": "trendshift"
     },
@@ -599,33 +402,33 @@
       "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,137",
-      "forks": "900",
-      "addStars": "263",
+      "stars": "15,428",
+      "forks": "939",
+      "addStars": "603",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "big-leaf-merge/steinberg-absolute-6",
-      "url": "https://github.com/big-leaf-merge/steinberg-absolute-6",
-      "description": "For Cubase and Nuendo users, Steinberg Absolute 6 is the Windows collection that installs and licenses the bundled virtual instruments and sound libraries in one place.",
+      "title": "Lemxy/WinRust",
+      "url": "https://github.com/Lemxy/WinRust",
+      "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "317",
-      "forks": "0",
-      "addStars": "71",
+      "stars": "6,682",
+      "forks": "484",
+      "addStars": "376",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "trungru1z8/otoy-octanerender-for-unity",
-      "url": "https://github.com/trungru1z8/otoy-octanerender-for-unity",
-      "description": "For Unity developers, Otoy OctaneRender for Unity renders scenes on the GPU and integrates Octane's path tracer into the Unity editor.",
+      "title": "rustyardorg/rustyard",
+      "url": "https://github.com/rustyardorg/rustyard",
+      "description": "There's a Rust alternative for that. A small native app store for Rust applications.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "316",
-      "forks": "0",
-      "addStars": "67",
+      "stars": "557",
+      "forks": "48",
+      "addStars": "175",
       "contributors": [],
       "source": "trendshift"
     },
@@ -635,45 +438,81 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "22,510",
+      "stars": "22,743",
       "forks": "2,061",
-      "addStars": "228",
+      "addStars": "435",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "New-tree07/arturia-efx-refract",
-      "url": "https://github.com/New-tree07/arturia-efx-refract",
-      "description": "For producers and sound designers, Arturia Efx Refract is the plugin that splits, pitches, and recombines audio into layered modulation effects.",
+      "title": "igorsyrbu/openboard",
+      "url": "https://github.com/igorsyrbu/openboard",
+      "description": "A native macOS project management tool",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "314",
-      "forks": "0",
-      "addStars": "66",
+      "stars": "698",
+      "forks": "148",
+      "addStars": "130",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "georgeruiz9434/eastwest-stormdrum-3",
-      "url": "https://github.com/georgeruiz9434/eastwest-stormdrum-3",
-      "description": "Stormdrum 3 is a virtual percussion instrument that delivers cinematic drum and taiko ensembles for film, TV, and game scoring.",
+      "title": "kukuvm/kuku-remote",
+      "url": "https://github.com/kukuvm/kuku-remote",
+      "description": "KuKu Remote — Open code. Your nodes. Smooth control.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "316",
-      "forks": "0",
-      "addStars": "64",
+      "stars": "1,174",
+      "forks": "141",
+      "addStars": "183",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "Jiandev271/on1-portrait-ai-2025",
-      "url": "https://github.com/Jiandev271/on1-portrait-ai-2025",
-      "description": "For portrait photographers, On1 Portrait Ai 2025 is the Windows app that retouches skin, eyes and facial features using AI face detection.",
+      "title": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "319",
-      "forks": "0",
-      "addStars": "64",
+      "stars": "128,407",
+      "forks": "8,632",
+      "addStars": "272",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "32,893",
+      "forks": "2,510",
+      "addStars": "625",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "hridaya423/kelvin",
+      "url": "https://github.com/hridaya423/kelvin",
+      "description": "KiCad, reimagined in Rust: 7x faster on KiCad's own boards, one window, and 650 MCP tools so AI agents design PCBs with you",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "475",
+      "forks": "38",
+      "addStars": "127",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "henjicc/say-it",
+      "url": "https://github.com/henjicc/say-it",
+      "description": "开源免费的全能 AI 语音工具：本地离线识别与微调润色、晃鼠悬浮球、选区改写、智能助手、音视频字幕校对与实时双语字幕",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "309",
+      "forks": "23",
+      "addStars": "111",
       "contributors": [],
       "source": "trendshift"
     },
@@ -683,57 +522,45 @@
       "description": "Fxpansion BFD3 is a drum production and acoustic drum sample library tool for Windows. Includes multi-mic drum kits, groove and fill libraries, and per-piece mixer processing.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "312",
+      "stars": "362",
       "forks": "0",
-      "addStars": "63",
+      "addStars": "109",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "gonzalezguo1987/zynewave-podium-4",
-      "url": "https://github.com/gonzalezguo1987/zynewave-podium-4",
-      "description": "For audio engineers arranging multitrack sessions, Zynewave Podium 4 is the Windows DAW that combines a modular mixer with integrated sequencing and mastering.",
+      "title": "Labgr0up/presonus-studio-one-7-prime",
+      "url": "https://github.com/Labgr0up/presonus-studio-one-7-prime",
+      "description": "For home studio musicians, PreSonus Studio One 7 Prime is the free Windows DAW that records, edits, and mixes multitrack audio and MIDI projects.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "310",
+      "stars": "358",
       "forks": "0",
-      "addStars": "63",
+      "addStars": "109",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "vargasbhavesh838/eastwest-fab-four",
-      "url": "https://github.com/vargasbhavesh838/eastwest-fab-four",
-      "description": "Eastwest Fab Four; Beatles-style virtual instrument for Windows desktop; four-piece drum kit emulation, vintage guitar and bass tones, and period-accurate microphone and amp models. Songwriters and producers recreating 1960s arrangements.",
+      "title": "big-leaf-merge/steinberg-absolute-6",
+      "url": "https://github.com/big-leaf-merge/steinberg-absolute-6",
+      "description": "For Cubase and Nuendo users, Steinberg Absolute 6 is the Windows collection that installs and licenses the bundled virtual instruments and sound libraries in one place.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "319",
+      "stars": "361",
       "forks": "0",
-      "addStars": "63",
+      "addStars": "108",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "zhi-studio/toon-boom-storyboard-pro-24",
-      "url": "https://github.com/zhi-studio/toon-boom-storyboard-pro-24",
-      "description": "Toon Boom Storyboard Pro 24 is a storyboarding and previz tool for animation and film on Windows. Includes drawing tools, camera moves and animatics, audio tracks, and 3D scene staging.",
+      "title": "bitteamlake/impact-soundworks-ventus-winds",
+      "url": "https://github.com/bitteamlake/impact-soundworks-ventus-winds",
+      "description": "Samples breath-driven woodwind articulations and phrase-based performances for cinematic scores in Ventus Winds.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "313",
+      "stars": "360",
       "forks": "0",
-      "addStars": "62",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "Stackcommitsoft/blender-4-3",
-      "url": "https://github.com/Stackcommitsoft/blender-4-3",
-      "description": "Blender 4.3 is open source 3D creation software that models, sculpts, and renders animation and visual effects for film and games.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "321",
-      "forks": "0",
-      "addStars": "62",
+      "addStars": "107",
       "contributors": [],
       "source": "trendshift"
     },
@@ -743,45 +570,33 @@
       "description": "Autodesk AutoCAD Map 3D 2026 is Autodesk's GIS-focused CAD platform for Windows, combining map data with drafting tools and supporting spatial queries and coordinate system transforms.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "310",
+      "stars": "359",
       "forks": "0",
-      "addStars": "62",
+      "addStars": "106",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "azevedoirfan63/magix-movie-studio-2026-suite",
-      "url": "https://github.com/azevedoirfan63/magix-movie-studio-2026-suite",
-      "description": "For video editors working on personal projects, Magix Movie Studio 2026 Suite is the Windows app that edits footage, mixes audio, and exports finished video.",
+      "title": "bobbybell93/cyberlink-director-suite-365",
+      "url": "https://github.com/bobbybell93/cyberlink-director-suite-365",
+      "description": "Cyberlink Director Suite 365 is an all-in-one video and photo editing suite for Windows. Includes PowerDirector, PhotoDirector, AudioDirector and ColorDirector with 360-degree editing, multi-cam and keyframe controls.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "320",
+      "stars": "362",
       "forks": "0",
-      "addStars": "62",
+      "addStars": "106",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "menonvolkan/epic-games-twinmotion-2025",
-      "url": "https://github.com/menonvolkan/epic-games-twinmotion-2025",
-      "description": "Twinmotion 2025; real-time architectural visualization for Windows desktop; one-click Datasmith import, path tracing and VR walkthroughs, large-scene library. Architects, visualization artists and design teams.",
+      "title": "fandisystems79/heavyocity-punish",
+      "url": "https://github.com/fandisystems79/heavyocity-punish",
+      "description": "Heavyocity Punish delivers the company's harmonic distortion processor to Windows mix engineers, built around two independent distortion stages and a streamlined tone control.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "317",
+      "stars": "359",
       "forks": "0",
-      "addStars": "62",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "High-repo-hub/movavi-slideshow-maker-2025",
-      "url": "https://github.com/High-repo-hub/movavi-slideshow-maker-2025",
-      "description": "Movavi Slideshow Maker 2025 builds on the company's slideshow editor for Windows, with an expanded transitions library and audio-synced slide timing for quick photo-to-video projects.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "313",
-      "forks": "0",
-      "addStars": "62",
+      "addStars": "106",
       "contributors": [],
       "source": "trendshift"
     }

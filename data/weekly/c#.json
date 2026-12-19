@@ -2,17 +2,54 @@
   "title": "GitHub C# Languages Weekly Trending",
   "description": "Weekly Trending of C# Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 09:51:53 GMT",
+  "pubDate": "Sat, 19 Dec 2026 16:30:33 GMT",
   "items": [
+    {
+      "title": "antirez/ds4",
+      "url": "https://github.com/antirez/ds4",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "24,795",
+      "forks": "2,445",
+      "addStars": "75",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/65632?s=40&v=4",
+          "name": "antirez",
+          "url": "https://github.com/antirez"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/260404?s=40&v=4",
+          "name": "kernelpool",
+          "url": "https://github.com/kernelpool"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6874658?s=40&v=4",
+          "name": "kyuz0",
+          "url": "https://github.com/kyuz0"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1069210?s=40&v=4",
+          "name": "ivanfioravanti",
+          "url": "https://github.com/ivanfioravanti"
+        }
+      ]
+    },
     {
       "title": "php/php-src",
       "url": "https://github.com/php/php-src",
       "description": "The PHP Interpreter",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "42,012",
-      "forks": "8,567",
-      "addStars": "24",
+      "stars": "42,014",
+      "forks": "8,570",
+      "addStars": "90",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2510034?s=40&v=4",
@@ -47,8 +84,8 @@
       "description": "Source code for Oracle VirtualBox",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,694",
-      "forks": "377",
+      "stars": "1,700",
+      "forks": "383",
       "addStars": "43",
       "contributors": [
         {
@@ -79,209 +116,113 @@
       ]
     },
     {
-      "title": "madler/zlib",
-      "url": "https://github.com/madler/zlib",
-      "description": "A massively spiffy yet delicately unobtrusive compression library.",
+      "title": "meta/zstd",
+      "url": "https://github.com/meta/zstd",
+      "description": "Zstandard - Fast real-time compression algorithm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "7,435",
-      "forks": "2,959",
-      "addStars": "16",
+      "stars": "28,527",
+      "forks": "2,780",
+      "addStars": "6",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/240717?s=40&v=4",
-          "name": "madler",
-          "url": "https://github.com/madler"
+          "avatar": "https://avatars.githubusercontent.com/u/750081?s=40&v=4",
+          "name": "Cyan4973",
+          "url": "https://github.com/Cyan4973"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1364432?s=40&v=4",
-          "name": "nmoinvaz",
-          "url": "https://github.com/nmoinvaz"
+          "avatar": "https://avatars.githubusercontent.com/u/6619134?s=40&v=4",
+          "name": "terrelln",
+          "url": "https://github.com/terrelln"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/58823072?s=40&v=4",
-          "name": "reytchison",
-          "url": "https://github.com/reytchison"
+          "avatar": "https://avatars.githubusercontent.com/u/15112322?s=40&v=4",
+          "name": "inikep",
+          "url": "https://github.com/inikep"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/69324626?s=40&v=4",
-          "name": "Chi-Iroh",
-          "url": "https://github.com/Chi-Iroh"
+          "avatar": "https://avatars.githubusercontent.com/u/1154694?s=40&v=4",
+          "name": "felixhandte",
+          "url": "https://github.com/felixhandte"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/3234522?s=40&v=4",
-          "name": "DimitriPapadopoulos",
-          "url": "https://github.com/DimitriPapadopoulos"
+          "avatar": "https://avatars.githubusercontent.com/u/7366343?s=40&v=4",
+          "name": "stellamplau",
+          "url": "https://github.com/stellamplau"
         }
       ]
     },
     {
-      "title": "henrypp/memreduct",
-      "url": "https://github.com/henrypp/memreduct",
-      "description": "Lightweight real-time memory management application to monitor and clean system memory on your computer.",
+      "title": "systemd/systemd",
+      "url": "https://github.com/systemd/systemd",
+      "description": "The systemd System and Service Manager",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "11,750",
-      "forks": "659",
-      "addStars": "38",
+      "stars": "17,139",
+      "forks": "4,943",
+      "addStars": "5",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/3902025?s=40&v=4",
-          "name": "henrypp",
-          "url": "https://github.com/henrypp"
+          "avatar": "https://avatars.githubusercontent.com/u/2130732?s=40&v=4",
+          "name": "poettering",
+          "url": "https://github.com/poettering"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/9822340?s=40&v=4",
-          "name": "tony8077616",
-          "url": "https://github.com/tony8077616"
+          "avatar": "https://avatars.githubusercontent.com/u/14157143?s=40&v=4",
+          "name": "yuwata",
+          "url": "https://github.com/yuwata"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/38822500?s=40&v=4",
-          "name": "KOZ39",
-          "url": "https://github.com/KOZ39"
+          "avatar": "https://avatars.githubusercontent.com/u/349618?s=40&v=4",
+          "name": "keszybz",
+          "url": "https://github.com/keszybz"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/10962709?s=40&v=4",
-          "name": "StoyanDimitrov",
-          "url": "https://github.com/StoyanDimitrov"
+          "avatar": "https://avatars.githubusercontent.com/u/782193?s=40&v=4",
+          "name": "bluca",
+          "url": "https://github.com/bluca"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/28815455?s=40&v=4",
-          "name": "Marian-SK",
-          "url": "https://github.com/Marian-SK"
+          "avatar": "https://avatars.githubusercontent.com/u/9395011?s=40&v=4",
+          "name": "daandemeyer",
+          "url": "https://github.com/daandemeyer"
         }
       ]
     },
     {
-      "title": "antirez/ds4",
-      "url": "https://github.com/antirez/ds4",
-      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "title": "PureDarwin/PureDarwin",
+      "url": "https://github.com/PureDarwin/PureDarwin",
+      "description": "Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "24,738",
-      "forks": "2,440",
-      "addStars": "75",
+      "stars": "3,410",
+      "forks": "281",
+      "addStars": "41",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/65632?s=40&v=4",
-          "name": "antirez",
-          "url": "https://github.com/antirez"
+          "avatar": "https://avatars.githubusercontent.com/u/78507032?s=40&v=4",
+          "name": "Vali0004",
+          "url": "https://github.com/Vali0004"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/260404?s=40&v=4",
-          "name": "kernelpool",
-          "url": "https://github.com/kernelpool"
+          "avatar": "https://avatars.githubusercontent.com/u/1915951?s=40&v=4",
+          "name": "wjk",
+          "url": "https://github.com/wjk"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/6336819?s=40&v=4",
+          "name": "TheNightmanCodeth",
+          "url": "https://github.com/TheNightmanCodeth"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/6874658?s=40&v=4",
-          "name": "kyuz0",
-          "url": "https://github.com/kyuz0"
+          "avatar": "https://avatars.githubusercontent.com/u/19699320?s=40&v=4",
+          "name": "RossComputerGuy",
+          "url": "https://github.com/RossComputerGuy"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1069210?s=40&v=4",
-          "name": "ivanfioravanti",
-          "url": "https://github.com/ivanfioravanti"
-        }
-      ]
-    },
-    {
-      "title": "MacsInSpace/mib-cluster-map",
-      "url": "https://github.com/MacsInSpace/mib-cluster-map",
-      "description": "Your phone's map on the digital cluster of VW-group cars with a Harman MIB2/MIB2.5: FREE! Android Auto and Car Play (testing) maps, or turn-arrow, SD-card installer. Pulling as many other projects fixes and ideas as we can find to build support for the widest supporting range of cars. Credits below.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "433",
-      "forks": "48",
-      "addStars": "31",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5847867?s=40&v=4",
-          "name": "MacsInSpace",
-          "url": "https://github.com/MacsInSpace"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/59699570?s=40&v=4",
-          "name": "Flux-Hub",
-          "url": "https://github.com/Flux-Hub"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7924474?s=40&v=4",
-          "name": "kashavsehra",
-          "url": "https://github.com/kashavsehra"
-        }
-      ]
-    },
-    {
-      "title": "tr4m0ryp/tr4mpass",
-      "url": "https://github.com/tr4m0ryp/tr4mpass",
-      "description": "Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "1,758",
-      "forks": "433",
-      "addStars": "12",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/175369445?s=40&v=4",
-          "name": "tr4m0ryp",
-          "url": "https://github.com/tr4m0ryp"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/64815950?s=40&v=4",
-          "name": "Apocrypha12",
-          "url": "https://github.com/Apocrypha12"
-        }
-      ]
-    },
-    {
-      "title": "coolsnowwolf/lede",
-      "url": "https://github.com/coolsnowwolf/lede",
-      "description": "Lean's LEDE source",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "31,618",
-      "forks": "18,915",
-      "addStars": "4",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/31687149?s=40&v=4",
-          "name": "coolsnowwolf",
-          "url": "https://github.com/coolsnowwolf"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/42570690?s=40&v=4",
-          "name": "aiamadeus",
-          "url": "https://github.com/aiamadeus"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9948313?s=40&v=4",
-          "name": "dangowrt",
-          "url": "https://github.com/dangowrt"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/70857188?s=40&v=4",
-          "name": "Beginner-Go",
-          "url": "https://github.com/Beginner-Go"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2529314?s=40&v=4",
-          "name": "nbd168",
-          "url": "https://github.com/nbd168"
+          "avatar": "https://avatars.githubusercontent.com/u/13679472?s=40&v=4",
+          "name": "csekel",
+          "url": "https://github.com/csekel"
         }
       ]
     },
@@ -291,8 +232,8 @@
       "description": "General purpose TLS and crypto library",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "31,746",
-      "forks": "11,741",
+      "stars": "31,747",
+      "forks": "11,742",
       "addStars": "6",
       "contributors": [
         {
@@ -323,14 +264,226 @@
       ]
     },
     {
+      "title": "KernelSU-Next/KernelSU-Next",
+      "url": "https://github.com/KernelSU-Next/KernelSU-Next",
+      "description": "An advanced Kernel based root solution for Android",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "5,263",
+      "forks": "1,377",
+      "addStars": "20",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4233744?s=40&v=4",
+          "name": "tiann",
+          "url": "https://github.com/tiann"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/33044977?s=40&v=4",
+          "name": "rifsxd",
+          "url": "https://github.com/rifsxd"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/271129047?s=40&v=4",
+          "name": "inforcqb-self",
+          "url": "https://github.com/inforcqb-self"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/30978685?s=40&v=4",
+          "name": "Ylarod",
+          "url": "https://github.com/Ylarod"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/56485584?s=40&v=4",
+          "name": "5ec1cff",
+          "url": "https://github.com/5ec1cff"
+        }
+      ]
+    },
+    {
+      "title": "MacsInSpace/mib-cluster-map",
+      "url": "https://github.com/MacsInSpace/mib-cluster-map",
+      "description": "Your phone's map on the digital cluster of VW-group cars with a Harman MIB2/MIB2.5: FREE! Android Auto and Car Play (testing) maps, or turn-arrow, SD-card installer. Pulling as many other projects fixes and ideas as we can find to build support for the widest supporting range of cars. Credits below.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "436",
+      "forks": "48",
+      "addStars": "31",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5847867?s=40&v=4",
+          "name": "MacsInSpace",
+          "url": "https://github.com/MacsInSpace"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/59699570?s=40&v=4",
+          "name": "Flux-Hub",
+          "url": "https://github.com/Flux-Hub"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7924474?s=40&v=4",
+          "name": "kashavsehra",
+          "url": "https://github.com/kashavsehra"
+        }
+      ]
+    },
+    {
+      "title": "valkey-io/valkey",
+      "url": "https://github.com/valkey-io/valkey",
+      "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "28,086",
+      "forks": "1,579",
+      "addStars": "8",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/65632?s=40&v=4",
+          "name": "antirez",
+          "url": "https://github.com/antirez"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/22811481?s=40&v=4",
+          "name": "enjoy-binbin",
+          "url": "https://github.com/enjoy-binbin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7045099?s=40&v=4",
+          "name": "oranagra",
+          "url": "https://github.com/oranagra"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9845?s=40&v=4",
+          "name": "pietern",
+          "url": "https://github.com/pietern"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/34459052?s=40&v=4",
+          "name": "madolson",
+          "url": "https://github.com/madolson"
+        }
+      ]
+    },
+    {
+      "title": "openwrt/openwrt",
+      "url": "https://github.com/openwrt/openwrt",
+      "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "29,722",
+      "forks": "13,732",
+      "addStars": "15",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/19352056?s=40&v=4",
+          "name": "juhosg",
+          "url": "https://github.com/juhosg"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2529314?s=40&v=4",
+          "name": "nbd168",
+          "url": "https://github.com/nbd168"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1110044?s=40&v=4",
+          "name": "ffainelli",
+          "url": "https://github.com/ffainelli"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/78494?s=40&v=4",
+          "name": "hauke",
+          "url": "https://github.com/hauke"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2528802?s=40&v=4",
+          "name": "jow-",
+          "url": "https://github.com/jow-"
+        }
+      ]
+    },
+    {
+      "title": "DeusData/codebase-memory-mcp",
+      "url": "https://github.com/DeusData/codebase-memory-mcp",
+      "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "50,175",
+      "forks": "4,182",
+      "addStars": "40",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81762164?s=40&v=4",
+          "name": "DeusData",
+          "url": "https://github.com/DeusData"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/72750828?s=40&v=4",
+          "name": "BernhardJackiewicz",
+          "url": "https://github.com/BernhardJackiewicz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/144919470?s=40&v=4",
+          "name": "DavidHLP",
+          "url": "https://github.com/DavidHLP"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7033942?s=40&v=4",
+          "name": "GDemay",
+          "url": "https://github.com/GDemay"
+        }
+      ]
+    },
+    {
+      "title": "ESPARGOS/esp-sdr",
+      "url": "https://github.com/ESPARGOS/esp-sdr",
+      "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "1,616",
+      "forks": "229",
+      "addStars": "78",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1311964?s=40&v=4",
+          "name": "Jeija",
+          "url": "https://github.com/Jeija"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12879385?s=40&v=4",
+          "name": "14sea",
+          "url": "https://github.com/14sea"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16337823?s=40&v=4",
+          "name": "zodoczi",
+          "url": "https://github.com/zodoczi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
       "title": "Zaneris/passenger",
       "url": "https://github.com/Zaneris/passenger",
       "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
       "language": "C#",
       "languageColor": "",
-      "stars": "2,319",
-      "forks": "166",
-      "addStars": "1,200",
+      "stars": "2,339",
+      "forks": "171",
+      "addStars": "1,220",
       "contributors": [],
       "source": "trendshift"
     },
@@ -340,9 +493,9 @@
       "description": "Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..",
       "language": "C#",
       "languageColor": "",
-      "stars": "37,540",
-      "forks": "2,169",
-      "addStars": "1,568",
+      "stars": "37,598",
+      "forks": "2,178",
+      "addStars": "1,624",
       "contributors": [],
       "source": "trendshift"
     },
@@ -352,9 +505,9 @@
       "description": "Browser editor for homelab network diagrams that knows switch ports, VLANs, servers and VMs. Describe your lab or let an AI do it, then fine-tune by drag and drop. C#/Blazor.",
       "language": "C#",
       "languageColor": "",
-      "stars": "2,907",
-      "forks": "246",
-      "addStars": "429",
+      "stars": "2,922",
+      "forks": "258",
+      "addStars": "449",
       "contributors": [],
       "source": "trendshift"
     },
@@ -364,9 +517,9 @@
       "description": "鸽子下载 —— Windows 上的四网盘下载器，支持夸克、UC、阿里云盘、迅雷云盘，可分享链接解析、免转存直链、多连接并发、边下边播与断点续传。",
       "language": "C#",
       "languageColor": "",
-      "stars": "6,018",
-      "forks": "603",
-      "addStars": "717",
+      "stars": "6,047",
+      "forks": "608",
+      "addStars": "744",
       "contributors": [],
       "source": "trendshift"
     },
@@ -376,9 +529,9 @@
       "description": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac",
       "language": "C#",
       "languageColor": "",
-      "stars": "4,310",
-      "forks": "303",
-      "addStars": "720",
+      "stars": "4,339",
+      "forks": "307",
+      "addStars": "747",
       "contributors": [],
       "source": "trendshift"
     },
@@ -388,9 +541,9 @@
       "description": "Pure C# cross-platform UI engine: .awaui components, CSS, self-drawn rendering, and built-in DevTools.",
       "language": "C#",
       "languageColor": "",
-      "stars": "402",
-      "forks": "42",
-      "addStars": "250",
+      "stars": "405",
+      "forks": "43",
+      "addStars": "254",
       "contributors": [],
       "source": "trendshift"
     },
@@ -400,9 +553,9 @@
       "description": "A free, open-source Windows desktop organizer with native-feeling WinUI 3 widgets.",
       "language": "C#",
       "languageColor": "",
-      "stars": "11,466",
+      "stars": "11,495",
       "forks": "665",
-      "addStars": "472",
+      "addStars": "499",
       "contributors": [],
       "source": "trendshift"
     },
@@ -412,9 +565,9 @@
       "description": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
       "language": "C#",
       "languageColor": "",
-      "stars": "123,177",
+      "stars": "123,209",
       "forks": "17,110",
-      "addStars": "446",
+      "addStars": "480",
       "contributors": [],
       "source": "trendshift"
     },
@@ -424,9 +577,9 @@
       "description": "Event-driven algorithmic trading engine for .NET. Write a strategy once and run it unchanged in backtest, paper and live trading, deterministic, with fixed-point money and adapters for Binance, Bybit, OKX, Kraken, Bitget, Gate, KuCoin and Hyperliquid.",
       "language": "C#",
       "languageColor": "",
-      "stars": "831",
-      "forks": "248",
-      "addStars": "264",
+      "stars": "844",
+      "forks": "288",
+      "addStars": "277",
       "contributors": [],
       "source": "trendshift"
     },
@@ -436,9 +589,9 @@
       "description": "Windows 10/11 原生任务栏音乐胶囊、独立桌面卡片与 3D 逐字歌词伴侣（水波纹调音 · 28 款动态光影专注模式 · 零注入）| Native Windows taskbar lyrics & floating music companion",
       "language": "C#",
       "languageColor": "",
-      "stars": "262",
+      "stars": "281",
       "forks": "5",
-      "addStars": "203",
+      "addStars": "221",
       "contributors": [],
       "source": "trendshift"
     },
@@ -448,9 +601,9 @@
       "description": "Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy of Kenshi.",
       "language": "C#",
       "languageColor": "",
-      "stars": "393",
-      "forks": "71",
-      "addStars": "180",
+      "stars": "402",
+      "forks": "79",
+      "addStars": "189",
       "contributors": [],
       "source": "trendshift"
     },
@@ -460,9 +613,9 @@
       "description": "",
       "language": "C#",
       "languageColor": "",
-      "stars": "502",
-      "forks": "22",
-      "addStars": "287",
+      "stars": "526",
+      "forks": "24",
+      "addStars": "308",
       "contributors": [],
       "source": "trendshift"
     },
@@ -472,21 +625,9 @@
       "description": "SixM launcher: Windows installer and updater source (MPL-2.0) and alpha releases",
       "language": "C#",
       "languageColor": "",
-      "stars": "339",
+      "stars": "340",
       "forks": "3",
-      "addStars": "228",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "krezio/roomy",
-      "url": "https://github.com/krezio/roomy",
-      "description": "Your C: drive is full. Let's fix that. See what's eating your space in plain English and clean the safe stuff in one click.",
-      "language": "C#",
-      "languageColor": "",
-      "stars": "1,950",
-      "forks": "87",
-      "addStars": "307",
+      "addStars": "229",
       "contributors": [],
       "source": "trendshift"
     },
@@ -496,21 +637,21 @@
       "description": "Free, open-source Windows optimization tool for performance, privacy, and simplicity.",
       "language": "C#",
       "languageColor": "",
-      "stars": "14,517",
+      "stars": "14,572",
       "forks": "687",
-      "addStars": "248",
+      "addStars": "300",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "isaac-btw/AmericasLauncher",
-      "url": "https://github.com/isaac-btw/AmericasLauncher",
-      "description": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built in.",
+      "title": "krezio/roomy",
+      "url": "https://github.com/krezio/roomy",
+      "description": "Your C: drive is full. Let's fix that. See what's eating your space in plain English and clean the safe stuff in one click.",
       "language": "C#",
       "languageColor": "",
-      "stars": "3,518",
-      "forks": "315",
-      "addStars": "300",
+      "stars": "1,967",
+      "forks": "92",
+      "addStars": "328",
       "contributors": [],
       "source": "trendshift"
     },
@@ -520,9 +661,9 @@
       "description": "📦BetterGI · 更好的原神 - 自动拾取 | 自动剧情 | 全自动钓鱼(AI) | 全自动七圣召唤 | 自动伐木 | 自动刷本 | 自动采集/挖矿/锄地 | 一条龙 | 全连音游 | 自动烹饪 | 桌面分身 - UI Automation Testing Tools For Genshin Impact",
       "language": "C#",
       "languageColor": "",
-      "stars": "18,920",
+      "stars": "18,936",
       "forks": "1,536",
-      "addStars": "178",
+      "addStars": "192",
       "contributors": [],
       "source": "trendshift"
     },
@@ -532,9 +673,21 @@
       "description": "The finest Windows Optimizer",
       "language": "C#",
       "languageColor": "",
-      "stars": "18,838",
+      "stars": "18,852",
       "forks": "1,297",
-      "addStars": "180",
+      "addStars": "194",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "isaac-btw/AmericasLauncher",
+      "url": "https://github.com/isaac-btw/AmericasLauncher",
+      "description": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built in.",
+      "language": "C#",
+      "languageColor": "",
+      "stars": "3,528",
+      "forks": "316",
+      "addStars": "308",
       "contributors": [],
       "source": "trendshift"
     },
@@ -544,9 +697,45 @@
       "description": "🛠「Watt Toolkit」是一个开源跨平台的多功能 Steam 工具箱。",
       "language": "C#",
       "languageColor": "",
-      "stars": "28,454",
+      "stars": "28,466",
       "forks": "1,854",
-      "addStars": "190",
+      "addStars": "202",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "jellyfin/jellyfin",
+      "url": "https://github.com/jellyfin/jellyfin",
+      "description": "The Free Software Media System - Server Backend & API",
+      "language": "C#",
+      "languageColor": "",
+      "stars": "60,689",
+      "forks": "6,345",
+      "addStars": "210",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "ShareX/ShareX",
+      "url": "https://github.com/ShareX/ShareX",
+      "description": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.",
+      "language": "C#",
+      "languageColor": "",
+      "stars": "42,425",
+      "forks": "4,222",
+      "addStars": "235",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "dlsandy/Transub-Player",
+      "url": "https://github.com/dlsandy/Transub-Player",
+      "description": "Open a video. Subtitles follow. Windows player with live dual-language subtitles.",
+      "language": "C#",
+      "languageColor": "",
+      "stars": "1,944",
+      "forks": "162",
+      "addStars": "131",
       "contributors": [],
       "source": "trendshift"
     },
@@ -563,50 +752,14 @@
       "source": "trendshift"
     },
     {
-      "title": "dlsandy/Transub-Player",
-      "url": "https://github.com/dlsandy/Transub-Player",
-      "description": "Open a video. Subtitles follow. Windows player with live dual-language subtitles.",
-      "language": "C#",
-      "languageColor": "",
-      "stars": "1,942",
-      "forks": "160",
-      "addStars": "129",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "jellyfin/jellyfin",
-      "url": "https://github.com/jellyfin/jellyfin",
-      "description": "The Free Software Media System - Server Backend & API",
-      "language": "C#",
-      "languageColor": "",
-      "stars": "60,680",
-      "forks": "6,345",
-      "addStars": "201",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "ShareX/ShareX",
-      "url": "https://github.com/ShareX/ShareX",
-      "description": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.",
-      "language": "C#",
-      "languageColor": "",
-      "stars": "42,408",
-      "forks": "4,222",
-      "addStars": "219",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
       "title": "csdjk/LcL-SilkAndShade",
       "url": "https://github.com/csdjk/LcL-SilkAndShade",
       "description": "丝与影 · Unity URP 风格化角色渲染与实时织物交互。包含卡通光照、拉伸与撕裂、飘带模拟和独立织物预览工具。",
       "language": "C#",
       "languageColor": "",
-      "stars": "145",
-      "forks": "23",
-      "addStars": "87",
+      "stars": "146",
+      "forks": "38",
+      "addStars": "88",
       "contributors": [],
       "source": "trendshift"
     }
