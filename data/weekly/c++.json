@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Weekly Trending",
   "description": "Weekly Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 11:30:48 GMT",
+  "pubDate": "Mon, 21 Dec 2026 20:46:59 GMT",
   "items": [
     {
       "title": "deepseek-ai/3FS",
@@ -10,8 +10,8 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "11,332",
-      "forks": "1,247",
+      "stars": "11,533",
+      "forks": "1,264",
       "addStars": "419",
       "contributors": [
         {
@@ -32,8 +32,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "9,007",
-      "forks": "1,512",
+      "stars": "9,142",
+      "forks": "1,536",
       "addStars": "2,155",
       "contributors": [
         {
@@ -69,7 +69,7 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,373",
+      "stars": "13,383",
       "forks": "1,171",
       "addStars": "258",
       "contributors": [
@@ -96,13 +96,45 @@
       ]
     },
     {
+      "title": "microsoft/onnxruntime",
+      "url": "https://github.com/microsoft/onnxruntime",
+      "description": "ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "242",
+      "forks": "152",
+      "addStars": "69",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/30328909?s=40&v=4",
+          "name": "tianleiwu",
+          "url": "https://github.com/tianleiwu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/18449977?s=40&v=4",
+          "name": "edgchen1",
+          "url": "https://github.com/edgchen1"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7679871?s=40&v=4",
+          "name": "fs-eire",
+          "url": "https://github.com/fs-eire"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/979079?s=40&v=4",
+          "name": "skottmckay",
+          "url": "https://github.com/skottmckay"
+        }
+      ]
+    },
+    {
       "title": "mw00/project-maya",
       "url": "https://github.com/mw00/project-maya",
       "description": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Mistral 5 Nano (95B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "4,339",
-      "forks": "658",
+      "stars": "4,353",
+      "forks": "662",
       "addStars": "400",
       "contributors": [
         {
@@ -138,8 +170,8 @@
       "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "4,939",
-      "forks": "656",
+      "stars": "4,947",
+      "forks": "659",
       "addStars": "160",
       "contributors": [
         {
@@ -175,8 +207,8 @@
       "description": "A high performance, editable terrain system for Godot 4.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "5,445",
-      "forks": "483",
+      "stars": "5,451",
+      "forks": "487",
       "addStars": "174",
       "contributors": [
         {
@@ -212,8 +244,8 @@
       "description": "Industry-standard navigation-mesh toolset for games",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "8,858",
-      "forks": "1,955",
+      "stars": "8,863",
+      "forks": "1,959",
       "addStars": "169",
       "contributors": [
         {
@@ -249,7 +281,7 @@
       "description": "Geometry library for topological robustness",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "2,521",
+      "stars": "2,522",
       "forks": "316",
       "addStars": "32",
       "contributors": [
@@ -286,8 +318,8 @@
       "description": "Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & content search (+ 350 KB MCP), SnapZones & Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline OCR & 1:1 translate, auto-zoom Studio recorder, Spacebar preview, gestures & <2 MB viewer.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "1,942",
-      "forks": "143",
+      "stars": "1,958",
+      "forks": "144",
       "addStars": "469",
       "contributors": [
         {
@@ -318,8 +350,8 @@
       "description": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "15,346",
-      "forks": "2,888",
+      "stars": "15,352",
+      "forks": "2,891",
       "addStars": "122",
       "contributors": [
         {
@@ -355,7 +387,7 @@
       "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "51,643",
+      "stars": "51,649",
       "forks": "9,499",
       "addStars": "178",
       "contributors": [
@@ -392,8 +424,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "67,113",
-      "forks": "7,510",
+      "stars": "67,325",
+      "forks": "7,527",
       "addStars": "4,537",
       "contributors": [
         {
@@ -430,7 +462,7 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "stars": "3,762",
-      "forks": "541",
+      "forks": "543",
       "addStars": "72",
       "contributors": [
         {
@@ -466,7 +498,7 @@
       "description": "llama.cpp fork for significantly improved performance on Ampere generation cards: 3090 example (temp=1): 370TPS (6.3K prefill) at 100k depth on qwen4 35a3b; 130+ tok/s at 100k depth for qwen 27b; Supports low memory (8-12gb) configs for 262k ctx with LSA. 120+ TPS, 3300+ prefill for QFN 3.8. Inkling-2-mini: 185+ TPS @100k depth",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "654",
+      "stars": "656",
       "forks": "82",
       "addStars": "84",
       "contributors": [
@@ -503,8 +535,8 @@
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "122,597",
-      "forks": "28,071",
+      "stars": "122,630",
+      "forks": "28,080",
       "addStars": "546",
       "contributors": [
         {
@@ -540,8 +572,8 @@
       "description": "llama.cpp fork with additional SOTA quants and improved performance",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "3,627",
-      "forks": "582",
+      "stars": "3,630",
+      "forks": "584",
       "addStars": "68",
       "contributors": [
         {
@@ -577,9 +609,9 @@
       "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "1,867",
-      "forks": "13",
-      "addStars": "1,802",
+      "stars": "2,547",
+      "forks": "371",
+      "addStars": "2,316",
       "contributors": [],
       "source": "trendshift"
     },
@@ -589,9 +621,9 @@
       "description": "MobiInfer runs 35B-A3B-class MoE models fully on-device on the Qualcomm Hexagon NPU, streaming experts from flash with prefetch scheduling and speculative speculation.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "639",
-      "forks": "51",
-      "addStars": "195",
+      "stars": "746",
+      "forks": "75",
+      "addStars": "283",
       "contributors": [],
       "source": "trendshift"
     },
@@ -601,9 +633,9 @@
       "description": "Open an app. You're in iOS.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "17,974",
-      "forks": "1,995",
-      "addStars": "342",
+      "stars": "18,201",
+      "forks": "2,054",
+      "addStars": "532",
       "contributors": [],
       "source": "trendshift"
     },
@@ -613,21 +645,9 @@
       "description": "search at the speed of light",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "377",
+      "stars": "405",
       "forks": "23",
-      "addStars": "106",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "wojfil/iskierka",
-      "url": "https://github.com/wojfil/iskierka",
-      "description": "The Iskierka Programming Language",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "67",
-      "forks": "0",
-      "addStars": "48",
+      "addStars": "130",
       "contributors": [],
       "source": "trendshift"
     },
@@ -637,141 +657,33 @@
       "description": "The code, training pipeline, and models that power Firefox Translations",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "431",
+      "stars": "460",
       "forks": "68",
-      "addStars": "40",
+      "addStars": "70",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "sqlsec/Snapdragon-Hackintosh",
-      "url": "https://github.com/sqlsec/Snapdragon-Hackintosh",
-      "description": "Boot macOS 27 natively on Snapdragon X Elite (Lenovo Yoga Slim 7x) · 在骁龙 X Elite 上原生运行 macOS",
+      "title": "Edge0-AI/Edge0",
+      "url": "https://github.com/Edge0-AI/Edge0",
+      "description": "Device-native foundation models: 145B on a laptop, 35B on a phone. Latent MoE, SSD-streamed weights, a router that predicts loads a step ahead. Mac, iPhone, Android, Windows.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "188",
-      "forks": "22",
-      "addStars": "62",
+      "stars": "11,423",
+      "forks": "2,657",
+      "addStars": "183",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "HloongDev/Lumedesktop",
-      "url": "https://github.com/HloongDev/Lumedesktop",
-      "description": "Lume Windows 桌面美化客户端源码（AGPL-3.0）。个性化材质目前仅支持 Windows 11 25H2 之后的版本。",
+      "title": "wojfil/iskierka",
+      "url": "https://github.com/wojfil/iskierka",
+      "description": "The Iskierka Programming Language",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "1,879",
-      "forks": "137",
-      "addStars": "90",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "yzddmr6/onepluspad-2pro-macos",
-      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos",
-      "description": "在一加平板 2 Pro（骁龙 8 至尊版）上原生运行 macOS · Native macOS on the OnePlus Pad 2 Pro (Snapdragon 8 Elite)",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "1,590",
-      "forks": "187",
-      "addStars": "88",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "kunkundi/crossdesk",
-      "url": "https://github.com/kunkundi/crossdesk",
-      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "14,576",
-      "forks": "1,635",
-      "addStars": "54",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "sfumato-ai/tela",
-      "url": "https://github.com/sfumato-ai/tela",
-      "description": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "2,707",
-      "forks": "292",
-      "addStars": "53",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "ggml-org/llama.cpp",
-      "url": "https://github.com/ggml-org/llama.cpp",
-      "description": "LLM inference in C/C++",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "140,053",
-      "forks": "25,107",
-      "addStars": "50",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "nihui/h3-ncnn-vulkan",
-      "url": "https://github.com/nihui/h3-ncnn-vulkan",
-      "description": "ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "2,717",
-      "forks": "300",
-      "addStars": "44",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "masterhej/HedgehogWSI",
-      "url": "https://github.com/masterhej/HedgehogWSI",
-      "description": "macOS low-latency Vulkan & Metal WSI presentation, JIT pacing, and raw input for Apple Silicon (MoltenVK & Mesa KosmicKrisp). Built for shadowfrag.com and open-sourced under MIT.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "125",
-      "forks": "2",
-      "addStars": "37",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "sfumato-ai/seppia",
-      "url": "https://github.com/sfumato-ai/seppia",
-      "description": "Bare-metal C++20/CUDA LLM inference for Qwen4-35B-A3B & Inkling-2-Mini — 718 tok/s live chat (906 tok/s code DFlash2, 787 tok/s Native MTP), 1M context + Vision on one 24 GiB GPU, zero Python",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "886",
-      "forks": "101",
-      "addStars": "44",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "erfanoabdi/apklayer",
-      "url": "https://github.com/erfanoabdi/apklayer",
-      "description": "Run Android APKs natively on Linux: real Android userspace, no emulator, no VM.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "118",
-      "forks": "8",
-      "addStars": "29",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "krisgfx9/Wireless-Device-Battery-Monitor",
-      "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
-      "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "8,086",
-      "forks": "678",
-      "addStars": "44",
+      "stars": "78",
+      "forks": "1",
+      "addStars": "58",
       "contributors": [],
       "source": "trendshift"
     },
@@ -781,33 +693,177 @@
       "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "2,519",
-      "forks": "331",
-      "addStars": "43",
+      "stars": "2,662",
+      "forks": "345",
+      "addStars": "180",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "nyosegawa/speech.cpp",
-      "url": "https://github.com/nyosegawa/speech.cpp",
-      "description": "Speech synthesis, speech recognition and voice activity detection for voice conversation, in C++ on ggml: Qwen3-TTS, Irodori-TTS, Qwen3-ASR, ReazonSpeech, parakeet and Silero VAD on Metal, Vulkan and the CPU, with an OpenAI-compatible server and live transcription.",
+      "title": "sqlsec/Snapdragon-Hackintosh",
+      "url": "https://github.com/sqlsec/Snapdragon-Hackintosh",
+      "description": "Boot macOS 27 natively on Snapdragon X Elite (Lenovo Yoga Slim 7x) · 在骁龙 X Elite 上原生运行 macOS",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "866",
-      "forks": "74",
-      "addStars": "31",
+      "stars": "221",
+      "forks": "24",
+      "addStars": "86",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "locraftapp/locavatar",
-      "url": "https://github.com/locraftapp/locavatar",
-      "description": "Real-time local AI avatars, powered by Vidu S3/ SenseNova-Realita (H3)/Pi H3. Runs on your device. Supports Linux, Windows, and macOS.",
+      "title": "cutetailbud/ff-ruyijs",
+      "url": "https://github.com/cutetailbud/ff-ruyijs",
+      "description": "This is a lightweight, headless browser purpose-built for AI agents (such as Codex or Claude Code) to perform browser automation tasks; it is designed to navigate through various web protection systems, login processes, and reverse-engineering scenarios",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "425",
-      "forks": "79",
-      "addStars": "35",
+      "stars": "1,577",
+      "forks": "420",
+      "addStars": "68",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "yzddmr6/onepluspad-2pro-macos",
+      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos",
+      "description": "在一加平板 2 Pro（骁龙 8 至尊版）上原生运行 macOS · Native macOS on the OnePlus Pad 2 Pro (Snapdragon 8 Elite)",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "1,645",
+      "forks": "198",
+      "addStars": "135",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "HloongDev/Lumedesktop",
+      "url": "https://github.com/HloongDev/Lumedesktop",
+      "description": "Lume Windows 桌面美化客户端源码（AGPL-3.0）。个性化材质目前仅支持 Windows 11 25H2 之后的版本。",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "1,913",
+      "forks": "140",
+      "addStars": "121",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "Mdx2025/prisma-render",
+      "url": "https://github.com/Mdx2025/prisma-render",
+      "description": "",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "117",
+      "forks": "7",
+      "addStars": "48",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "sfumato-ai/seppia",
+      "url": "https://github.com/sfumato-ai/seppia",
+      "description": "Bare-metal C++20/CUDA LLM inference for Qwen4-35B-A3B & Inkling-2-Mini — 718 tok/s live chat (906 tok/s code DFlash2, 787 tok/s Native MTP), 1M context + Vision on one 24 GiB GPU, zero Python",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "944",
+      "forks": "108",
+      "addStars": "89",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "description": "LLM inference in C/C++",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "140,095",
+      "forks": "25,107",
+      "addStars": "100",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "krisgfx9/Wireless-Device-Battery-Monitor",
+      "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+      "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "8,125",
+      "forks": "683",
+      "addStars": "84",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "sfumato-ai/tela",
+      "url": "https://github.com/sfumato-ai/tela",
+      "description": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "2,736",
+      "forks": "301",
+      "addStars": "81",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "xdr0p/stuttometer",
+      "url": "https://github.com/xdr0p/stuttometer",
+      "description": "Real-time Windows ETW micro-stutter, frame pacing, and audio glitch diagnostic utility.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "297",
+      "forks": "5",
+      "addStars": "65",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "kunkundi/crossdesk",
+      "url": "https://github.com/kunkundi/crossdesk",
+      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "14,598",
+      "forks": "1,635",
+      "addStars": "79",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "masterhej/HedgehogWSI",
+      "url": "https://github.com/masterhej/HedgehogWSI",
+      "description": "macOS low-latency Vulkan & Metal WSI presentation, JIT pacing, and raw input for Apple Silicon (MoltenVK & Mesa KosmicKrisp). Built for shadowfrag.com and open-sourced under MIT.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "139",
+      "forks": "2",
+      "addStars": "52",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "JakeATX/freeweights",
+      "url": "https://github.com/JakeATX/freeweights",
+      "description": "Zero-retraining runtime refusal-direction projection (--decensor) for llama.cpp and llamAmpere",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "115",
+      "forks": "15",
+      "addStars": "47",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "mateusseiboth/android_device_pc_x86_64",
+      "url": "https://github.com/mateusseiboth/android_device_pc_x86_64",
+      "description": "Árvore de dispositivo do LineageOS 24.0 para PCs x86_64 (instalação em pasta, boot pelo GRUB)",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "942",
+      "forks": "67",
+      "addStars": "60",
       "contributors": [],
       "source": "trendshift"
     }
