@@ -2,16 +2,38 @@
   "title": "GitHub C++ Languages Weekly Trending",
   "description": "Weekly Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 03:55:38 GMT",
+  "pubDate": "Mon, 21 Dec 2026 11:30:48 GMT",
   "items": [
+    {
+      "title": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "11,332",
+      "forks": "1,247",
+      "addStars": "419",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5056899?s=40&v=4",
+          "name": "mrin9",
+          "url": "https://github.com/mrin9"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/91060732?s=40&v=4",
+          "name": "yigitkucuk",
+          "url": "https://github.com/yigitkucuk"
+        }
+      ]
+    },
     {
       "title": "jesdga95/basalt",
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "8,920",
-      "forks": "1,501",
+      "stars": "9,007",
+      "forks": "1,512",
       "addStars": "2,155",
       "contributors": [
         {
@@ -42,35 +64,13 @@
       ]
     },
     {
-      "title": "deepseek-ai/3FS",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "11,241",
-      "forks": "1,236",
-      "addStars": "419",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5056899?s=40&v=4",
-          "name": "mrin9",
-          "url": "https://github.com/mrin9"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/91060732?s=40&v=4",
-          "name": "yigitkucuk",
-          "url": "https://github.com/yigitkucuk"
-        }
-      ]
-    },
-    {
       "title": "jrouwe/JoltPhysics",
       "url": "https://github.com/jrouwe/JoltPhysics",
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,363",
-      "forks": "1,168",
+      "stars": "13,373",
+      "forks": "1,171",
       "addStars": "258",
       "contributors": [
         {
@@ -96,119 +96,13 @@
       ]
     },
     {
-      "title": "0xShug0/audio.cpp",
-      "url": "https://github.com/0xShug0/audio.cpp",
-      "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "4,937",
-      "forks": "655",
-      "addStars": "160",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/231717474?s=40&v=4",
-          "name": "0xShug0",
-          "url": "https://github.com/0xShug0"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6817266?s=40&v=4",
-          "name": "mirek190",
-          "url": "https://github.com/mirek190"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3645104?s=40&v=4",
-          "name": "wOvAN",
-          "url": "https://github.com/wOvAN"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2651473?s=40&v=4",
-          "name": "christopherthompson81",
-          "url": "https://github.com/christopherthompson81"
-        }
-      ]
-    },
-    {
-      "title": "Niko1221/Strata",
-      "url": "https://github.com/Niko1221/Strata",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "66,953",
-      "forks": "7,487",
-      "addStars": "4,537",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/86886444?s=40&v=4",
-          "name": "Niko1221",
-          "url": "https://github.com/Niko1221"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/77289967?s=40&v=4",
-          "name": "zacharyblasczyk",
-          "url": "https://github.com/zacharyblasczyk"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/291151058?s=40&v=4",
-          "name": "RubenTorney",
-          "url": "https://github.com/RubenTorney"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1060585?s=40&v=4",
-          "name": "cobra91",
-          "url": "https://github.com/cobra91"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/196535660?s=40&v=4",
-          "name": "MarrasFederico",
-          "url": "https://github.com/MarrasFederico"
-        }
-      ]
-    },
-    {
-      "title": "yuan278501381/Tools3000",
-      "url": "https://github.com/yuan278501381/Tools3000",
-      "description": "Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & content search (+ 350 KB MCP), SnapZones & Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline OCR & 1:1 translate, auto-zoom Studio recorder, Spacebar preview, gestures & <2 MB viewer.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "1,919",
-      "forks": "143",
-      "addStars": "469",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16939037?s=40&v=4",
-          "name": "yuan278501381",
-          "url": "https://github.com/yuan278501381"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/185328696?s=40&v=4",
-          "name": "LiangDongXing-cn",
-          "url": "https://github.com/LiangDongXing-cn"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/79888848?s=40&v=4",
-          "name": "SamC1832js",
-          "url": "https://github.com/SamC1832js"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        }
-      ]
-    },
-    {
       "title": "mw00/project-maya",
       "url": "https://github.com/mw00/project-maya",
       "description": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Mistral 5 Nano (95B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "4,324",
-      "forks": "655",
+      "stars": "4,339",
+      "forks": "658",
       "addStars": "400",
       "contributors": [
         {
@@ -239,19 +133,19 @@
       ]
     },
     {
-      "title": "ClickHouse/ClickHouse",
-      "url": "https://github.com/ClickHouse/ClickHouse",
-      "description": "ClickHouse® is a real-time analytics database management system",
+      "title": "0xShug0/audio.cpp",
+      "url": "https://github.com/0xShug0/audio.cpp",
+      "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "51,640",
-      "forks": "9,494",
-      "addStars": "178",
+      "stars": "4,939",
+      "forks": "656",
+      "addStars": "160",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/18581488?s=40&v=4",
-          "name": "alexey-milovidov",
-          "url": "https://github.com/alexey-milovidov"
+          "avatar": "https://avatars.githubusercontent.com/u/231717474?s=40&v=4",
+          "name": "0xShug0",
+          "url": "https://github.com/0xShug0"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -259,19 +153,93 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/270696204?s=40&v=4",
-          "name": "groeneai",
-          "url": "https://github.com/groeneai"
+          "avatar": "https://avatars.githubusercontent.com/u/6817266?s=40&v=4",
+          "name": "mirek190",
+          "url": "https://github.com/mirek190"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/664253?s=40&v=4",
-          "name": "Algunenano",
-          "url": "https://github.com/Algunenano"
+          "avatar": "https://avatars.githubusercontent.com/u/3645104?s=40&v=4",
+          "name": "wOvAN",
+          "url": "https://github.com/wOvAN"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/3684697?s=40&v=4",
-          "name": "alesapin",
-          "url": "https://github.com/alesapin"
+          "avatar": "https://avatars.githubusercontent.com/u/2651473?s=40&v=4",
+          "name": "christopherthompson81",
+          "url": "https://github.com/christopherthompson81"
+        }
+      ]
+    },
+    {
+      "title": "TokisanGames/Terrain3D",
+      "url": "https://github.com/TokisanGames/Terrain3D",
+      "description": "A high performance, editable terrain system for Godot 4.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "5,445",
+      "forks": "483",
+      "addStars": "174",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/632766?s=40&v=4",
+          "name": "TokisanGames",
+          "url": "https://github.com/TokisanGames"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/69606701?s=40&v=4",
+          "name": "Xtarsia",
+          "url": "https://github.com/Xtarsia"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/71520018?s=40&v=4",
+          "name": "aidandavey",
+          "url": "https://github.com/aidandavey"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/165720?s=40&v=4",
+          "name": "tcoxon",
+          "url": "https://github.com/tcoxon"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/48716911?s=40&v=4",
+          "name": "outobugi",
+          "url": "https://github.com/outobugi"
+        }
+      ]
+    },
+    {
+      "title": "recastnavigation/recastnavigation",
+      "url": "https://github.com/recastnavigation/recastnavigation",
+      "description": "Industry-standard navigation-mesh toolset for games",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "8,858",
+      "forks": "1,955",
+      "addStars": "169",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1139220?s=40&v=4",
+          "name": "grahamboree",
+          "url": "https://github.com/grahamboree"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5249992?s=40&v=4",
+          "name": "memononen",
+          "url": "https://github.com/memononen"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7887810?s=40&v=4",
+          "name": "jakobbotsch",
+          "url": "https://github.com/jakobbotsch"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/154886?s=40&v=4",
+          "name": "hymerman",
+          "url": "https://github.com/hymerman"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6347179?s=40&v=4",
+          "name": "axelrodR",
+          "url": "https://github.com/axelrodR"
         }
       ]
     },
@@ -281,7 +249,7 @@
       "description": "Geometry library for topological robustness",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "2,520",
+      "stars": "2,521",
       "forks": "316",
       "addStars": "32",
       "contributors": [
@@ -313,113 +281,34 @@
       ]
     },
     {
-      "title": "qbittorrent/qBittorrent",
-      "url": "https://github.com/qbittorrent/qBittorrent",
-      "description": "qBittorrent BitTorrent client",
+      "title": "yuan278501381/Tools3000",
+      "url": "https://github.com/yuan278501381/Tools3000",
+      "description": "Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & content search (+ 350 KB MCP), SnapZones & Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline OCR & 1:1 translate, auto-zoom Studio recorder, Spacebar preview, gestures & <2 MB viewer.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "42,914",
-      "forks": "5,099",
-      "addStars": "491",
+      "stars": "1,942",
+      "forks": "143",
+      "addStars": "469",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/9395168?s=40&v=4",
-          "name": "Chocobo1",
-          "url": "https://github.com/Chocobo1"
+          "avatar": "https://avatars.githubusercontent.com/u/16939037?s=40&v=4",
+          "name": "yuan278501381",
+          "url": "https://github.com/yuan278501381"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/273315?s=40&v=4",
-          "name": "sledgehammer999",
-          "url": "https://github.com/sledgehammer999"
+          "avatar": "https://avatars.githubusercontent.com/u/185328696?s=40&v=4",
+          "name": "LiangDongXing-cn",
+          "url": "https://github.com/LiangDongXing-cn"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5063477?s=40&v=4",
-          "name": "glassez",
-          "url": "https://github.com/glassez"
+          "avatar": "https://avatars.githubusercontent.com/u/79888848?s=40&v=4",
+          "name": "SamC1832js",
+          "url": "https://github.com/SamC1832js"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/8296030?s=40&v=4",
-          "name": "Piccirello",
-          "url": "https://github.com/Piccirello"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/394621?s=40&v=4",
-          "name": "zeule",
-          "url": "https://github.com/zeule"
-        }
-      ]
-    },
-    {
-      "title": "recastnavigation/recastnavigation",
-      "url": "https://github.com/recastnavigation/recastnavigation",
-      "description": "Industry-standard navigation-mesh toolset for games",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "8,855",
-      "forks": "1,954",
-      "addStars": "169",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1139220?s=40&v=4",
-          "name": "grahamboree",
-          "url": "https://github.com/grahamboree"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5249992?s=40&v=4",
-          "name": "memononen",
-          "url": "https://github.com/memononen"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7887810?s=40&v=4",
-          "name": "jakobbotsch",
-          "url": "https://github.com/jakobbotsch"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/154886?s=40&v=4",
-          "name": "hymerman",
-          "url": "https://github.com/hymerman"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6347179?s=40&v=4",
-          "name": "axelrodR",
-          "url": "https://github.com/axelrodR"
-        }
-      ]
-    },
-    {
-      "title": "ikawrakow/ik_llama.cpp",
-      "url": "https://github.com/ikawrakow/ik_llama.cpp",
-      "description": "llama.cpp fork with additional SOTA quants and improved performance",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "3,624",
-      "forks": "579",
-      "addStars": "68",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/48489457?s=40&v=4",
-          "name": "ikawrakow",
-          "url": "https://github.com/ikawrakow"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/262452229?s=40&v=4",
-          "name": "joelfarthing",
-          "url": "https://github.com/joelfarthing"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/18252262?s=40&v=4",
-          "name": "firecoperana",
-          "url": "https://github.com/firecoperana"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/107287165?s=40&v=4",
-          "name": "SamuelOliveirads",
-          "url": "https://github.com/SamuelOliveirads"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/124105151?s=40&v=4",
-          "name": "Nexesenex",
-          "url": "https://github.com/Nexesenex"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         }
       ]
     },
@@ -429,8 +318,8 @@
       "description": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "15,344",
-      "forks": "2,886",
+      "stars": "15,346",
+      "forks": "2,888",
       "addStars": "122",
       "contributors": [
         {
@@ -461,39 +350,76 @@
       ]
     },
     {
-      "title": "godotengine/godot",
-      "url": "https://github.com/godotengine/godot",
-      "description": "Godot Engine – Multi-platform 2D and 3D game engine",
+      "title": "ClickHouse/ClickHouse",
+      "url": "https://github.com/ClickHouse/ClickHouse",
+      "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "122,574",
-      "forks": "28,064",
-      "addStars": "546",
+      "stars": "51,643",
+      "forks": "9,499",
+      "addStars": "178",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4701338?s=40&v=4",
-          "name": "akien-mga",
-          "url": "https://github.com/akien-mga"
+          "avatar": "https://avatars.githubusercontent.com/u/18581488?s=40&v=4",
+          "name": "alexey-milovidov",
+          "url": "https://github.com/alexey-milovidov"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/17489292?s=40&v=4",
-          "name": "Repiteo",
-          "url": "https://github.com/Repiteo"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/6265307?s=40&v=4",
-          "name": "reduz",
-          "url": "https://github.com/reduz"
+          "avatar": "https://avatars.githubusercontent.com/u/270696204?s=40&v=4",
+          "name": "groeneai",
+          "url": "https://github.com/groeneai"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/7645683?s=40&v=4",
-          "name": "bruvzg",
-          "url": "https://github.com/bruvzg"
+          "avatar": "https://avatars.githubusercontent.com/u/664253?s=40&v=4",
+          "name": "Algunenano",
+          "url": "https://github.com/Algunenano"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/180032?s=40&v=4",
-          "name": "Calinou",
-          "url": "https://github.com/Calinou"
+          "avatar": "https://avatars.githubusercontent.com/u/3684697?s=40&v=4",
+          "name": "alesapin",
+          "url": "https://github.com/alesapin"
+        }
+      ]
+    },
+    {
+      "title": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "67,113",
+      "forks": "7,510",
+      "addStars": "4,537",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/86886444?s=40&v=4",
+          "name": "Niko1221",
+          "url": "https://github.com/Niko1221"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/77289967?s=40&v=4",
+          "name": "zacharyblasczyk",
+          "url": "https://github.com/zacharyblasczyk"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/291151058?s=40&v=4",
+          "name": "RubenTorney",
+          "url": "https://github.com/RubenTorney"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1060585?s=40&v=4",
+          "name": "cobra91",
+          "url": "https://github.com/cobra91"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/196535660?s=40&v=4",
+          "name": "MarrasFederico",
+          "url": "https://github.com/MarrasFederico"
         }
       ]
     },
@@ -503,7 +429,7 @@
       "description": "LiteRT, successor to TensorFlow Lite. is Google's On-device framework for high-performance ML & GenAI deployment on edge platforms, via efficient conversion, runtime, and optimization",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "3,759",
+      "stars": "3,762",
       "forks": "541",
       "addStars": "72",
       "contributors": [
@@ -535,38 +461,125 @@
       ]
     },
     {
+      "title": "JakeATX/llamAmpere",
+      "url": "https://github.com/JakeATX/llamAmpere",
+      "description": "llama.cpp fork for significantly improved performance on Ampere generation cards: 3090 example (temp=1): 370TPS (6.3K prefill) at 100k depth on qwen4 35a3b; 130+ tok/s at 100k depth for qwen 27b; Supports low memory (8-12gb) configs for 262k ctx with LSA. 120+ TPS, 3300+ prefill for QFN 3.8. Inkling-2-mini: 185+ TPS @100k depth",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "654",
+      "forks": "82",
+      "addStars": "84",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1991296?s=40&v=4",
+          "name": "ggerganov",
+          "url": "https://github.com/ggerganov"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/52750835?s=40&v=4",
+          "name": "JakeATX",
+          "url": "https://github.com/JakeATX"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7702203?s=40&v=4",
+          "name": "ngxson",
+          "url": "https://github.com/ngxson"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1629204?s=40&v=4",
+          "name": "CISC",
+          "url": "https://github.com/CISC"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/18492268?s=40&v=4",
+          "name": "JohannesGaessler",
+          "url": "https://github.com/JohannesGaessler"
+        }
+      ]
+    },
+    {
+      "title": "godotengine/godot",
+      "url": "https://github.com/godotengine/godot",
+      "description": "Godot Engine – Multi-platform 2D and 3D game engine",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "122,597",
+      "forks": "28,071",
+      "addStars": "546",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4701338?s=40&v=4",
+          "name": "akien-mga",
+          "url": "https://github.com/akien-mga"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17489292?s=40&v=4",
+          "name": "Repiteo",
+          "url": "https://github.com/Repiteo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6265307?s=40&v=4",
+          "name": "reduz",
+          "url": "https://github.com/reduz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7645683?s=40&v=4",
+          "name": "bruvzg",
+          "url": "https://github.com/bruvzg"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/180032?s=40&v=4",
+          "name": "Calinou",
+          "url": "https://github.com/Calinou"
+        }
+      ]
+    },
+    {
+      "title": "ikawrakow/ik_llama.cpp",
+      "url": "https://github.com/ikawrakow/ik_llama.cpp",
+      "description": "llama.cpp fork with additional SOTA quants and improved performance",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "3,627",
+      "forks": "582",
+      "addStars": "68",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/48489457?s=40&v=4",
+          "name": "ikawrakow",
+          "url": "https://github.com/ikawrakow"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/262452229?s=40&v=4",
+          "name": "joelfarthing",
+          "url": "https://github.com/joelfarthing"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/18252262?s=40&v=4",
+          "name": "firecoperana",
+          "url": "https://github.com/firecoperana"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/107287165?s=40&v=4",
+          "name": "SamuelOliveirads",
+          "url": "https://github.com/SamuelOliveirads"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/124105151?s=40&v=4",
+          "name": "Nexesenex",
+          "url": "https://github.com/Nexesenex"
+        }
+      ]
+    },
+    {
       "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
       "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
       "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "463",
+      "stars": "1,867",
       "forks": "13",
-      "addStars": "328",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "tiann/iDroid",
-      "url": "https://github.com/tiann/iDroid",
-      "description": "Open an app. You're in iOS.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "17,719",
-      "forks": "1,995",
-      "addStars": "69",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "luxir-search/luxir",
-      "url": "https://github.com/luxir-search/luxir",
-      "description": "search at the speed of light",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "295",
-      "forks": "18",
-      "addStars": "41",
+      "addStars": "1,802",
       "contributors": [],
       "source": "trendshift"
     },
@@ -576,9 +589,33 @@
       "description": "MobiInfer runs 35B-A3B-class MoE models fully on-device on the Qualcomm Hexagon NPU, streaming experts from flash with prefetch scheduling and speculative speculation.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "499",
+      "stars": "639",
       "forks": "51",
-      "addStars": "44",
+      "addStars": "195",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "description": "Open an app. You're in iOS.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "17,974",
+      "forks": "1,995",
+      "addStars": "342",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "luxir-search/luxir",
+      "url": "https://github.com/luxir-search/luxir",
+      "description": "search at the speed of light",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "377",
+      "forks": "23",
+      "addStars": "106",
       "contributors": [],
       "source": "trendshift"
     },
@@ -588,21 +625,33 @@
       "description": "The Iskierka Programming Language",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "27",
+      "stars": "67",
       "forks": "0",
-      "addStars": "14",
+      "addStars": "48",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "yzddmr6/onepluspad-2pro-macos",
-      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos",
-      "description": "在一加平板 2 Pro（骁龙 8 至尊版）上原生运行 macOS · Native macOS on the OnePlus Pad 2 Pro (Snapdragon 8 Elite)",
+      "title": "mozilla/translations",
+      "url": "https://github.com/mozilla/translations",
+      "description": "The code, training pipeline, and models that power Firefox Translations",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "1,521",
-      "forks": "187",
-      "addStars": "20",
+      "stars": "431",
+      "forks": "68",
+      "addStars": "40",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "sqlsec/Snapdragon-Hackintosh",
+      "url": "https://github.com/sqlsec/Snapdragon-Hackintosh",
+      "description": "Boot macOS 27 natively on Snapdragon X Elite (Lenovo Yoga Slim 7x) · 在骁龙 X Elite 上原生运行 macOS",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "188",
+      "forks": "22",
+      "addStars": "62",
       "contributors": [],
       "source": "trendshift"
     },
@@ -612,21 +661,33 @@
       "description": "Lume Windows 桌面美化客户端源码（AGPL-3.0）。个性化材质目前仅支持 Windows 11 25H2 之后的版本。",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "1,801",
+      "stars": "1,879",
       "forks": "137",
-      "addStars": "17",
+      "addStars": "90",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "erfanoabdi/apklayer",
-      "url": "https://github.com/erfanoabdi/apklayer",
-      "description": "Run Android APKs natively on Linux: real Android userspace, no emulator, no VM.",
+      "title": "yzddmr6/onepluspad-2pro-macos",
+      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos",
+      "description": "在一加平板 2 Pro（骁龙 8 至尊版）上原生运行 macOS · Native macOS on the OnePlus Pad 2 Pro (Snapdragon 8 Elite)",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "96",
-      "forks": "8",
-      "addStars": "10",
+      "stars": "1,590",
+      "forks": "187",
+      "addStars": "88",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "kunkundi/crossdesk",
+      "url": "https://github.com/kunkundi/crossdesk",
+      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "14,576",
+      "forks": "1,635",
+      "addStars": "54",
       "contributors": [],
       "source": "trendshift"
     },
@@ -636,105 +697,93 @@
       "description": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "2,658",
+      "stars": "2,707",
       "forks": "292",
-      "addStars": "12",
+      "addStars": "53",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "aidserv/aid",
-      "url": "https://github.com/aidserv/aid",
-      "description": "Authorize ios device ,实现爱思助手、鲨漏验机、3utools、imazing一样安装app、iOS私有应用市场",
+      "title": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "description": "LLM inference in C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "168",
-      "forks": "59",
-      "addStars": "8",
+      "stars": "140,053",
+      "forks": "25,107",
+      "addStars": "50",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "FelipePrado0/SpartanPort",
-      "url": "https://github.com/FelipePrado0/SpartanPort",
-      "description": "SpartanPort: unofficial PC port of God of War III Remastered (PS4) for Windows and Linux (AppImage). Original x86-64 code runs directly on the CPU with a custom runtime; graphics use shadPS4's Vulkan video core. Launcher, in-game menu, controller icons and up to 240 FPS. Requires your own game dump. No game files included.",
+      "title": "nihui/h3-ncnn-vulkan",
+      "url": "https://github.com/nihui/h3-ncnn-vulkan",
+      "description": "ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "5,199",
-      "forks": "349",
-      "addStars": "9",
+      "stars": "2,717",
+      "forks": "300",
+      "addStars": "44",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "xdr0p/stuttometer",
-      "url": "https://github.com/xdr0p/stuttometer",
-      "description": "Real-time Windows ETW micro-stutter, frame pacing, and audio glitch diagnostic utility.",
+      "title": "masterhej/HedgehogWSI",
+      "url": "https://github.com/masterhej/HedgehogWSI",
+      "description": "macOS low-latency Vulkan & Metal WSI presentation, JIT pacing, and raw input for Apple Silicon (MoltenVK & Mesa KosmicKrisp). Built for shadowfrag.com and open-sourced under MIT.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "241",
-      "forks": "4",
-      "addStars": "10",
+      "stars": "125",
+      "forks": "2",
+      "addStars": "37",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "mihawk-99/PS5_Mariachii",
-      "url": "https://github.com/mihawk-99/PS5_Mariachii",
-      "description": "Independent NX2 emulator built from scratch for PS5. NOT a fork of Lichii or any Yuzu-derived project.",
+      "title": "sfumato-ai/seppia",
+      "url": "https://github.com/sfumato-ai/seppia",
+      "description": "Bare-metal C++20/CUDA LLM inference for Qwen4-35B-A3B & Inkling-2-Mini — 718 tok/s live chat (906 tok/s code DFlash2, 787 tok/s Native MTP), 1M context + Vision on one 24 GiB GPU, zero Python",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "193",
-      "forks": "9",
-      "addStars": "9",
+      "stars": "886",
+      "forks": "101",
+      "addStars": "44",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "mateusseiboth/android_device_pc_x86_64",
-      "url": "https://github.com/mateusseiboth/android_device_pc_x86_64",
-      "description": "Árvore de dispositivo do LineageOS 24.0 para PCs x86_64 (instalação em pasta, boot pelo GRUB)",
+      "title": "erfanoabdi/apklayer",
+      "url": "https://github.com/erfanoabdi/apklayer",
+      "description": "Run Android APKs natively on Linux: real Android userspace, no emulator, no VM.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "890",
-      "forks": "61",
-      "addStars": "10",
+      "stars": "118",
+      "forks": "8",
+      "addStars": "29",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "mxhm11cr/WSM",
-      "url": "https://github.com/mxhm11cr/WSM",
-      "description": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+      "title": "krisgfx9/Wireless-Device-Battery-Monitor",
+      "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+      "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "8,097",
-      "forks": "522",
-      "addStars": "10",
+      "stars": "8,086",
+      "forks": "678",
+      "addStars": "44",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "zackb/tether",
-      "url": "https://github.com/zackb/tether",
-      "description": "Linux + iPhone Continuity / iMessage / SMS",
+      "title": "petergpt/cpp-3d-styles",
+      "url": "https://github.com/petergpt/cpp-3d-styles",
+      "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "1,632",
-      "forks": "66",
-      "addStars": "8",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "mg-chao/snow-shot",
-      "url": "https://github.com/mg-chao/snow-shot",
-      "description": "Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "9,052",
-      "forks": "647",
-      "addStars": "9",
+      "stars": "2,519",
+      "forks": "331",
+      "addStars": "43",
       "contributors": [],
       "source": "trendshift"
     },
@@ -744,45 +793,21 @@
       "description": "Speech synthesis, speech recognition and voice activity detection for voice conversation, in C++ on ggml: Qwen3-TTS, Irodori-TTS, Qwen3-ASR, ReazonSpeech, parakeet and Silero VAD on Metal, Vulkan and the CPU, with an OpenAI-compatible server and live transcription.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "841",
+      "stars": "866",
       "forks": "74",
-      "addStars": "8",
+      "addStars": "31",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "deskflow/deskflow",
-      "url": "https://github.com/deskflow/deskflow",
-      "description": "Share a single keyboard and mouse between multiple computers.",
+      "title": "locraftapp/locavatar",
+      "url": "https://github.com/locraftapp/locavatar",
+      "description": "Real-time local AI avatars, powered by Vidu S3/ SenseNova-Realita (H3)/Pi H3. Runs on your device. Supports Linux, Windows, and macOS.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "32,739",
-      "forks": "3,619",
-      "addStars": "8",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "simplexai-labs/PolyStrata",
-      "url": "https://github.com/simplexai-labs/PolyStrata",
-      "description": "Run large AI models on your own PC: Qwen3.8-Flash-Next on Strata's engine, and GLM 5.3 Flash, DeepSeek V4 Flash, LFM2.5, Qwen3.6, Ornith 1.5, Gemma 4, Tiel Coder and MiniCPM-V on a second engine written for PolyStrata. One-click install for Windows and Linux, OpenAI/Anthropic API on localhost.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "2,988",
-      "forks": "411",
-      "addStars": "8",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "incoai/splash",
-      "url": "https://github.com/incoai/splash",
-      "description": "A local inference engine for Apple silicon, built around the model.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "4,617",
-      "forks": "417",
-      "addStars": "8",
+      "stars": "425",
+      "forks": "79",
+      "addStars": "35",
       "contributors": [],
       "source": "trendshift"
     }

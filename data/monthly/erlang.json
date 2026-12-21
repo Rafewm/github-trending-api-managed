@@ -2,8 +2,82 @@
   "title": "GitHub Erlang Languages Monthly Trending",
   "description": "Monthly Trending of Erlang Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 03:55:38 GMT",
+  "pubDate": "Mon, 21 Dec 2026 11:30:48 GMT",
   "items": [
+    {
+      "title": "emqx/emqx",
+      "url": "https://github.com/emqx/emqx",
+      "description": "The most scalable and reliable MQTT broker for AI, IoT, IIoT and connected vehicles",
+      "language": "Erlang",
+      "languageColor": "#B83998",
+      "stars": "17,022",
+      "forks": "2,602",
+      "addStars": "113",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/164324?s=40&v=4",
+          "name": "zmstone",
+          "url": "https://github.com/zmstone"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16166434?s=40&v=4",
+          "name": "thalesmg",
+          "url": "https://github.com/thalesmg"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1148366?s=40&v=4",
+          "name": "keynslug",
+          "url": "https://github.com/keynslug"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4236?s=40&v=4",
+          "name": "savonarola",
+          "url": "https://github.com/savonarola"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13825269?s=40&v=4",
+          "name": "hjianbo",
+          "url": "https://github.com/hjianbo"
+        }
+      ]
+    },
+    {
+      "title": "apache/couchdb",
+      "url": "https://github.com/apache/couchdb",
+      "description": "Seamless multi-primary syncing database with an intuitive HTTP/JSON API, designed for reliability",
+      "language": "Erlang",
+      "languageColor": "#B83998",
+      "stars": "7,028",
+      "forks": "1,098",
+      "addStars": "19",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/47223?s=40&v=4",
+          "name": "rnewson",
+          "url": "https://github.com/rnewson"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11321?s=40&v=4",
+          "name": "janl",
+          "url": "https://github.com/janl"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16679?s=40&v=4",
+          "name": "kocolosk",
+          "url": "https://github.com/kocolosk"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/19929?s=40&v=4",
+          "name": "davisp",
+          "url": "https://github.com/davisp"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/211822?s=40&v=4",
+          "name": "nickva",
+          "url": "https://github.com/nickva"
+        }
+      ]
+    },
     {
       "title": "erlang/otp",
       "url": "https://github.com/erlang/otp",
@@ -42,76 +116,39 @@
       ]
     },
     {
-      "title": "emqx/emqx",
-      "url": "https://github.com/emqx/emqx",
-      "description": "The most scalable and reliable MQTT broker for AI, IoT, IIoT and connected vehicles",
+      "title": "vernemq/vernemq",
+      "url": "https://github.com/vernemq/vernemq",
+      "description": "A distributed MQTT message broker based on Erlang/OTP. Built for high quality & Industrial use cases. The VerneMQ mission is active & the project maintained. Thank you for your support!",
       "language": "Erlang",
       "languageColor": "#B83998",
-      "stars": "17,021",
-      "forks": "2,602",
-      "addStars": "113",
+      "stars": "3,670",
+      "forks": "440",
+      "addStars": "17",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/164324?s=40&v=4",
-          "name": "zmstone",
-          "url": "https://github.com/zmstone"
+          "avatar": "https://avatars.githubusercontent.com/u/155396?s=40&v=4",
+          "name": "dergraf",
+          "url": "https://github.com/dergraf"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/16166434?s=40&v=4",
-          "name": "thalesmg",
-          "url": "https://github.com/thalesmg"
+          "avatar": "https://avatars.githubusercontent.com/u/679187?s=40&v=4",
+          "name": "larshesel",
+          "url": "https://github.com/larshesel"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1148366?s=40&v=4",
-          "name": "keynslug",
-          "url": "https://github.com/keynslug"
+          "avatar": "https://avatars.githubusercontent.com/u/282359?s=40&v=4",
+          "name": "ioolkos",
+          "url": "https://github.com/ioolkos"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4236?s=40&v=4",
-          "name": "savonarola",
-          "url": "https://github.com/savonarola"
+          "avatar": "https://avatars.githubusercontent.com/u/168440?s=40&v=4",
+          "name": "codeadict",
+          "url": "https://github.com/codeadict"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/13825269?s=40&v=4",
-          "name": "hjianbo",
-          "url": "https://github.com/hjianbo"
-        }
-      ]
-    },
-    {
-      "title": "apache/couchdb",
-      "url": "https://github.com/apache/couchdb",
-      "description": "Seamless multi-primary syncing database with an intuitive HTTP/JSON API, designed for reliability",
-      "language": "Erlang",
-      "languageColor": "#B83998",
-      "stars": "7,027",
-      "forks": "1,098",
-      "addStars": "19",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/47223?s=40&v=4",
-          "name": "rnewson",
-          "url": "https://github.com/rnewson"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11321?s=40&v=4",
-          "name": "janl",
-          "url": "https://github.com/janl"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16679?s=40&v=4",
-          "name": "kocolosk",
-          "url": "https://github.com/kocolosk"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/19929?s=40&v=4",
-          "name": "davisp",
-          "url": "https://github.com/davisp"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/211822?s=40&v=4",
-          "name": "nickva",
-          "url": "https://github.com/nickva"
+          "avatar": "https://avatars.githubusercontent.com/u/68608970?s=40&v=4",
+          "name": "mths1",
+          "url": "https://github.com/mths1"
         }
       ]
     },
@@ -149,43 +186,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/743187?s=40&v=4",
           "name": "cromain",
           "url": "https://github.com/cromain"
-        }
-      ]
-    },
-    {
-      "title": "vernemq/vernemq",
-      "url": "https://github.com/vernemq/vernemq",
-      "description": "A distributed MQTT message broker based on Erlang/OTP. Built for high quality & Industrial use cases. The VerneMQ mission is active & the project maintained. Thank you for your support!",
-      "language": "Erlang",
-      "languageColor": "#B83998",
-      "stars": "3,670",
-      "forks": "440",
-      "addStars": "17",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/155396?s=40&v=4",
-          "name": "dergraf",
-          "url": "https://github.com/dergraf"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/679187?s=40&v=4",
-          "name": "larshesel",
-          "url": "https://github.com/larshesel"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/282359?s=40&v=4",
-          "name": "ioolkos",
-          "url": "https://github.com/ioolkos"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/168440?s=40&v=4",
-          "name": "codeadict",
-          "url": "https://github.com/codeadict"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/68608970?s=40&v=4",
-          "name": "mths1",
-          "url": "https://github.com/mths1"
         }
       ]
     }

@@ -3,7 +3,7 @@
     <title>GitHub Zig Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Zig Languages in GitHub</description>
-    <pubDate>Mon, 21 Dec 2026 03:55:38 GMT</pubDate>
+    <pubDate>Mon, 21 Dec 2026 11:30:48 GMT</pubDate>
     <item>
       <title>lightpanda-io/browser</title>
       <link>https://github.com/lightpanda-io/browser</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/lightpanda-io/browser</guid>
       <language>Zig</language>
       <languageColor>#ec915c</languageColor>
-      <stars>43,577</stars>
+      <stars>43,587</stars>
       <forks>2,232</forks>
       <addStars>433</addStars>
       <contributors>
@@ -43,41 +43,13 @@
       </contributors>
     </item>
     <item>
-      <title>ghostty-org/ghostty</title>
-      <link>https://github.com/ghostty-org/ghostty</link>
-      <description>👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.</description>
-      <guid>https://github.com/ghostty-org/ghostty</guid>
-      <language>Zig</language>
-      <languageColor>#ec915c</languageColor>
-      <stars>65,351</stars>
-      <forks>4,106</forks>
-      <addStars>272</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1299?s=40&amp;v=4</avatar>
-          <name>mitchellh</name>
-          <url>https://github.com/mitchellh</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/740022?s=40&amp;v=4</avatar>
-          <name>jcollie</name>
-          <url>https://github.com/jcollie</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/7241851?s=40&amp;v=4</avatar>
-          <name>qwerasd205</name>
-          <url>https://github.com/qwerasd205</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>beamivalice/sushi</title>
       <link>https://github.com/beamivalice/sushi</link>
       <description>Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning technology to achieve frontier sub 4 bits compression.</description>
       <guid>https://github.com/beamivalice/sushi</guid>
       <language>Zig</language>
       <languageColor>#ec915c</languageColor>
-      <stars>732</stars>
+      <stars>740</stars>
       <forks>83</forks>
       <addStars>58</addStars>
       <contributors>
@@ -109,14 +81,75 @@
       </contributors>
     </item>
     <item>
+      <title>ashhart/TensorFold</title>
+      <link>https://github.com/ashhart/TensorFold</link>
+      <description>LLM Inference Engine for Metal, CUDA and Vulkan.</description>
+      <guid>https://github.com/ashhart/TensorFold</guid>
+      <language>Zig</language>
+      <languageColor>#ec915c</languageColor>
+      <stars>2,825</stars>
+      <forks>621</forks>
+      <addStars>79</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/71890694?s=40&amp;v=4</avatar>
+          <name>ashhart</name>
+          <url>https://github.com/ashhart</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/600316?s=40&amp;v=4</avatar>
+          <name>jschmied</name>
+          <url>https://github.com/jschmied</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/106273?s=40&amp;v=4</avatar>
+          <name>laudney</name>
+          <url>https://github.com/laudney</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/30091157?s=40&amp;v=4</avatar>
+          <name>Bizuayeu</name>
+          <url>https://github.com/Bizuayeu</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>ghostty-org/ghostty</title>
+      <link>https://github.com/ghostty-org/ghostty</link>
+      <description>👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.</description>
+      <guid>https://github.com/ghostty-org/ghostty</guid>
+      <language>Zig</language>
+      <languageColor>#ec915c</languageColor>
+      <stars>65,358</stars>
+      <forks>4,107</forks>
+      <addStars>272</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1299?s=40&amp;v=4</avatar>
+          <name>mitchellh</name>
+          <url>https://github.com/mitchellh</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/740022?s=40&amp;v=4</avatar>
+          <name>jcollie</name>
+          <url>https://github.com/jcollie</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7241851?s=40&amp;v=4</avatar>
+          <name>qwerasd205</name>
+          <url>https://github.com/qwerasd205</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>vercel-labs/fx</title>
       <link>https://github.com/vercel-labs/fx</link>
       <description>Unix like coding agent</description>
       <guid>https://github.com/vercel-labs/fx</guid>
       <language>Zig</language>
       <languageColor>#ec915c</languageColor>
-      <stars>4,396</stars>
-      <forks>515</forks>
+      <stars>4,398</stars>
+      <forks>516</forks>
       <addStars>74</addStars>
       <contributors>
         <contributor>
@@ -143,72 +176,6 @@
           <avatar>https://avatars.githubusercontent.com/u/865200?s=40&amp;v=4</avatar>
           <name>andresriancho</name>
           <url>https://github.com/andresriancho</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>ashhart/TensorFold</title>
-      <link>https://github.com/ashhart/TensorFold</link>
-      <description>LLM Inference Engine for Metal, CUDA and Vulkan.</description>
-      <guid>https://github.com/ashhart/TensorFold</guid>
-      <language>Zig</language>
-      <languageColor>#ec915c</languageColor>
-      <stars>2,820</stars>
-      <forks>618</forks>
-      <addStars>79</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/71890694?s=40&amp;v=4</avatar>
-          <name>ashhart</name>
-          <url>https://github.com/ashhart</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/600316?s=40&amp;v=4</avatar>
-          <name>jschmied</name>
-          <url>https://github.com/jschmied</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/106273?s=40&amp;v=4</avatar>
-          <name>laudney</name>
-          <url>https://github.com/laudney</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/30091157?s=40&amp;v=4</avatar>
-          <name>Bizuayeu</name>
-          <url>https://github.com/Bizuayeu</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>ddalcu/mlx-serve</title>
-      <link>https://github.com/ddalcu/mlx-serve</link>
-      <description>Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.</description>
-      <guid>https://github.com/ddalcu/mlx-serve</guid>
-      <language>Zig</language>
-      <languageColor>#ec915c</languageColor>
-      <stars>2,937</stars>
-      <forks>338</forks>
-      <addStars>69</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/869085?s=40&amp;v=4</avatar>
-          <name>ddalcu</name>
-          <url>https://github.com/ddalcu</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1197375?s=40&amp;v=4</avatar>
-          <name>STRML</name>
-          <url>https://github.com/STRML</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/197176783?s=40&amp;v=4</avatar>
-          <name>beamivalice</name>
-          <url>https://github.com/beamivalice</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
         </contributor>
       </contributors>
     </item>
@@ -257,7 +224,7 @@
       <guid>https://github.com/Loongphy/codex-auth</guid>
       <language>Zig</language>
       <languageColor>#ec915c</languageColor>
-      <stars>2,935</stars>
+      <stars>2,938</stars>
       <forks>172</forks>
       <addStars>21</addStars>
       <contributors>
@@ -290,7 +257,7 @@
       <guid>https://github.com/tigerbeetle/tigerbeetle</guid>
       <language>Zig</language>
       <languageColor>#ec915c</languageColor>
-      <stars>17,646</stars>
+      <stars>17,648</stars>
       <forks>963</forks>
       <addStars>36</addStars>
       <contributors>
@@ -322,13 +289,84 @@
       </contributors>
     </item>
     <item>
+      <title>ddalcu/mlx-serve</title>
+      <link>https://github.com/ddalcu/mlx-serve</link>
+      <description>Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.</description>
+      <guid>https://github.com/ddalcu/mlx-serve</guid>
+      <language>Zig</language>
+      <languageColor>#ec915c</languageColor>
+      <stars>2,938</stars>
+      <forks>340</forks>
+      <addStars>69</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/869085?s=40&amp;v=4</avatar>
+          <name>ddalcu</name>
+          <url>https://github.com/ddalcu</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1197375?s=40&amp;v=4</avatar>
+          <name>STRML</name>
+          <url>https://github.com/STRML</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/197176783?s=40&amp;v=4</avatar>
+          <name>beamivalice</name>
+          <url>https://github.com/beamivalice</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>evmts/guillotine</title>
+      <link>https://github.com/evmts/guillotine</link>
+      <description>An ultra-high performance and flexible EVM. Written in zig</description>
+      <guid>https://github.com/evmts/guillotine</guid>
+      <language>Zig</language>
+      <languageColor>#ec915c</languageColor>
+      <stars>180</stars>
+      <forks>6</forks>
+      <addStars>1</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/35039927?s=40&amp;v=4</avatar>
+          <name>roninjin10</name>
+          <url>https://github.com/roninjin10</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/99199454?s=40&amp;v=4</avatar>
+          <name>0xpolarzero</name>
+          <url>https://github.com/0xpolarzero</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/65916846?s=40&amp;v=4</avatar>
+          <name>actions-user</name>
+          <url>https://github.com/actions-user</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/88586482?s=40&amp;v=4</avatar>
+          <name>vladfdp</name>
+          <url>https://github.com/vladfdp</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>zml/zml</title>
       <link>https://github.com/zml/zml</link>
       <description>Any model. Any hardware. Zero compromise. Built with @ziglang / @openxla / MLIR / @bazelbuild</description>
       <guid>https://github.com/zml/zml</guid>
       <language>Zig</language>
       <languageColor>#ec915c</languageColor>
-      <stars>4,544</stars>
+      <stars>4,545</stars>
       <forks>225</forks>
       <addStars>12</addStars>
       <contributors>
@@ -360,63 +398,20 @@
       </contributors>
     </item>
     <item>
-      <title>ziglang/zig</title>
-      <link>https://github.com/ziglang/zig</link>
-      <description>Moved to Codeberg</description>
-      <guid>https://github.com/ziglang/zig</guid>
+      <title>blackboardsh/electrobun</title>
+      <link>https://github.com/blackboardsh/electrobun</link>
+      <description>Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Rust, Go, or Odin.</description>
+      <guid>https://github.com/blackboardsh/electrobun</guid>
       <language>Zig</language>
       <languageColor>#ec915c</languageColor>
-      <stars>43,478</stars>
-      <forks>3,060</forks>
-      <addStars>31</addStars>
+      <stars>13,161</stars>
+      <forks>390</forks>
+      <addStars>18</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/106511?s=40&amp;v=4</avatar>
-          <name>andrewrk</name>
-          <url>https://github.com/andrewrk</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/44076?s=40&amp;v=4</avatar>
-          <name>alexrp</name>
-          <url>https://github.com/alexrp</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1519747?s=40&amp;v=4</avatar>
-          <name>kubkon</name>
-          <url>https://github.com/kubkon</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/15308111?s=40&amp;v=4</avatar>
-          <name>Vexu</name>
-          <url>https://github.com/Vexu</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/15544577?s=40&amp;v=4</avatar>
-          <name>jacobly0</name>
-          <url>https://github.com/jacobly0</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>justrach/nanoui</title>
-      <link>https://github.com/justrach/nanoui</link>
-      <description>Desktop apps in Zig, with native UI drawn on the GPU or a web frontend</description>
-      <guid>https://github.com/justrach/nanoui</guid>
-      <language>Zig</language>
-      <languageColor>#ec915c</languageColor>
-      <stars>1,098</stars>
-      <forks>65</forks>
-      <addStars>15</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/54503978?s=40&amp;v=4</avatar>
-          <name>justrach</name>
-          <url>https://github.com/justrach</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/20767068?s=40&amp;v=4</avatar>
-          <name>MarkusSagen</name>
-          <url>https://github.com/MarkusSagen</url>
+          <avatar>https://avatars.githubusercontent.com/u/75102186?s=40&amp;v=4</avatar>
+          <name>YoavCodes</name>
+          <url>https://github.com/YoavCodes</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -424,14 +419,19 @@
           <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/295582517?s=40&amp;v=4</avatar>
-          <name>blackfloofi</name>
-          <url>https://github.com/blackfloofi</url>
+          <avatar>https://avatars.githubusercontent.com/u/56759001?s=40&amp;v=4</avatar>
+          <name>devallibus</name>
+          <url>https://github.com/devallibus</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/18431344?s=40&amp;v=4</avatar>
-          <name>jhodges10</name>
-          <url>https://github.com/jhodges10</url>
+          <avatar>https://avatars.githubusercontent.com/u/22935000?s=40&amp;v=4</avatar>
+          <name>NullDev</name>
+          <url>https://github.com/NullDev</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/61791080?s=40&amp;v=4</avatar>
+          <name>ungedenstad</name>
+          <url>https://github.com/ungedenstad</url>
         </contributor>
       </contributors>
     </item>
@@ -480,9 +480,9 @@
       <guid>https://github.com/MrTangLuyao/sniplite</guid>
       <language>Zig</language>
       <languageColor>#ec915c</languageColor>
-      <stars>1,357</stars>
+      <stars>1,392</stars>
       <forks>121</forks>
-      <addStars>11</addStars>
+      <addStars>39</addStars>
       <contributors/>
     </item>
     <item>
@@ -492,8 +492,104 @@
       <guid>https://github.com/duty1g/x64dbg-mcp-server</guid>
       <language>Zig</language>
       <languageColor>#ec915c</languageColor>
-      <stars>3,016</stars>
-      <forks>386</forks>
+      <stars>3,020</stars>
+      <forks>387</forks>
+      <addStars>9</addStars>
+      <contributors/>
+    </item>
+    <item>
+      <title>sleep3r/mtproto.zig</title>
+      <link>https://github.com/sleep3r/mtproto.zig</link>
+      <description>Keep the people you love connected — a tiny self-hosted Telegram proxy that hides in plain HTTPS</description>
+      <guid>https://github.com/sleep3r/mtproto.zig</guid>
+      <language>Zig</language>
+      <languageColor>#ec915c</languageColor>
+      <stars>2,099</stars>
+      <forks>148</forks>
+      <addStars>6</addStars>
+      <contributors/>
+    </item>
+    <item>
+      <title>ctbfl/embodied-terminal</title>
+      <link>https://github.com/ctbfl/embodied-terminal</link>
+      <description>A native macOS terminal for robotics research. </description>
+      <guid>https://github.com/ctbfl/embodied-terminal</guid>
+      <language>Zig</language>
+      <languageColor>#ec915c</languageColor>
+      <stars>8</stars>
+      <forks>0</forks>
+      <addStars>2</addStars>
+      <contributors/>
+    </item>
+    <item>
+      <title>justrach/nanoui</title>
+      <link>https://github.com/justrach/nanoui</link>
+      <description>Desktop apps in Zig, with native UI drawn on the GPU or a web frontend</description>
+      <guid>https://github.com/justrach/nanoui</guid>
+      <language>Zig</language>
+      <languageColor>#ec915c</languageColor>
+      <stars>1,098</stars>
+      <forks>68</forks>
+      <addStars>4</addStars>
+      <contributors/>
+    </item>
+    <item>
+      <title>zolotukhin/zinc</title>
+      <link>https://github.com/zolotukhin/zinc</link>
+      <description>Zig INferenCe Engine — Local LLM inference on AMD GPUs and Apple Silicon</description>
+      <guid>https://github.com/zolotukhin/zinc</guid>
+      <language>Zig</language>
+      <languageColor>#ec915c</languageColor>
+      <stars>567</stars>
+      <forks>102</forks>
+      <addStars>3</addStars>
+      <contributors/>
+    </item>
+    <item>
+      <title>semos-labs/attyx</title>
+      <link>https://github.com/semos-labs/attyx</link>
+      <description>GPU accelerated terminal for agentic workflows</description>
+      <guid>https://github.com/semos-labs/attyx</guid>
+      <language>Zig</language>
+      <languageColor>#ec915c</languageColor>
+      <stars>247</stars>
+      <forks>10</forks>
+      <addStars>1</addStars>
+      <contributors/>
+    </item>
+    <item>
+      <title>hostgraph/hostgraph</title>
+      <link>https://github.com/hostgraph/hostgraph</link>
+      <description>Undo for Linux servers, version alpha</description>
+      <guid>https://github.com/hostgraph/hostgraph</guid>
+      <language>Zig</language>
+      <languageColor>#ec915c</languageColor>
+      <stars>14</stars>
+      <forks>0</forks>
+      <addStars>3</addStars>
+      <contributors/>
+    </item>
+    <item>
+      <title>lalinsky/zio</title>
+      <link>https://github.com/lalinsky/zio</link>
+      <description>Async I/O framework for Zig</description>
+      <guid>https://github.com/lalinsky/zio</guid>
+      <language>Zig</language>
+      <languageColor>#ec915c</languageColor>
+      <stars>722</stars>
+      <forks>66</forks>
+      <addStars>2</addStars>
+      <contributors/>
+    </item>
+    <item>
+      <title>tenderlove/zruby</title>
+      <link>https://github.com/tenderlove/zruby</link>
+      <description>A Ruby implementation in Zig</description>
+      <guid>https://github.com/tenderlove/zruby</guid>
+      <language>Zig</language>
+      <languageColor>#ec915c</languageColor>
+      <stars>397</stars>
+      <forks>17</forks>
       <addStars>3</addStars>
       <contributors/>
     </item>
@@ -516,7 +612,7 @@
       <guid>https://github.com/thexeondev/remielle</guid>
       <language>Zig</language>
       <languageColor>#ec915c</languageColor>
-      <stars>66</stars>
+      <stars>67</stars>
       <forks>13</forks>
       <addStars>1</addStars>
       <contributors/>
@@ -528,117 +624,93 @@
       <guid>https://github.com/nilslice/workers-zig</guid>
       <language>Zig</language>
       <languageColor>#ec915c</languageColor>
-      <stars>72</stars>
+      <stars>73</stars>
       <forks>2</forks>
       <addStars>1</addStars>
       <contributors/>
     </item>
     <item>
-      <title>Noisemux/zeptun</title>
-      <link>https://github.com/Noisemux/zeptun</link>
-      <description>High-performance tun2socks engine in Zig with TCP, UDP, ICMP, SOCKS5, io_uring, and C API.</description>
-      <guid>https://github.com/Noisemux/zeptun</guid>
+      <title>fiberplane/drift</title>
+      <link>https://github.com/fiberplane/drift</link>
+      <description>Bind specs to code and check for drift.</description>
+      <guid>https://github.com/fiberplane/drift</guid>
       <language>Zig</language>
       <languageColor>#ec915c</languageColor>
-      <stars>142</stars>
-      <forks>14</forks>
+      <stars>162</stars>
+      <forks>9</forks>
       <addStars>1</addStars>
       <contributors/>
     </item>
     <item>
-      <title>jeffhajewski/latticedb</title>
-      <link>https://github.com/jeffhajewski/latticedb</link>
-      <description>Embedded single-file knowledge graph database with vector search and full-text search for AI/RAG apps</description>
-      <guid>https://github.com/jeffhajewski/latticedb</guid>
+      <title>zigcc/zig-cookbook</title>
+      <link>https://github.com/zigcc/zig-cookbook</link>
+      <description>Simple Zig programs that demonstrate good practices to accomplish common programming tasks.</description>
+      <guid>https://github.com/zigcc/zig-cookbook</guid>
       <language>Zig</language>
       <languageColor>#ec915c</languageColor>
-      <stars>770</stars>
-      <forks>44</forks>
+      <stars>1,186</stars>
+      <forks>54</forks>
       <addStars>1</addStars>
       <contributors/>
     </item>
     <item>
-      <title>chicagobuss/zpq</title>
-      <link>https://github.com/chicagobuss/zpq</link>
-      <description>zig parquet library with some tricks up its sleeve</description>
-      <guid>https://github.com/chicagobuss/zpq</guid>
+      <title>LibreScroll/LibreScroll</title>
+      <link>https://github.com/LibreScroll/LibreScroll</link>
+      <description>Smooth inertial scrolling with any regular mouse.</description>
+      <guid>https://github.com/LibreScroll/LibreScroll</guid>
       <language>Zig</language>
       <languageColor>#ec915c</languageColor>
-      <stars>22</stars>
-      <forks>0</forks>
+      <stars>240</stars>
+      <forks>10</forks>
       <addStars>1</addStars>
       <contributors/>
     </item>
     <item>
-      <title>lalinsky/zio</title>
-      <link>https://github.com/lalinsky/zio</link>
-      <description>Async I/O framework for Zig</description>
-      <guid>https://github.com/lalinsky/zio</guid>
+      <title>pedropark99/zig-book</title>
+      <link>https://github.com/pedropark99/zig-book</link>
+      <description>An open, technical and introductory book for the Zig programming language 📚📖</description>
+      <guid>https://github.com/pedropark99/zig-book</guid>
       <language>Zig</language>
       <languageColor>#ec915c</languageColor>
-      <stars>721</stars>
-      <forks>66</forks>
+      <stars>2,757</stars>
+      <forks>183</forks>
+      <addStars>2</addStars>
+      <contributors/>
+    </item>
+    <item>
+      <title>neurosnap/zmx</title>
+      <link>https://github.com/neurosnap/zmx</link>
+      <description>Session attach/detach for the terminal</description>
+      <guid>https://github.com/neurosnap/zmx</guid>
+      <language>Zig</language>
+      <languageColor>#ec915c</languageColor>
+      <stars>2,348</stars>
+      <forks>193</forks>
+      <addStars>2</addStars>
+      <contributors/>
+    </item>
+    <item>
+      <title>paulilaaso/hys</title>
+      <link>https://github.com/paulilaaso/hys</link>
+      <description>Terminal RSS Reader for Digital Minimalists — Tool for Escaping the Doomscroll</description>
+      <guid>https://github.com/paulilaaso/hys</guid>
+      <language>Zig</language>
+      <languageColor>#ec915c</languageColor>
+      <stars>277</stars>
+      <forks>8</forks>
       <addStars>1</addStars>
       <contributors/>
     </item>
     <item>
-      <title>justrach/codegraff</title>
-      <link>https://github.com/justrach/codegraff</link>
-      <description>graff — a fast agentic coding harness in Zig: multi-provider, MCP, workflows, DGM evolution loop, TS/Python SDKs</description>
-      <guid>https://github.com/justrach/codegraff</guid>
+      <title>ypsvlq/wio</title>
+      <link>https://github.com/ypsvlq/wio</link>
+      <description>windowed i/o</description>
+      <guid>https://github.com/ypsvlq/wio</guid>
       <language>Zig</language>
       <languageColor>#ec915c</languageColor>
-      <stars>446</stars>
-      <forks>43</forks>
+      <stars>184</stars>
+      <forks>24</forks>
       <addStars>1</addStars>
-      <contributors/>
-    </item>
-    <item>
-      <title>zolotukhin/zinc</title>
-      <link>https://github.com/zolotukhin/zinc</link>
-      <description>Zig INferenCe Engine — Local LLM inference on AMD GPUs and Apple Silicon</description>
-      <guid>https://github.com/zolotukhin/zinc</guid>
-      <language>Zig</language>
-      <languageColor>#ec915c</languageColor>
-      <stars>565</stars>
-      <forks>101</forks>
-      <addStars>1</addStars>
-      <contributors/>
-    </item>
-    <item>
-      <title>oxydizer/rediwm</title>
-      <link>https://github.com/oxydizer/rediwm</link>
-      <description>An independent Wayland desktop environment for Linux and FreeBSD.</description>
-      <guid>https://github.com/oxydizer/rediwm</guid>
-      <language>Zig</language>
-      <languageColor>#ec915c</languageColor>
-      <stars>282</stars>
-      <forks>15</forks>
-      <addStars>1</addStars>
-      <contributors/>
-    </item>
-    <item>
-      <title>fizzyedit/fizzy</title>
-      <link>https://github.com/fizzyedit/fizzy</link>
-      <description>Application and plugin framework written in Zig</description>
-      <guid>https://github.com/fizzyedit/fizzy</guid>
-      <language>Zig</language>
-      <languageColor>#ec915c</languageColor>
-      <stars>1,511</stars>
-      <forks>46</forks>
-      <addStars>0</addStars>
-      <contributors/>
-    </item>
-    <item>
-      <title>zigtools/zls</title>
-      <link>https://github.com/zigtools/zls</link>
-      <description>A language server for Zig supporting developers with features like autocomplete and goto definition</description>
-      <guid>https://github.com/zigtools/zls</guid>
-      <language>Zig</language>
-      <languageColor>#ec915c</languageColor>
-      <stars>5,442</stars>
-      <forks>512</forks>
-      <addStars>0</addStars>
       <contributors/>
     </item>
   </channel>
