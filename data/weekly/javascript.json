@@ -2,7 +2,7 @@
   "title": "GitHub Javascript Languages Weekly Trending",
   "description": "Weekly Trending of Javascript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 05:31:21 GMT",
+  "pubDate": "Tue, 22 Dec 2026 15:33:00 GMT",
   "items": [
     {
       "title": "openai/plugins",
@@ -10,8 +10,8 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "12,661",
-      "forks": "1,484",
+      "stars": "12,748",
+      "forks": "1,491",
       "addStars": "3,891",
       "contributors": [
         {
@@ -42,13 +42,45 @@
       ]
     },
     {
+      "title": "kingcharleslzy-ai/dsh-purge",
+      "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
+      "description": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "21,054",
+      "forks": "6,271",
+      "addStars": "2,549",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/260348840?s=40&v=4",
+          "name": "kingcharleslzy-ai",
+          "url": "https://github.com/kingcharleslzy-ai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+          "name": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/176532870?s=40&v=4",
+          "name": "AkiraNyx",
+          "url": "https://github.com/AkiraNyx"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/109896752?s=40&v=4",
+          "name": "xinspark",
+          "url": "https://github.com/xinspark"
+        }
+      ]
+    },
+    {
       "title": "mksglu/context-mode",
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "43,740",
-      "forks": "2,880",
+      "stars": "43,862",
+      "forks": "2,887",
       "addStars": "3,543",
       "contributors": [
         {
@@ -79,8 +111,8 @@
       "description": "JavaScript animation engine",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "76,283",
-      "forks": "5,215",
+      "stars": "76,297",
+      "forks": "5,214",
       "addStars": "464",
       "contributors": [
         {
@@ -116,8 +148,8 @@
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "1,251",
-      "forks": "371",
+      "stars": "1,331",
+      "forks": "374",
       "addStars": "970",
       "contributors": [
         {
@@ -148,50 +180,13 @@
       ]
     },
     {
-      "title": "amElnagdy/delegate-skills",
-      "url": "https://github.com/amElnagdy/delegate-skills",
-      "description": "Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "2,920",
-      "forks": "240",
-      "addStars": "132",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7650147?s=40&v=4",
-          "name": "amElnagdy",
-          "url": "https://github.com/amElnagdy"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-          "name": "cursoragent",
-          "url": "https://github.com/cursoragent"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/39742364?s=40&v=4",
-          "name": "h-zahran",
-          "url": "https://github.com/h-zahran"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/116762512?s=40&v=4",
-          "name": "ElDEEB21",
-          "url": "https://github.com/ElDEEB21"
-        }
-      ]
-    },
-    {
       "title": "maboloshi/github-chinese",
       "url": "https://github.com/maboloshi/github-chinese",
       "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "41,879",
-      "forks": "2,281",
+      "stars": "41,970",
+      "forks": "2,286",
       "addStars": "1,114",
       "contributors": [
         {
@@ -212,210 +207,13 @@
       ]
     },
     {
-      "title": "dnshe/DNSHE-FreeDomains",
-      "url": "https://github.com/dnshe/DNSHE-FreeDomains",
-      "description": "🌐 DNSHE — Free subdomains for developers, with Anycast DNS, a REST API, and free renewal within 180 days before expiry. Available suffixes: us.ci, cc.cd, de5.net, ccwu.cc.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "26,403",
-      "forks": "600",
-      "addStars": "1,174",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/234883652?s=40&v=4",
-          "name": "dnshe",
-          "url": "https://github.com/dnshe"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/130592153?s=40&v=4",
-          "name": "Taupehardy",
-          "url": "https://github.com/Taupehardy"
-        }
-      ]
-    },
-    {
-      "title": "Javis603/token-monitor",
-      "url": "https://github.com/Javis603/token-monitor",
-      "description": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 59+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "4,869",
-      "forks": "463",
-      "addStars": "499",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81982673?s=40&v=4",
-          "name": "Javis603",
-          "url": "https://github.com/Javis603"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/88421348?s=40&v=4",
-          "name": "REMIXPLAYER",
-          "url": "https://github.com/REMIXPLAYER"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/300001664?s=40&v=4",
-          "name": "The-Minion-oOo",
-          "url": "https://github.com/The-Minion-oOo"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/151366153?s=40&v=4",
-          "name": "SunRicardo",
-          "url": "https://github.com/SunRicardo"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/52391318?s=40&v=4",
-          "name": "ump45nose",
-          "url": "https://github.com/ump45nose"
-        }
-      ]
-    },
-    {
-      "title": "DietrichGebert/ponytail",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "217,896",
-      "forks": "12,865",
-      "addStars": "4,858",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/137048761?s=40&v=4",
-          "name": "DietrichGebert",
-          "url": "https://github.com/DietrichGebert"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2910651?s=40&v=4",
-          "name": "ousamabenyounes",
-          "url": "https://github.com/ousamabenyounes"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/169168095?s=40&v=4",
-          "name": "Lakshya77089",
-          "url": "https://github.com/Lakshya77089"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/91044156?s=40&v=4",
-          "name": "dhedhialy",
-          "url": "https://github.com/dhedhialy"
-        }
-      ]
-    },
-    {
-      "title": "openwrt/luci",
-      "url": "https://github.com/openwrt/luci",
-      "description": "LuCI - OpenWrt Configuration Interface",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "8,085",
-      "forks": "3,053",
-      "addStars": "24",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2528802?s=40&v=4",
-          "name": "jow-",
-          "url": "https://github.com/jow-"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7926856?s=40&v=4",
-          "name": "hnyman",
-          "url": "https://github.com/hnyman"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2621634?s=40&v=4",
-          "name": "sbyx",
-          "url": "https://github.com/sbyx"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/553091?s=40&v=4",
-          "name": "feckert",
-          "url": "https://github.com/feckert"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/647633?s=40&v=4",
-          "name": "systemcrash",
-          "url": "https://github.com/systemcrash"
-        }
-      ]
-    },
-    {
-      "title": "poteto/hiring-without-whiteboards",
-      "url": "https://github.com/poteto/hiring-without-whiteboards",
-      "description": "⭐️ Companies that don't have a broken hiring process",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "54,489",
-      "forks": "4,038",
-      "addStars": "353",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1390709?s=40&v=4",
-          "name": "poteto",
-          "url": "https://github.com/poteto"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/147104355?s=40&v=4",
-          "name": "desjardinsalec",
-          "url": "https://github.com/desjardinsalec"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25670682?s=40&v=4",
-          "name": "abdusabri",
-          "url": "https://github.com/abdusabri"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7685578?s=40&v=4",
-          "name": "theflippedbit",
-          "url": "https://github.com/theflippedbit"
-        }
-      ]
-    },
-    {
-      "title": "tt-a1i/archify",
-      "url": "https://github.com/tt-a1i/archify",
-      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "113,087",
-      "forks": "7,782",
-      "addStars": "2,832",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/53142663?s=40&v=4",
-          "name": "tt-a1i",
-          "url": "https://github.com/tt-a1i"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/198414770?s=40&v=4",
-          "name": "outlier27-cell",
-          "url": "https://github.com/outlier27-cell"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/55621390?s=40&v=4",
-          "name": "sunsunsun-java",
-          "url": "https://github.com/sunsunsun-java"
-        }
-      ]
-    },
-    {
       "title": "InukaAsith/TwinDesk",
       "url": "https://github.com/InukaAsith/TwinDesk",
       "description": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "7,452",
-      "forks": "639",
+      "stars": "7,523",
+      "forks": "643",
       "addStars": "998",
       "contributors": [
         {
@@ -446,39 +244,150 @@
       ]
     },
     {
-      "title": "Mintplex-Labs/anything-llm",
-      "url": "https://github.com/Mintplex-Labs/anything-llm",
-      "description": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience",
+      "title": "Javis603/token-monitor",
+      "url": "https://github.com/Javis603/token-monitor",
+      "description": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 59+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "69,489",
-      "forks": "7,903",
-      "addStars": "278",
+      "stars": "4,889",
+      "forks": "465",
+      "addStars": "499",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/16845892?s=40&v=4",
-          "name": "timothycarambat",
-          "url": "https://github.com/timothycarambat"
+          "avatar": "https://avatars.githubusercontent.com/u/81982673?s=40&v=4",
+          "name": "Javis603",
+          "url": "https://github.com/Javis603"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2336488?s=40&v=4",
-          "name": "shatfield4",
-          "url": "https://github.com/shatfield4"
+          "avatar": "https://avatars.githubusercontent.com/u/88421348?s=40&v=4",
+          "name": "REMIXPLAYER",
+          "url": "https://github.com/REMIXPLAYER"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/106866560?s=40&v=4",
-          "name": "angelplusultra",
-          "url": "https://github.com/angelplusultra"
+          "avatar": "https://avatars.githubusercontent.com/u/300001664?s=40&v=4",
+          "name": "The-Minion-oOo",
+          "url": "https://github.com/The-Minion-oOo"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/271345736?s=40&v=4",
-          "name": "MarMarLabs",
-          "url": "https://github.com/MarMarLabs"
+          "avatar": "https://avatars.githubusercontent.com/u/151366153?s=40&v=4",
+          "name": "SunRicardo",
+          "url": "https://github.com/SunRicardo"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/184666560?s=40&v=4",
-          "name": "Fahmid-Arman",
-          "url": "https://github.com/Fahmid-Arman"
+          "avatar": "https://avatars.githubusercontent.com/u/52391318?s=40&v=4",
+          "name": "ump45nose",
+          "url": "https://github.com/ump45nose"
+        }
+      ]
+    },
+    {
+      "title": "citrolabs/ego-lite",
+      "url": "https://github.com/citrolabs/ego-lite",
+      "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "29,289",
+      "forks": "1,662",
+      "addStars": "1,286",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8353464?s=40&v=4",
+          "name": "joway",
+          "url": "https://github.com/joway"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/22140958?s=40&v=4",
+          "name": "section9-lab",
+          "url": "https://github.com/section9-lab"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17873165?s=40&v=4",
+          "name": "aute",
+          "url": "https://github.com/aute"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/77671587?s=40&v=4",
+          "name": "WUXM5",
+          "url": "https://github.com/WUXM5"
+        }
+      ]
+    },
+    {
+      "title": "nodejs/node",
+      "url": "https://github.com/nodejs/node",
+      "description": "Node.js JavaScript runtime ✨🐢🚀✨",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "122,676",
+      "forks": "37,589",
+      "addStars": "260",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/718899?s=40&v=4",
+          "name": "Trott",
+          "url": "https://github.com/Trott"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/80?s=40&v=4",
+          "name": "ry",
+          "url": "https://github.com/ry"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/275871?s=40&v=4",
+          "name": "bnoordhuis",
+          "url": "https://github.com/bnoordhuis"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/899444?s=40&v=4",
+          "name": "addaleax",
+          "url": "https://github.com/addaleax"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9287?s=40&v=4",
+          "name": "isaacs",
+          "url": "https://github.com/isaacs"
+        }
+      ]
+    },
+    {
+      "title": "mrdoob/three.js",
+      "url": "https://github.com/mrdoob/three.js",
+      "description": "JavaScript 3D Library.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "122,078",
+      "forks": "37,434",
+      "addStars": "836",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/97088?s=40&v=4",
+          "name": "mrdoob",
+          "url": "https://github.com/mrdoob"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12612165?s=40&v=4",
+          "name": "Mugen87",
+          "url": "https://github.com/Mugen87"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/502810?s=40&v=4",
+          "name": "sunag",
+          "url": "https://github.com/sunag"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/438022?s=40&v=4",
+          "name": "alteredq",
+          "url": "https://github.com/alteredq"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1000017?s=40&v=4",
+          "name": "WestLangley",
+          "url": "https://github.com/WestLangley"
         }
       ]
     },
@@ -488,9 +397,33 @@
       "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "6,342",
+      "stars": "6,612",
       "forks": "888",
-      "addStars": "955",
+      "addStars": "1,215",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "uumit-ai/dsh-uumit-remote",
+      "url": "https://github.com/uumit-ai/dsh-uumit-remote",
+      "description": "",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "902",
+      "forks": "15",
+      "addStars": "356",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "218,114",
+      "forks": "14,231",
+      "addStars": "963",
       "contributors": [],
       "source": "trendshift"
     },
@@ -500,45 +433,9 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "326,390",
+      "stars": "326,623",
       "forks": "50,575",
-      "addStars": "656",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "DeadInternetStudios/100x-engineer-skill",
-      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "8,830",
-      "forks": "603",
-      "addStars": "474",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "saadkamal/opensky",
-      "url": "https://github.com/saadkamal/opensky",
-      "description": "An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text. I built Opensky with GPT-6.3 Astra in Codex.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "7,120",
-      "forks": "1,001",
-      "addStars": "548",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "Leonxlnx/taste-skill",
-      "url": "https://github.com/Leonxlnx/taste-skill",
-      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "132,124",
-      "forks": "9,567",
-      "addStars": "465",
+      "addStars": "890",
       "contributors": [],
       "source": "trendshift"
     },
@@ -548,33 +445,45 @@
       "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "32,399",
+      "stars": "32,542",
       "forks": "2,830",
-      "addStars": "346",
+      "addStars": "493",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "heydamir/unslop",
-      "url": "https://github.com/heydamir/unslop",
-      "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+      "title": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "32,701",
-      "forks": "2,228",
-      "addStars": "435",
+      "stars": "8,960",
+      "forks": "603",
+      "addStars": "605",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "lemomo-ai/lemo-opuscar",
-      "url": "https://github.com/lemomo-ai/lemo-opuscar",
-      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+      "title": "Leonxlnx/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "31,736",
-      "forks": "4,295",
-      "addStars": "379",
+      "stars": "132,302",
+      "forks": "9,567",
+      "addStars": "645",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "description": "An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text. I built Opensky with GPT-6.3 Astra in Codex.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "7,275",
+      "forks": "1,001",
+      "addStars": "698",
       "contributors": [],
       "source": "trendshift"
     },
@@ -584,9 +493,45 @@
       "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "100,631",
-      "forks": "3,112",
-      "addStars": "381",
+      "stars": "100,843",
+      "forks": "3,136",
+      "addStars": "606",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "lemomo-ai/lemo-opuscar",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "31,930",
+      "forks": "4,295",
+      "addStars": "581",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "heydamir/unslop",
+      "url": "https://github.com/heydamir/unslop",
+      "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "32,852",
+      "forks": "2,228",
+      "addStars": "595",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "113,242",
+      "forks": "8,518",
+      "addStars": "550",
       "contributors": [],
       "source": "trendshift"
     },
@@ -596,9 +541,21 @@
       "description": "High-performance 3D Gaussian Splatting (3DGS) renderer for Three.js with WebGPU and WebGL2 support. Loads PLY and SPZ files and supports LOD streaming for SOG, RAD, and LCC2 scenes. Includes a Node.js cli tool that converts PLY or SPZ files into streamable RAD or SOG scenes with multiple lods.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "1,039",
-      "forks": "105",
-      "addStars": "133",
+      "stars": "1,073",
+      "forks": "112",
+      "addStars": "161",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "Open-Power-Electronics/OpenPE",
+      "url": "https://github.com/Open-Power-Electronics/OpenPE",
+      "description": "AI-Native Workbench for Power Electronics Engineer",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "196",
+      "forks": "7",
+      "addStars": "146",
       "contributors": [],
       "source": "trendshift"
     },
@@ -608,33 +565,9 @@
       "description": "无限N代 v2.1.1 - DeepSeek Harness 破甲插件（正式支持 DSH 0.3.0-rc.2·N2主引擎·插话steer修复·框定分离·22槽位库·25专家编队·11主题知识库）| 340+测试集 · V4.1-Flash 1214实测，求star支持开源分享！",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "5,643",
+      "stars": "5,783",
       "forks": "1,125",
-      "addStars": "371",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "erkamyaman/unslop-anything",
-      "url": "https://github.com/erkamyaman/unslop-anything",
-      "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "5,003",
-      "forks": "444",
-      "addStars": "288",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "kingcharleslzy-ai/dsh-purge",
-      "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
-      "description": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "20,892",
-      "forks": "6,241",
-      "addStars": "326",
+      "addStars": "513",
       "contributors": [],
       "source": "trendshift"
     },
@@ -644,81 +577,9 @@
       "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "18,994",
+      "stars": "19,138",
       "forks": "2,008",
-      "addStars": "325",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "amesh-dev/A.ME",
-      "url": "https://github.com/amesh-dev/A.ME",
-      "description": "Local-first multi-machine AI coding agent control plane — unite Claude Code, Codex & Antigravity across MacBook, Mac mini & Linux with zero-VPN E2EE mobile control.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "122",
-      "forks": "0",
-      "addStars": "121",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "citrolabs/ego-lite",
-      "url": "https://github.com/citrolabs/ego-lite",
-      "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "29,159",
-      "forks": "1,743",
-      "addStars": "280",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "career-ops-hq/career-ops",
-      "url": "https://github.com/career-ops-hq/career-ops",
-      "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "89,935",
-      "forks": "17,769",
-      "addStars": "252",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "modelgo/dsh-modelgo-provider",
-      "url": "https://github.com/modelgo/dsh-modelgo-provider",
-      "description": "ModelGo provider for DeepSeek Harness (dsh): ModelGo chat models in the dsh model picker with one key.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "787",
-      "forks": "19",
-      "addStars": "171",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "cloudflare/security-audit-skill",
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "89,451",
-      "forks": "6,853",
-      "addStars": "254",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "coreyhaines31/marketingskills",
-      "url": "https://github.com/coreyhaines31/marketingskills",
-      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "67,656",
-      "forks": "10,507",
-      "addStars": "226",
+      "addStars": "470",
       "contributors": [],
       "source": "trendshift"
     },
@@ -728,9 +589,57 @@
       "description": "从一句话到能走的 HD-2D 地图。用 AI 比较布局，试走白模，制作模型与贴图，检查角色通行和镜头效果。",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "184",
+      "stars": "268",
       "forks": "16",
-      "addStars": "92",
+      "addStars": "171",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "erkamyaman/unslop-anything",
+      "url": "https://github.com/erkamyaman/unslop-anything",
+      "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "5,053",
+      "forks": "444",
+      "addStars": "343",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "taehnkim/webxtract",
+      "url": "https://github.com/taehnkim/webxtract",
+      "description": "",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "304",
+      "forks": "5",
+      "addStars": "186",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "TongDucThanhNam/seek2mp4",
+      "url": "https://github.com/TongDucThanhNam/seek2mp4",
+      "description": "HTML animation to MP4, faster than a screenshot loop, with real motion blur: zero-copy GPU capture and direct hardware encoding on Windows (NVIDIA NVENC, Intel QuickSync), subframe and optical-flow blur, and a portable CPU backend for Linux, macOS and Colab.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "251",
+      "forks": "21",
+      "addStars": "151",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "67,751",
+      "forks": "10,507",
+      "addStars": "335",
       "contributors": [],
       "source": "trendshift"
     }
