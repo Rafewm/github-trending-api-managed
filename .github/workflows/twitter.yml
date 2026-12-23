@@ -51,13 +51,25 @@ jobs:
           BRIGHTDATA_API_KEY: ${{ secrets.BRIGHTDATA_API_KEY }}
           PYTHONUNBUFFERED: '1'
 
+      # Second backup: Octoparse's Twitter template for accounts still not read, kept under the free plan's 2,000 rows
+      # a month. Skipped without the key.
+      - name: Collect missed accounts through Octoparse
+        if: always()
+        timeout-minutes: 25
+        run: python script/twitter_octoparse.py
+        env:
+          OCTOPARSE_API_KEY: ${{ secrets.OCTOPARSE_API_KEY }}
+          PYTHONUNBUFFERED: '1'
+
       - name: Commit tweets.json
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/twitter/tweets.json data/twitter/account_ids.json
-          if [ -f data/twitter/brightdata_usage.json ]; then git add data/twitter/brightdata_usage.json; fi
+          for f in brightdata_usage octoparse_usage; do
+            if [ -f data/twitter/$f.json ]; then git add data/twitter/$f.json; fi
+          done
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "twitter: collect via twscrape $(date -u +%FT%TZ)"
           git pull --rebase origin main
