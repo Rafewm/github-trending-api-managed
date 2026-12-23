@@ -41,12 +41,23 @@ jobs:
           # Without this Python holds the script's own lines until exit, so a cut-off run logs nothing of its progress.
           PYTHONUNBUFFERED: '1'
 
+      # Backup for the accounts twscrape couldn't read (X refuses its session from GitHub's runners most of the time):
+      # Bright Data's X Posts scraper, kept under the free tier's 5,000 records a month. Skipped without the key.
+      - name: Collect missed accounts through Bright Data
+        if: always()
+        timeout-minutes: 25
+        run: python script/twitter_brightdata.py
+        env:
+          BRIGHTDATA_API_KEY: ${{ secrets.BRIGHTDATA_API_KEY }}
+          PYTHONUNBUFFERED: '1'
+
       - name: Commit tweets.json
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/twitter/tweets.json data/twitter/account_ids.json
+          if [ -f data/twitter/brightdata_usage.json ]; then git add data/twitter/brightdata_usage.json; fi
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "twitter: collect via twscrape $(date -u +%FT%TZ)"
           git pull --rebase origin main
