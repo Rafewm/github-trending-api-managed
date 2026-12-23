@@ -13,6 +13,7 @@ Usage: python script/twitter_brightdata.py            # one run
 """
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -63,7 +64,7 @@ def shape(rec: dict, user: str) -> dict | None:
     if isinstance(quoted, dict) and quoted.get("description"):
         text += f" {quoted['description']}"
     urls = [u for u in (rec.get("external_url"), isinstance(quoted, dict) and quoted.get("external_url")) if isinstance(u, str) and u]
-    entry = {"id": str(rec["id"]), "user": rec.get("user_posted") or user, "time": epoch(rec.get("date_posted")),
+    entry = {"id": str(rec["id"]), "user": user, "time": epoch(rec.get("date_posted")),
              "text": text, "urls": urls, "likes": int(rec.get("likes") or 0)}
     parent = rec.get("parent_post_details") or {}
     if isinstance(parent, dict) and parent.get("post_id"):
@@ -72,6 +73,18 @@ def shape(rec: dict, user: str) -> dict | None:
             return None
         entry["conv"] = str(parent["post_id"])
     return entry
+
+
+STATUS_URL = re.compile(r"(?:x|twitter)\.com/([A-Za-z0-9_]+)/status/", re.I)
+
+
+def owner(rec: dict, by_user: dict) -> str | None:
+    """Which requested account a record belongs to: its user_posted, else the handle in its post link."""
+    user = by_user.get(str(rec.get("user_posted") or "").lstrip("@").lower())
+    if not user:
+        m = STATUS_URL.search(str(rec.get("url") or ""))
+        user = by_user.get(m.group(1).lower()) if m else None
+    return user
 
 
 def pick(accounts: list, read_until: dict, now: int) -> list:
@@ -127,8 +140,13 @@ def main():
     by_id = {t["id"]: t for t in saved.get("tweets", [])}
     added = 0
     by_user = {u.lower(): u for u in users}
+    errors = sum(1 for rec in records if rec.get("error"))
+    if records:
+        sample = records[0]
+        print(f"brightdata: {errors} error records; first record fields: {sorted(sample)}; "
+              f"user_posted={sample.get('user_posted')!r} url={sample.get('url')!r}")
     for rec in records:
-        user = by_user.get(str(rec.get("user_posted") or "").lower())
+        user = owner(rec, by_user)
         entry = shape(rec, user) if user else None
         if not entry:
             continue
@@ -148,10 +166,14 @@ def selftest():
     rec = {"id": "9", "user_posted": "Bob", "date_posted": "2026-03-31T23:43:21.000Z", "description": "see owner/repo",
            "external_url": "https://github.com/a/b", "likes": 3, "quoted_post": None, "parent_post_details": None}
     e = shape(rec, "bob")
-    assert e == {"id": "9", "user": "Bob", "time": 1775000601, "text": "see owner/repo", "urls": ["https://github.com/a/b"], "likes": 3}, e
+    assert e == {"id": "9", "user": "bob", "time": 1775000601, "text": "see owner/repo", "urls": ["https://github.com/a/b"], "likes": 3}, e
     assert shape({**rec, "parent_post_details": {"post_id": "1", "profile_name": "someone"}}, "bob") is None
     assert shape({**rec, "parent_post_details": {"post_id": "1", "profile_name": "BOB"}}, "bob")["conv"] == "1"
     assert shape({"error": "x"}, "bob") is None
+    users = {"bob": "Bob"}
+    assert owner({"user_posted": "@BOB"}, users) == "Bob"
+    assert owner({"user_posted": "Bob Smith", "url": "https://x.com/bob/status/9"}, users) == "Bob"
+    assert owner({"url": "https://x.com/eve/status/9"}, users) is None
     assert pick(["a", "b", "c"], {"a": 100, "b": 0, "c": 99_999}, 100_000) == ["b", "a"]
     print("selftest ok")
 
