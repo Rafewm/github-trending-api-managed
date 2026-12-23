@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Weekly Trending",
   "description": "Weekly Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 21:14:37 GMT",
+  "pubDate": "Wed, 23 Dec 2026 04:45:45 GMT",
   "items": [
     {
       "title": "lightpanda-io/browser",
@@ -10,9 +10,9 @@
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,681",
-      "forks": "2,240",
-      "addStars": "416",
+      "stars": "43,717",
+      "forks": "2,243",
+      "addStars": "459",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/206480?s=40&v=4",
@@ -49,7 +49,7 @@
       "languageColor": "#ec915c",
       "stars": "750",
       "forks": "84",
-      "addStars": "68",
+      "addStars": "64",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/197176783?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,836",
+      "stars": "2,841",
       "forks": "602",
-      "addStars": "79",
+      "addStars": "81",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/71890694?s=40&v=4",
@@ -116,9 +116,9 @@
       "description": "A Ruby implementation in Zig",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "401",
+      "stars": "403",
       "forks": "18",
-      "addStars": "250",
+      "addStars": "135",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3124?s=40&v=4",
@@ -153,9 +153,9 @@
       "description": "Unix like coding agent",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "4,405",
-      "forks": "518",
-      "addStars": "67",
+      "stars": "4,406",
+      "forks": "519",
+      "addStars": "59",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/221089582?s=40&v=4",
@@ -190,9 +190,9 @@
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "65,391",
-      "forks": "4,111",
-      "addStars": "247",
+      "stars": "65,406",
+      "forks": "4,112",
+      "addStars": "239",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1299?s=40&v=4",
@@ -217,9 +217,9 @@
       "description": "A CLI tool to switch and manage Codex accounts",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,946",
+      "stars": "2,947",
       "forks": "172",
-      "addStars": "23",
+      "addStars": "28",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/42089082?s=40&v=4",
@@ -249,9 +249,9 @@
       "description": "The financial transactions database designed for mission critical safety and performance.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "17,653",
+      "stars": "17,652",
       "forks": "964",
-      "addStars": "34",
+      "addStars": "36",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/461112?s=40&v=4",
@@ -288,7 +288,7 @@
       "languageColor": "#ec915c",
       "stars": "7,894",
       "forks": "337",
-      "addStars": "13",
+      "addStars": "10",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/366502?s=40&v=4",
@@ -362,7 +362,7 @@
       "languageColor": "#ec915c",
       "stars": "4,546",
       "forks": "223",
-      "addStars": "11",
+      "addStars": "10",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1839807?s=40&v=4",
@@ -397,9 +397,9 @@
       "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,952",
+      "stars": "2,954",
       "forks": "338",
-      "addStars": "62",
+      "addStars": "64",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/869085?s=40&v=4",
@@ -466,9 +466,33 @@
       "description": "Ultra-light, blazing-fast screenshot and pin tool",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "1,421",
+      "stars": "1,427",
       "forks": "125",
-      "addStars": "68",
+      "addStars": "74",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "duty1g/x64dbg-mcp-server",
+      "url": "https://github.com/duty1g/x64dbg-mcp-server",
+      "description": "x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger's full functionality over HTTP. Connect any MCP-compatible AI assistant and control x64dbg programmatically: set breakpoints, step through code, read memory, dump registers, and more.  Built with Zig — zero dependencies, single-binary output, cros",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "3,034",
+      "forks": "387",
+      "addStars": "21",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "ziglang/zig",
+      "url": "https://github.com/ziglang/zig",
+      "description": "Moved to Codeberg",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "43,487",
+      "forks": "3,479",
+      "addStars": "13",
       "contributors": [],
       "source": "trendshift"
     },
@@ -485,26 +509,26 @@
       "source": "trendshift"
     },
     {
-      "title": "duty1g/x64dbg-mcp-server",
-      "url": "https://github.com/duty1g/x64dbg-mcp-server",
-      "description": "x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger's full functionality over HTTP. Connect any MCP-compatible AI assistant and control x64dbg programmatically: set breakpoints, step through code, read memory, dump registers, and more.  Built with Zig — zero dependencies, single-binary output, cros",
+      "title": "GigLang/gig",
+      "url": "https://github.com/GigLang/gig",
+      "description": "Gig language: Zig + safe pointers + affine types + courotines",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "3,033",
-      "forks": "387",
-      "addStars": "19",
+      "stars": "74",
+      "forks": "2",
+      "addStars": "7",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "ziglang/zig",
-      "url": "https://github.com/ziglang/zig",
-      "description": "Moved to Codeberg",
+      "title": "justrach/nanoui",
+      "url": "https://github.com/justrach/nanoui",
+      "description": "Desktop apps in Zig, with native UI drawn on the GPU or a web frontend",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,487",
-      "forks": "3,470",
-      "addStars": "12",
+      "stars": "1,108",
+      "forks": "70",
+      "addStars": "14",
       "contributors": [],
       "source": "trendshift"
     },
@@ -514,9 +538,9 @@
       "description": "An independent Wayland desktop environment for Linux and FreeBSD.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "292",
+      "stars": "293",
       "forks": "15",
-      "addStars": "11",
+      "addStars": "12",
       "contributors": [],
       "source": "trendshift"
     },
@@ -538,33 +562,9 @@
       "description": "Open-source media player and streaming hub: a Stremio & Kodi alternative and a Plex/Jellyfin/Emby client in one native app. Movies, TV, anime, live TV, YouTube, torrents, manga, music, podcasts and local AI. macOS, Linux, Windows, iOS & Android (preview).",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "233",
+      "stars": "234",
       "forks": "32",
-      "addStars": "8",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "justrach/nanoui",
-      "url": "https://github.com/justrach/nanoui",
-      "description": "Desktop apps in Zig, with native UI drawn on the GPU or a web frontend",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "1,104",
-      "forks": "70",
-      "addStars": "10",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "GigLang/gig",
-      "url": "https://github.com/GigLang/gig",
-      "description": "Gig language: Zig + safe pointers + affine types + courotines",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "72",
-      "forks": "2",
-      "addStars": "5",
+      "addStars": "9",
       "contributors": [],
       "source": "trendshift"
     },
@@ -581,9 +581,21 @@
       "source": "trendshift"
     },
     {
+      "title": "justrach/codegraff",
+      "url": "https://github.com/justrach/codegraff",
+      "description": "graff — a fast agentic coding harness in Zig: multi-provider, MCP, workflows, DGM evolution loop, TS/Python SDKs",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "451",
+      "forks": "44",
+      "addStars": "6",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
       "title": "Junshan-Huang/embodied-terminal",
       "url": "https://github.com/Junshan-Huang/embodied-terminal",
-      "description": "A native macOS terminal for robotics research. ",
+      "description": "A native macOS & Linux terminal for robotics research. ",
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "9",
@@ -605,14 +617,26 @@
       "source": "trendshift"
     },
     {
-      "title": "justrach/codegraff",
-      "url": "https://github.com/justrach/codegraff",
-      "description": "graff — a fast agentic coding harness in Zig: multi-provider, MCP, workflows, DGM evolution loop, TS/Python SDKs",
+      "title": "roc-lang/roc",
+      "url": "https://github.com/roc-lang/roc",
+      "description": "A fast, friendly, functional language.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "450",
-      "forks": "44",
-      "addStars": "5",
+      "stars": "6,373",
+      "forks": "470",
+      "addStars": "3",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "deblasis/wintty",
+      "url": "https://github.com/deblasis/wintty",
+      "description": "Ghostty for Windows: Wintty is a native Windows terminal emulator built on libghostty, the core of Ghostty. WinUI 3 shell, DirectX 12 renderer. MIT, free to build from source. Signed, self-updating installer for sponsors. Pro adds a terminal multiplexer with persistent sessions. Independent project.",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "169",
+      "forks": "28",
+      "addStars": "4",
       "contributors": [],
       "source": "trendshift"
     },
@@ -622,33 +646,9 @@
       "description": "Keep the people you love connected — a tiny self-hosted Telegram proxy that hides in plain HTTPS",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,100",
+      "stars": "2,101",
       "forks": "148",
       "addStars": "9",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "semos-labs/attyx",
-      "url": "https://github.com/semos-labs/attyx",
-      "description": "GPU accelerated terminal for agentic workflows",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "248",
-      "forks": "10",
-      "addStars": "2",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "nullclaw/nullclaw",
-      "url": "https://github.com/nullclaw/nullclaw",
-      "description": "Fastest, smallest, and fully autonomous AI assistant infrastructure written in Zig",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "8,266",
-      "forks": "1,050",
-      "addStars": "4",
       "contributors": [],
       "source": "trendshift"
     }
