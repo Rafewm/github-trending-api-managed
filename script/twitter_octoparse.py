@@ -36,7 +36,8 @@ DAYS = int(os.environ.get("OP_DAYS", "3"))
 ROWS = int(os.environ.get("OP_ROWS", "100"))
 STALE = float(os.environ.get("OP_STALE_HOURS", "6")) * 3600
 MONTHLY = int(os.environ.get("OP_MONTHLY", "1900"))
-WAIT_SECONDS = 20 * 60
+WAIT_SECONDS = 5 * 60
+PENDING_SECONDS = 24 * 3600
 TCO = re.compile(r"https?://t\.co/\w+")
 STATUS_URL = re.compile(r"(?:x|twitter)\.com/([A-Za-z0-9_]+)/status/(\d+)", re.I)
 
@@ -121,7 +122,8 @@ def rows_of(answer) -> list | None:
     return data if isinstance(data, list) else find(data, "data") or []
 
 
-def run(users: list) -> list | None:
+def start(users: list) -> dict | None:
+    """Starts the template for these accounts; the task to collect later, or None."""
     today = datetime.now(timezone.utc).date()
     params = {"twitter_Account_URLs": [f"https://x.com/{u}" for u in users],
               "start_Date": str(today - timedelta(days=DAYS)), "end_Date": str(today + timedelta(days=1)),
@@ -132,24 +134,27 @@ def run(users: list) -> list | None:
     task, lot = find(answer, "taskId"), find(answer, "lotNo")
     if status != 200 or not task or str(find(answer, "status")) in ("invalid", "start_failed", "failed"):
         return None
-    start = time.time()
-    while time.time() - start < WAIT_SECONDS:
-        time.sleep(30)
-        q = {"taskId": task, "exportFileType": "JSON", **({"lotNo": lot} if lot else {})}
+    return {"taskId": task, "lotNo": lot, "users": users, "started": int(time.time())}
+
+
+def check(task: dict, wait: int) -> list | str | None:
+    """The task's rows once exported; "waiting" while Octoparse still collects; None when it failed."""
+    end = time.time() + wait
+    while True:
+        q = {"taskId": task["taskId"], "exportFileType": "JSON", **({"lotNo": task["lotNo"]} if task.get("lotNo") else {})}
         status, answer = call("/exportData", params=q)
         state = str(find(answer, "status"))
-        # Right after the start Octoparse answers "failed"/NoDataToExport with recoverable: true: nothing collected yet.
+        # Until the cloud run has collected, Octoparse answers "failed"/NoDataToExport with recoverable: true.
         if state in ("collecting", "exporting", "accepted", "ready", "running") or (
                 state == "failed" and find(answer, "recoverable") is True):
+            if time.time() >= end:
+                return "waiting"
+            time.sleep(30)
             continue
         print(f"octoparse exportData: HTTP {status} {json.dumps(outline(answer))[:800]}")
         if state == "no_data":
             return []
-        if state != "exported":
-            return None
-        return rows_of(answer)
-    print(f"octoparse: task {task} not exported after {WAIT_SECONDS // 60} minutes; skipped")
-    return None
+        return rows_of(answer) if state == "exported" else None
 
 
 def main():
@@ -159,22 +164,39 @@ def main():
     now = int(time.time())
     month = datetime.now(timezone.utc).strftime("%Y-%m")
     usage = json.load(open(USAGE, encoding="utf-8")) if os.path.exists(USAGE) else {}
-    if usage.get(month, 0) + ROWS > MONTHLY:
-        print(f"octoparse: {usage.get(month, 0)} of {MONTHLY} rows used in {month}; skipped")
-        return
     saved = json.load(open(FILE, encoding="utf-8"))
     read_until = saved.setdefault("readUntil", {})
-    accounts = json.load(open(ACCOUNTS_FILE, encoding="utf-8"))
-    users = [u for u in sorted(accounts, key=lambda u: read_until.get(u, 0)) if now - read_until.get(u, 0) > STALE][:ACCOUNTS]
-    if not users:
-        print("octoparse: every account read recently")
+    # Free cloud runs can queue for a long time, so a run started here is collected by a later run.
+    task = usage.get("pending")
+    if not task:
+        if usage.get(month, 0) + ROWS > MONTHLY:
+            print(f"octoparse: {usage.get(month, 0)} of {MONTHLY} rows used in {month}; skipped")
+            return
+        accounts = json.load(open(ACCOUNTS_FILE, encoding="utf-8"))
+        users = [u for u in sorted(accounts, key=lambda u: read_until.get(u, 0)) if now - read_until.get(u, 0) > STALE][:ACCOUNTS]
+        if not users:
+            print("octoparse: every account read recently")
+            return
+        print(f"octoparse: {len(users)} accounts: {', '.join(users)}")
+        task = start(users)
+        if not task:
+            return
+    rows = check(task, WAIT_SECONDS)
+    if rows == "waiting":
+        if now - task["started"] > PENDING_SECONDS:
+            print(f"octoparse: task {task['taskId']} not exported after {PENDING_SECONDS // 3600} hours; dropped")
+            usage.pop("pending", None)
+        else:
+            print(f"octoparse: task {task['taskId']} still collecting; a later run collects it")
+            usage["pending"] = task
+        json.dump(usage, open(USAGE, "w", encoding="utf-8"), indent=1)
         return
-    print(f"octoparse: {len(users)} accounts: {', '.join(users)}")
-    rows = run(users)
+    usage.pop("pending", None)
     if rows is None:
+        json.dump(usage, open(USAGE, "w", encoding="utf-8"), indent=1)
         return
     usage[month] = usage.get(month, 0) + len(rows)
-    by_user = {u.lower(): u for u in users}
+    by_user = {u.lower(): u for u in task["users"]}
     by_id = {t["id"]: t for t in saved.get("tweets", [])}
     cache, added = {}, 0
     for row in rows:
