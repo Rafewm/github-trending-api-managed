@@ -15,7 +15,7 @@ Env:  TW_AUTH_TOKEN, TW_CT0 (the X session cookies; set as GitHub Actions secret
 Usage:  python script/twitter_twscrape.py            # one batch (forward/incremental)
         python script/twitter_twscrape.py elonmusk   # specific accounts (ignores batching)
         python script/twitter_twscrape.py --selftest  # offline checks, no network
-Backfill (one-time deep history): TW_BACKFILL=1 TW_LIMIT=600 TW_BATCH=4 TW_PAUSE=10 python script/twitter_twscrape.py
+Backfill (one-time deep history, back one year): TW_BACKFILL=1 TW_LIMIT=1500 TW_BATCH=20 TW_PAUSE=3 python script/twitter_twscrape.py
         Run repeatedly; each wave does the next TW_BATCH accounts until backfilled.json lists them all.
 """
 import asyncio
@@ -163,7 +163,8 @@ async def main():
                 uid = ids[user] = str(u.id)
             until = read_until.get(user, 0)
             # A fixed count lost everything between the previous visit and the oldest post fetched; read back to it.
-            raw = await read_since(api.user_tweets_and_replies(int(uid), limit=LIMIT), 0 if BACKFILL else until)
+            # A backfill reads back to the one-year cutoff (the site's longest period), not a fixed count.
+            raw = await read_since(api.user_tweets_and_replies(int(uid), limit=LIMIT), cutoff if BACKFILL else until)
             # Author's own threads only (replies to other people are mostly chat).
             raw = [t for t in raw if not getattr(t, "inReplyToUser", None)
                    or (t.inReplyToUser.username or "").lower() == user.lower()]

@@ -1,16 +1,16 @@
 name: Twitter backfill (one-time deep history)
 
-# Safe, resumable deep history pull. Each run does a few accounts (TW_BATCH) at depth TW_LIMIT,
-# paced by TW_PAUSE, and records them in data/twitter/backfilled.json so the next run continues.
-# Runs every 30 min until all accounts are backfilled, then each run is a no-op (empty batch, no commit).
-# Delete or disable this workflow once backfilled.json lists every account.
+# Resumable deep history pull: each run reads TW_BATCH accounts back one year (at most TW_LIMIT posts each) and records
+# them in data/twitter/backfilled.json so the next run continues. Runs every 30 minutes until every account is listed,
+# then each run is a no-op; disable it then (new accounts added later are picked up if it is enabled again).
 on:
   workflow_dispatch:
   schedule:
-    - cron: '3,33 * * * *'   # offset from the hourly forward collector to avoid push races
+    - cron: '3,33 * * * *'
 
+# Same group as the hourly collector: both use the one X account and write tweets.json, so they must not overlap.
 concurrency:
-  group: twitter-backfill
+  group: twitter-collector
   cancel-in-progress: false
 
 jobs:
@@ -24,16 +24,22 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install twscrape
-      - name: Backfill a few accounts
+      # Capped like the hourly run; the script saves after every account and the commit runs even after a timeout.
+      - name: Backfill accounts
+        timeout-minutes: 50
         run: python script/twitter_twscrape.py
         env:
           TW_AUTH_TOKEN: ${{ secrets.TW_AUTH_TOKEN }}
           TW_CT0: ${{ secrets.TW_CT0 }}
           TW_BACKFILL: '1'
-          TW_BATCH: '4'      # accounts per wave — keep small so one cookie stays under X's limit
-          TW_LIMIT: '400'    # tweets paged back per account (X caps history around ~3200 anyway)
-          TW_PAUSE: '10'     # seconds between accounts
+          TW_BATCH: '20'
+          TW_LIMIT: '1500'
+          TW_PAUSE: '3'
+          # Ends a run X blocks in a minute instead of waiting 15-minute locks; what was read is still saved.
+          TWS_RAISE_WHEN_NO_ACCOUNT: 'true'
+          PYTHONUNBUFFERED: '1'
       - name: Commit
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
