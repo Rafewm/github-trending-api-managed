@@ -138,7 +138,9 @@ def run(users: list) -> list | None:
         q = {"taskId": task, "exportFileType": "JSON", **({"lotNo": lot} if lot else {})}
         status, answer = call("/exportData", params=q)
         state = str(find(answer, "status"))
-        if state in ("collecting", "exporting", "accepted", "ready", "running"):
+        # Right after the start Octoparse answers "failed"/NoDataToExport with recoverable: true: nothing collected yet.
+        if state in ("collecting", "exporting", "accepted", "ready", "running") or (
+                state == "failed" and find(answer, "recoverable") is True):
             continue
         print(f"octoparse exportData: HTTP {status} {json.dumps(outline(answer))[:800]}")
         if state == "no_data":
