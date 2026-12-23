@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Weekly Trending",
   "description": "Weekly Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 04:45:45 GMT",
+  "pubDate": "Wed, 23 Dec 2026 15:29:41 GMT",
   "items": [
     {
       "title": "lightpanda-io/browser",
@@ -10,8 +10,8 @@
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,717",
-      "forks": "2,243",
+      "stars": "43,774",
+      "forks": "2,247",
       "addStars": "459",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning technology to achieve frontier sub 4 bits compression.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "750",
+      "stars": "751",
       "forks": "84",
       "addStars": "64",
       "contributors": [
@@ -84,8 +84,8 @@
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,841",
-      "forks": "602",
+      "stars": "2,847",
+      "forks": "605",
       "addStars": "81",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "A Ruby implementation in Zig",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "403",
+      "stars": "407",
       "forks": "18",
       "addStars": "135",
       "contributors": [
@@ -190,8 +190,8 @@
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "65,406",
-      "forks": "4,112",
+      "stars": "65,422",
+      "forks": "4,116",
       "addStars": "239",
       "contributors": [
         {
@@ -249,7 +249,7 @@
       "description": "The financial transactions database designed for mission critical safety and performance.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "17,652",
+      "stars": "17,653",
       "forks": "964",
       "addStars": "36",
       "contributors": [
@@ -286,7 +286,7 @@
       "description": "Toolkit for building native desktop apps",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "7,894",
+      "stars": "7,893",
       "forks": "337",
       "addStars": "10",
       "contributors": [
@@ -323,7 +323,7 @@
       "description": "",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "542",
+      "stars": "543",
       "forks": "42",
       "addStars": "1",
       "contributors": [
@@ -360,7 +360,7 @@
       "description": "Any model. Any hardware. Zero compromise. Built with @ziglang / @openxla / MLIR / @bazelbuild",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "4,546",
+      "stars": "4,547",
       "forks": "223",
       "addStars": "10",
       "contributors": [
@@ -397,8 +397,8 @@
       "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,954",
-      "forks": "338",
+      "stars": "2,958",
+      "forks": "339",
       "addStars": "64",
       "contributors": [
         {
@@ -466,9 +466,21 @@
       "description": "Ultra-light, blazing-fast screenshot and pin tool",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "1,427",
+      "stars": "1,440",
       "forks": "125",
-      "addStars": "74",
+      "addStars": "87",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "GigLang/gig",
+      "url": "https://github.com/GigLang/gig",
+      "description": "Gig language: Zig + safe pointers + affine types + courotines",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "77",
+      "forks": "2",
+      "addStars": "10",
       "contributors": [],
       "source": "trendshift"
     },
@@ -478,9 +490,9 @@
       "description": "x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger's full functionality over HTTP. Connect any MCP-compatible AI assistant and control x64dbg programmatically: set breakpoints, step through code, read memory, dump registers, and more.  Built with Zig — zero dependencies, single-binary output, cros",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "3,034",
+      "stars": "3,036",
       "forks": "387",
-      "addStars": "21",
+      "addStars": "22",
       "contributors": [],
       "source": "trendshift"
     },
@@ -490,9 +502,21 @@
       "description": "Moved to Codeberg",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,487",
+      "stars": "43,486",
       "forks": "3,479",
       "addStars": "13",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "justrach/nanoui",
+      "url": "https://github.com/justrach/nanoui",
+      "description": "Desktop apps in Zig, with native UI drawn on the GPU or a web frontend",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "1,110",
+      "forks": "70",
+      "addStars": "16",
       "contributors": [],
       "source": "trendshift"
     },
@@ -509,38 +533,14 @@
       "source": "trendshift"
     },
     {
-      "title": "GigLang/gig",
-      "url": "https://github.com/GigLang/gig",
-      "description": "Gig language: Zig + safe pointers + affine types + courotines",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "74",
-      "forks": "2",
-      "addStars": "7",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "justrach/nanoui",
-      "url": "https://github.com/justrach/nanoui",
-      "description": "Desktop apps in Zig, with native UI drawn on the GPU or a web frontend",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "1,108",
-      "forks": "70",
-      "addStars": "14",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
       "title": "oxydizer/rediwm",
       "url": "https://github.com/oxydizer/rediwm",
       "description": "An independent Wayland desktop environment for Linux and FreeBSD.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "293",
+      "stars": "294",
       "forks": "15",
-      "addStars": "12",
+      "addStars": "13",
       "contributors": [],
       "source": "trendshift"
     },
@@ -569,6 +569,30 @@
       "source": "trendshift"
     },
     {
+      "title": "justrach/codegraff",
+      "url": "https://github.com/justrach/codegraff",
+      "description": "graff — a fast agentic coding harness in Zig: multi-provider, MCP, workflows, DGM evolution loop, TS/Python SDKs",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "451",
+      "forks": "44",
+      "addStars": "7",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "sleep3r/mtproto.zig",
+      "url": "https://github.com/sleep3r/mtproto.zig",
+      "description": "Keep the people you love connected — a tiny self-hosted Telegram proxy that hides in plain HTTPS",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "2,104",
+      "forks": "148",
+      "addStars": "12",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
       "title": "DivyanshGolyan/rui",
       "url": "https://github.com/DivyanshGolyan/rui",
       "description": "Run 1,000 agents from your app in 13 MB, durably. TypeScript client, and a TUI.",
@@ -581,14 +605,38 @@
       "source": "trendshift"
     },
     {
-      "title": "justrach/codegraff",
-      "url": "https://github.com/justrach/codegraff",
-      "description": "graff — a fast agentic coding harness in Zig: multi-provider, MCP, workflows, DGM evolution loop, TS/Python SDKs",
+      "title": "lalinsky/zio",
+      "url": "https://github.com/lalinsky/zio",
+      "description": "Async I/O framework for Zig",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "451",
-      "forks": "44",
+      "stars": "724",
+      "forks": "67",
+      "addStars": "4",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "pithings/wland",
+      "url": "https://github.com/pithings/wland",
+      "description": "🪟 Wayland apps, composited in the browser: a Wayland compositor in WebAssembly.",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "373",
+      "forks": "27",
       "addStars": "6",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "zigcc/zig-cookbook",
+      "url": "https://github.com/zigcc/zig-cookbook",
+      "description": "Simple Zig programs that demonstrate good practices to accomplish common programming tasks.",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "1,188",
+      "forks": "54",
+      "addStars": "3",
       "contributors": [],
       "source": "trendshift"
     },
@@ -613,42 +661,6 @@
       "stars": "19",
       "forks": "0",
       "addStars": "7",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "roc-lang/roc",
-      "url": "https://github.com/roc-lang/roc",
-      "description": "A fast, friendly, functional language.",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "6,373",
-      "forks": "470",
-      "addStars": "3",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "deblasis/wintty",
-      "url": "https://github.com/deblasis/wintty",
-      "description": "Ghostty for Windows: Wintty is a native Windows terminal emulator built on libghostty, the core of Ghostty. WinUI 3 shell, DirectX 12 renderer. MIT, free to build from source. Signed, self-updating installer for sponsors. Pro adds a terminal multiplexer with persistent sessions. Independent project.",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "169",
-      "forks": "28",
-      "addStars": "4",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "sleep3r/mtproto.zig",
-      "url": "https://github.com/sleep3r/mtproto.zig",
-      "description": "Keep the people you love connected — a tiny self-hosted Telegram proxy that hides in plain HTTPS",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "2,101",
-      "forks": "148",
-      "addStars": "9",
       "contributors": [],
       "source": "trendshift"
     }

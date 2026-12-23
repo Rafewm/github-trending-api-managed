@@ -2,7 +2,7 @@
   "title": "GitHub Cuda Languages Weekly Trending",
   "description": "Weekly Trending of Cuda Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 04:45:45 GMT",
+  "pubDate": "Wed, 23 Dec 2026 15:29:41 GMT",
   "items": [
     {
       "title": "NVIDIA/cuvs",
@@ -11,7 +11,7 @@
       "language": "Cuda",
       "languageColor": "#3A4E3A",
       "stars": "922",
-      "forks": "285",
+      "forks": "284",
       "addStars": "4",
       "contributors": [
         {
@@ -38,6 +38,28 @@
           "avatar": "https://avatars.githubusercontent.com/u/9253178?s=40&v=4",
           "name": "achirkin",
           "url": "https://github.com/achirkin"
+        }
+      ]
+    },
+    {
+      "title": "bpx03/QEngine",
+      "url": "https://github.com/bpx03/QEngine",
+      "description": "Fast open-source (MIT) LLM engine in C++/CUDA for NVIDIA RTX 3000/4000/5000 cards, on Linux and Windows (simple installer with a local chat). Seven models, one OpenAI/Anthropic-compatible server: Qwen4-35B-A3B, Qwen3.8-Flash-Next, Qwen3.8-27B, DeepSeek-V4.1-Flash, GLM-5.3-Flash, gpt-oss-120B, Inkling-2-Mini. Up to 1M context.",
+      "language": "Cuda",
+      "languageColor": "#3A4E3A",
+      "stars": "283",
+      "forks": "44",
+      "addStars": "53",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16701034?s=40&v=4",
+          "name": "bpx03",
+          "url": "https://github.com/bpx03"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/110658790?s=40&v=4",
+          "name": "Hazelhof",
+          "url": "https://github.com/Hazelhof"
         }
       ]
     },
@@ -84,8 +106,8 @@
       "description": "FlashInfer: Kernel Library for LLM Serving",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "7,158",
-      "forks": "2,010",
+      "stars": "7,162",
+      "forks": "2,015",
       "addStars": "42",
       "contributors": [
         {
@@ -158,7 +180,7 @@
       "description": "LLM training in simple, raw C/CUDA",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "31,767",
+      "stars": "31,772",
       "forks": "3,862",
       "addStars": "54",
       "contributors": [
@@ -269,8 +291,8 @@
       "description": "DeepGEMM: clean and efficient BLAS kernel library on GPU",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "9,292",
-      "forks": "1,620",
+      "stars": "9,297",
+      "forks": "1,623",
       "addStars": "17",
       "contributors": [
         {
@@ -307,7 +329,7 @@
       "language": "Cuda",
       "languageColor": "#3A4E3A",
       "stars": "1,724",
-      "forks": "415",
+      "forks": "416",
       "addStars": "4",
       "contributors": [
         {

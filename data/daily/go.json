@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Daily Trending",
   "description": "Daily Trending of Go Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 04:45:45 GMT",
+  "pubDate": "Wed, 23 Dec 2026 15:29:41 GMT",
   "items": [
     {
       "title": "alibaba/open-code-review",
@@ -10,9 +10,9 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "60,079",
-      "forks": "4,658",
-      "addStars": "63",
+      "stars": "60,255",
+      "forks": "4,670",
+      "addStars": "419",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/254839944?s=40&v=4",
@@ -47,8 +47,8 @@
       "description": "Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "10,228",
-      "forks": "1,504",
+      "stars": "10,289",
+      "forks": "1,518",
       "addStars": "48",
       "contributors": [
         {
@@ -69,8 +69,8 @@
       "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "1,908",
-      "forks": "234",
+      "stars": "1,934",
+      "forks": "237",
       "addStars": "290",
       "contributors": [
         {
@@ -106,8 +106,8 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "50,004",
-      "forks": "18,038",
+      "stars": "50,503",
+      "forks": "18,225",
       "addStars": "1,076",
       "contributors": [
         {
@@ -143,8 +143,8 @@
       "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "39,866",
-      "forks": "5,728",
+      "stars": "39,907",
+      "forks": "5,736",
       "addStars": "61",
       "contributors": [
         {
@@ -180,8 +180,8 @@
       "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "54,037",
-      "forks": "13,248",
+      "stars": "54,085",
+      "forks": "13,263",
       "addStars": "92",
       "contributors": [
         {
@@ -217,8 +217,8 @@
       "description": "闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "2,969",
-      "forks": "756",
+      "stars": "3,026",
+      "forks": "759",
       "addStars": "59",
       "contributors": [
         {
@@ -254,7 +254,7 @@
       "description": "A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "3,400",
+      "stars": "3,403",
       "forks": "303",
       "addStars": "15",
       "contributors": [
@@ -281,7 +281,7 @@
       "description": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "61,157",
+      "stars": "61,189",
       "forks": "9,369",
       "addStars": "63",
       "contributors": [
@@ -318,8 +318,8 @@
       "description": "Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "14,610",
-      "forks": "1,371",
+      "stars": "14,612",
+      "forks": "1,373",
       "addStars": "14",
       "contributors": [
         {
@@ -350,9 +350,9 @@
       "description": "An open source, self-hosted implementation of the Tailscale control server",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "47,224",
-      "forks": "2,703",
-      "addStars": "52",
+      "stars": "47,258",
+      "forks": "2,704",
+      "addStars": "67",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/98431?s=40&v=4",
@@ -377,8 +377,8 @@
       "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "1,709",
-      "forks": "141",
+      "stars": "1,721",
+      "forks": "140",
       "addStars": "76",
       "contributors": [
         {
@@ -414,8 +414,8 @@
       "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "4,903",
-      "forks": "499",
+      "stars": "4,908",
+      "forks": "498",
       "addStars": "10",
       "contributors": [
         {
@@ -446,9 +446,9 @@
       "description": "Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "16,267",
-      "forks": "819",
-      "addStars": "24",
+      "stars": "16,285",
+      "forks": "818",
+      "addStars": "45",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/92726601?s=40&v=4",
@@ -478,8 +478,8 @@
       "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "47,978",
-      "forks": "10,469",
+      "stars": "48,007",
+      "forks": "10,481",
       "addStars": "96",
       "contributors": [
         {
@@ -515,8 +515,8 @@
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "201,240",
-      "forks": "13,899",
+      "stars": "201,327",
+      "forks": "13,900",
       "addStars": "237",
       "contributors": [
         {
@@ -552,7 +552,7 @@
       "description": "Easily sideload the IPA to AppleTV",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "1,950",
+      "stars": "1,952",
       "forks": "126",
       "addStars": "8",
       "contributors": [
@@ -589,9 +589,69 @@
       "description": "An agent-friendly proxy client for macOS and Windows, powered by sing-box. Per-app and per-site routing, a JSON CLI, local API, MCP support, and a browser profile launcher.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "690",
-      "forks": "53",
-      "addStars": "99",
+      "stars": "760",
+      "forks": "71",
+      "addStars": "165",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "yetone/magpie",
+      "url": "https://github.com/yetone/magpie",
+      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "51,574",
+      "forks": "5,128",
+      "addStars": "258",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "multica-ai/multica",
+      "url": "https://github.com/multica-ai/multica",
+      "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "61,493",
+      "forks": "8,717",
+      "addStars": "156",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "Reukix/Reloc2",
+      "url": "https://github.com/Reukix/Reloc2",
+      "description": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "118",
+      "forks": "17",
+      "addStars": "112",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "WhiteBr1ck/MyPlayerGO",
+      "url": "https://github.com/WhiteBr1ck/MyPlayerGO",
+      "description": "Desktop media player & poster-wall library for Windows and macOS, built on mpv. SMB / WebDAV / NFS / SFTP / FTP / Jellyfin / Emby / Plex, Dolby Vision FEL, Blu-ray menus, HDR tone mapping. 开箱即用的桌面播放器与海报墙媒体库，支持双层杜比、蓝光原盘菜单。",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "155",
+      "forks": "3",
+      "addStars": "82",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "bex-co/bex",
+      "url": "https://github.com/bex-co/bex",
+      "description": "The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "1,958",
+      "forks": "224",
+      "addStars": "75",
       "contributors": [],
       "source": "trendshift"
     },
@@ -602,20 +662,8 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "stars": "565",
-      "forks": "62",
+      "forks": "70",
       "addStars": "84",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "yetone/magpie",
-      "url": "https://github.com/yetone/magpie",
-      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "51,404",
-      "forks": "5,094",
-      "addStars": "85",
       "contributors": [],
       "source": "trendshift"
     },
@@ -625,33 +673,9 @@
       "description": "SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "5,313",
-      "forks": "500",
-      "addStars": "55",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "multica-ai/multica",
-      "url": "https://github.com/multica-ai/multica",
-      "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "61,398",
-      "forks": "8,717",
-      "addStars": "48",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "WhiteBr1ck/MyPlayerGO",
-      "url": "https://github.com/WhiteBr1ck/MyPlayerGO",
-      "description": "Desktop media player & poster-wall library for Windows and macOS, built on mpv. SMB / WebDAV / NFS / SFTP / FTP / Jellyfin / Emby / Plex, Dolby Vision FEL, Blu-ray menus, HDR tone mapping. 开箱即用的桌面播放器与海报墙媒体库，支持双层杜比、蓝光原盘菜单。",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "94",
-      "forks": "3",
-      "addStars": "16",
+      "stars": "5,370",
+      "forks": "515",
+      "addStars": "117",
       "contributors": [],
       "source": "trendshift"
     },
@@ -661,33 +685,9 @@
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "128,302",
+      "stars": "128,379",
       "forks": "8,366",
-      "addStars": "46",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "xyc999-ai/go-bot",
-      "url": "https://github.com/xyc999-ai/go-bot",
-      "description": "Open-source alternative to Muse, Grok Bot and dots. Choose your own model.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "1,416",
-      "forks": "136",
-      "addStars": "25",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "Kuddev/reimv",
-      "url": "https://github.com/Kuddev/reimv",
-      "description": "ReimV — Cross-platform vphone & iOS / Darwin ARM64 virtualization workbench (Go + Mujica + FastQVM)",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "76",
-      "forks": "15",
-      "addStars": "11",
+      "addStars": "133",
       "contributors": [],
       "source": "trendshift"
     },
@@ -697,21 +697,9 @@
       "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "6,015",
-      "forks": "605",
-      "addStars": "34",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "Evvvvvvvan/MemoDock",
-      "url": "https://github.com/Evvvvvvvan/MemoDock",
-      "description": "记忆坞是一款轻量的本地AI对话管理工具。跨平台搜索对话、附件和笔记，把整段问答迁入11种客户端，通过MCP让多个Agent复用你确认过的经验。基于Go和Viva，支持macOS和Windows。",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "80",
-      "forks": "6",
-      "addStars": "9",
+      "stars": "6,104",
+      "forks": "616",
+      "addStars": "126",
       "contributors": [],
       "source": "trendshift"
     },
@@ -721,21 +709,21 @@
       "description": "Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "12,362",
-      "forks": "1,472",
-      "addStars": "25",
+      "stars": "12,443",
+      "forks": "1,480",
+      "addStars": "99",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "Tencent/LoopForge",
-      "url": "https://github.com/Tencent/LoopForge",
-      "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
+      "title": "Kuddev/reimv",
+      "url": "https://github.com/Kuddev/reimv",
+      "description": "ReimV — Cross-platform vphone & iOS / Darwin ARM64 virtualization workbench (Go + Mujica + FastQVM)",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "7,075",
-      "forks": "1,190",
-      "addStars": "19",
+      "stars": "110",
+      "forks": "15",
+      "addStars": "50",
       "contributors": [],
       "source": "trendshift"
     },
@@ -745,9 +733,21 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "191,103",
+      "stars": "191,165",
       "forks": "20,842",
-      "addStars": "20",
+      "addStars": "92",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "AFK-in-RL/tsubasa",
+      "url": "https://github.com/AFK-in-RL/tsubasa",
+      "description": "A UDP tunnel and VPN for bad network paths: rebuilds lost packets instead of waiting for them, uses several routes at once, and keeps packets out of sizes the path drops.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "518",
+      "forks": "99",
+      "addStars": "69",
       "contributors": [],
       "source": "trendshift"
     },
@@ -757,9 +757,33 @@
       "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "5,203",
-      "forks": "439",
-      "addStars": "21",
+      "stars": "5,257",
+      "forks": "446",
+      "addStars": "81",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "corvus-gateway/corvus",
+      "url": "https://github.com/corvus-gateway/corvus",
+      "description": "Corvus AWPG: open-source, self-hosted reverse proxy with a built-in WAF. Free SSL, attack blocking, automatic bans, rate limits, bot challenge, live monitoring and a waiting room (access queue).",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "363",
+      "forks": "96",
+      "addStars": "30",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "MyAPIsAI/starhub",
+      "url": "https://github.com/MyAPIsAI/starhub",
+      "description": "Self-hosted AI API gateway with OpenAI/Claude-compatible endpoints, multi-provider routing, quota management, and a built-in web console.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "900",
+      "forks": "83",
+      "addStars": "30",
       "contributors": [],
       "source": "trendshift"
     },
@@ -769,21 +793,9 @@
       "description": "The easiest, most secure way to use WireGuard and 2FA.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "41,448",
+      "stars": "41,483",
       "forks": "4,115",
-      "addStars": "20",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "Vme18000yuan/SkyShield",
-      "url": "https://github.com/Vme18000yuan/SkyShield",
-      "description": "",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "143",
-      "forks": "73",
-      "addStars": "7",
+      "addStars": "62",
       "contributors": [],
       "source": "trendshift"
     }
