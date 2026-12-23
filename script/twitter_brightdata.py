@@ -66,11 +66,11 @@ def shape(rec: dict, user: str) -> dict | None:
     urls = [u for u in (rec.get("external_url"), isinstance(quoted, dict) and quoted.get("external_url")) if isinstance(u, str) and u]
     entry = {"id": str(rec["id"]), "user": user, "time": epoch(rec.get("date_posted")),
              "text": text, "urls": urls, "likes": int(rec.get("likes") or 0)}
+    # Bright Data fills parent_post_details on ordinary posts too, so it can't tell replies apart; it only links a post
+    # to the same author's earlier post as its thread.
     parent = rec.get("parent_post_details") or {}
-    if isinstance(parent, dict) and parent.get("post_id"):
-        # Only the author's own threads are kept, as twscrape does; replies to others are mostly chat.
-        if str(parent.get("profile_name") or "").lower() != user.lower():
-            return None
+    if (isinstance(parent, dict) and parent.get("post_id") and str(parent["post_id"]) != entry["id"]
+            and str(parent.get("profile_name") or "").lower() == user.lower()):
         entry["conv"] = str(parent["post_id"])
     return entry
 
@@ -144,7 +144,7 @@ def main():
     if records:
         sample = records[0]
         print(f"brightdata: {errors} error records; first record fields: {sorted(sample)}; "
-              f"user_posted={sample.get('user_posted')!r} url={sample.get('url')!r}")
+              f"user_posted={sample.get('user_posted')!r} url={sample.get('url')!r} parent={sample.get('parent_post_details')!r}")
     for rec in records:
         user = owner(rec, by_user)
         entry = shape(rec, user) if user else None
@@ -167,7 +167,8 @@ def selftest():
            "external_url": "https://github.com/a/b", "likes": 3, "quoted_post": None, "parent_post_details": None}
     e = shape(rec, "bob")
     assert e == {"id": "9", "user": "bob", "time": 1775000601, "text": "see owner/repo", "urls": ["https://github.com/a/b"], "likes": 3}, e
-    assert shape({**rec, "parent_post_details": {"post_id": "1", "profile_name": "someone"}}, "bob") is None
+    assert "conv" not in shape({**rec, "parent_post_details": {"post_id": "1", "profile_name": "someone"}}, "bob")
+    assert "conv" not in shape({**rec, "parent_post_details": {"post_id": "9", "profile_name": "bob"}}, "bob")
     assert shape({**rec, "parent_post_details": {"post_id": "1", "profile_name": "BOB"}}, "bob")["conv"] == "1"
     assert shape({"error": "x"}, "bob") is None
     users = {"bob": "Bob"}
