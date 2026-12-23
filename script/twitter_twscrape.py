@@ -19,6 +19,7 @@ Backfill (one-time deep history): TW_BACKFILL=1 TW_LIMIT=600 TW_BATCH=4 TW_PAUSE
         Run repeatedly; each wave does the next TW_BATCH accounts until backfilled.json lists them all.
 """
 import asyncio
+import contextlib
 import json
 import os
 import re
@@ -93,12 +94,15 @@ async def read_since(stream, until: int) -> list:
     """Posts from the newest back to the ones the last visit read (time <= until), at most what the stream gives.
     A pinned post is old but comes first, so reading stops only after 3 old posts in a row. until 0 reads it all."""
     out, old_in_row = [], 0
-    async for t in stream:
-        out.append(t)
-        old = bool(until) and bool(t.date) and t.date.timestamp() <= until
-        old_in_row = old_in_row + 1 if old else 0
-        if old_in_row >= 3:
-            break
+    # Closed on the early stop: twscrape keeps the X account locked until its stream closes, so an open one made the
+    # next account fail with NoAccountError.
+    async with contextlib.aclosing(stream) as posts:
+        async for t in posts:
+            out.append(t)
+            old = bool(until) and bool(t.date) and t.date.timestamp() <= until
+            old_in_row = old_in_row + 1 if old else 0
+            if old_in_row >= 3:
+                break
     return out
 
 
@@ -208,12 +212,21 @@ def selftest():
     def post(ts):
         return SimpleNamespace(date=datetime.fromtimestamp(ts, timezone.utc))
 
+    closed = []
+
     async def stream(times):
-        for ts in times:
-            yield post(ts)
+        try:
+            for ts in times:
+                yield post(ts)
+        finally:
+            closed.append(True)
 
     async def read(times, until):
-        return [int(t.date.timestamp()) for t in await read_since(stream(times), until)]
+        got = await read_since(stream(times), until)
+        # Checked here, not after asyncio.run, which closes leftover streams itself.
+        assert closed, "stream left open after read_since"
+        closed.clear()
+        return [int(t.date.timestamp()) for t in got]
 
     # Pinned old post first, then 5 new ones, then old ones: reads past the pin and stops after 3 old in a row.
     assert asyncio.run(read([10, 900, 800, 700, 600, 500, 90, 80, 70, 60, 50], 100)) == [10, 900, 800, 700, 600, 500, 90, 80, 70]
