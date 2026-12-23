@@ -61,14 +61,16 @@ jobs:
           OCTOPARSE_API_KEY: ${{ secrets.OCTOPARSE_API_KEY }}
           PYTHONUNBUFFERED: '1'
 
-      # Third backup: Apify's Tweet Scraper for accounts still not read, capped at 10,000 results a month. Skipped
-      # without the key.
+      # Third backup: Apify's Tweet Scraper for accounts still not read. Its free plan gives 5 runs of 10 results a
+      # month, so it is capped at that. Skipped without the key.
       - name: Collect missed accounts through Apify
         if: always()
         timeout-minutes: 25
         run: python script/twitter_apify.py
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          AP_ITEMS: '10'
+          AP_MONTHLY: '50'
           PYTHONUNBUFFERED: '1'
 
       - name: Commit tweets.json
