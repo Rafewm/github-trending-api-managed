@@ -1,0 +1,43 @@
+name: Add newly followed X accounts
+
+# Every 4 hours: adds accounts @dark_rape followed since the newest listed one (script/twitter_following.py). X refuses
+# the twscrape session from GitHub's runners most of the time, so it tries often; one success a day is enough.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '41 */4 * * *'
+
+# Same group as the collectors: they share the X account and accounts.json/account_ids.json.
+concurrency:
+  group: twitter-collector
+  cancel-in-progress: false
+
+jobs:
+  following:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install twscrape
+      - name: Check new follows
+        timeout-minutes: 10
+        run: python script/twitter_following.py
+        env:
+          TW_AUTH_TOKEN: ${{ secrets.TW_AUTH_TOKEN }}
+          TW_CT0: ${{ secrets.TW_CT0 }}
+          TWS_RAISE_WHEN_NO_ACCOUNT: 'true'
+          PYTHONUNBUFFERED: '1'
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/twitter/accounts.json data/twitter/account_ids.json
+          if [ -f data/twitter/following.json ]; then git add data/twitter/following.json; fi
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "twitter: add newly followed accounts $(date -u +%FT%TZ)"
+          git pull --rebase origin main
+          git push
