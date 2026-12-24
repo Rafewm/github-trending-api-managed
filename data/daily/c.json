@@ -2,42 +2,407 @@
   "title": "GitHub C Languages Daily Trending",
   "description": "Daily Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 24 Dec 2026 04:51:27 GMT",
+  "pubDate": "Thu, 24 Dec 2026 15:25:21 GMT",
   "items": [
     {
-      "title": "tmux/tmux",
-      "url": "https://github.com/tmux/tmux",
-      "description": "tmux source code",
+      "title": "Gamer92000/echo-dot-assist",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "50,955",
-      "forks": "3,129",
-      "addStars": "20",
+      "stars": "3,297",
+      "forks": "303",
+      "addStars": "310",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/304243?s=40&v=4",
-          "name": "nicm",
-          "url": "https://github.com/nicm"
+          "avatar": "https://avatars.githubusercontent.com/u/42619277?s=40&v=4",
+          "name": "Gamer92000",
+          "url": "https://github.com/Gamer92000"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/101281?s=40&v=4",
-          "name": "ThomasAdam",
-          "url": "https://github.com/ThomasAdam"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/772823?s=40&v=4",
-          "name": "tcunha",
-          "url": "https://github.com/tcunha"
+          "avatar": "https://avatars.githubusercontent.com/u/86508179?s=40&v=4",
+          "name": "baudneo",
+          "url": "https://github.com/baudneo"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&v=4",
-          "name": "actions-user",
-          "url": "https://github.com/actions-user"
+          "avatar": "https://avatars.githubusercontent.com/u/122494589?s=40&v=4",
+          "name": "Nt-f",
+          "url": "https://github.com/Nt-f"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4175366?s=40&v=4",
-          "name": "mgrant0",
-          "url": "https://github.com/mgrant0"
+          "avatar": "https://avatars.githubusercontent.com/u/625787?s=40&v=4",
+          "name": "Mongey",
+          "url": "https://github.com/Mongey"
+        }
+      ]
+    },
+    {
+      "title": "containers/bubblewrap",
+      "url": "https://github.com/containers/bubblewrap",
+      "description": "Low-level unprivileged sandboxing tool used by Flatpak and similar projects",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "10,077",
+      "forks": "441",
+      "addStars": "24",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1561141?s=40&v=4",
+          "name": "smcv",
+          "url": "https://github.com/smcv"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/990736?s=40&v=4",
+          "name": "alexlarsson",
+          "url": "https://github.com/alexlarsson"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/244096?s=40&v=4",
+          "name": "cgwalters",
+          "url": "https://github.com/cgwalters"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/67430?s=40&v=4",
+          "name": "giuseppe",
+          "url": "https://github.com/giuseppe"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/53172?s=40&v=4",
+          "name": "pwithnall",
+          "url": "https://github.com/pwithnall"
+        }
+      ]
+    },
+    {
+      "title": "34736384/genshin-fps-unlock",
+      "url": "https://github.com/34736384/genshin-fps-unlock",
+      "description": "unlocks the 60 fps cap",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "3,753",
+      "forks": "271",
+      "addStars": "56",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25654009?s=40&v=4",
+          "name": "34736384",
+          "url": "https://github.com/34736384"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/42602151?s=40&v=4",
+          "name": "littlewu2508",
+          "url": "https://github.com/littlewu2508"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/78075693?s=40&v=4",
+          "name": "anhquan7826",
+          "url": "https://github.com/anhquan7826"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/36357191?s=40&v=4",
+          "name": "Lightczx",
+          "url": "https://github.com/Lightczx"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/49605954?s=40&v=4",
+          "name": "gridhead",
+          "url": "https://github.com/gridhead"
+        }
+      ]
+    },
+    {
+      "title": "pgvector/pgvector",
+      "url": "https://github.com/pgvector/pgvector",
+      "description": "Open-source vector similarity search for Postgres",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "24,108",
+      "forks": "1,444",
+      "addStars": "9",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/220358?s=40&v=4",
+          "name": "ankane",
+          "url": "https://github.com/ankane"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/191602?s=40&v=4",
+          "name": "hlinnaka",
+          "url": "https://github.com/hlinnaka"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1694?s=40&v=4",
+          "name": "jkatz",
+          "url": "https://github.com/jkatz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/29000790?s=40&v=4",
+          "name": "Waterpine",
+          "url": "https://github.com/Waterpine"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/42318777?s=40&v=4",
+          "name": "lychen0618",
+          "url": "https://github.com/lychen0618"
+        }
+      ]
+    },
+    {
+      "title": "micropython/micropython",
+      "url": "https://github.com/micropython/micropython",
+      "description": "MicroPython - a lean and efficient Python implementation for microcontrollers and constrained systems",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "22,377",
+      "forks": "9,139",
+      "addStars": "5",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6187689?s=40&v=4",
+          "name": "dpgeorge",
+          "url": "https://github.com/dpgeorge"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/500451?s=40&v=4",
+          "name": "pfalcon",
+          "url": "https://github.com/pfalcon"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5102768?s=40&v=4",
+          "name": "jimmo",
+          "url": "https://github.com/jimmo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12476868?s=40&v=4",
+          "name": "robert-hh",
+          "url": "https://github.com/robert-hh"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4498013?s=40&v=4",
+          "name": "iabdalkader",
+          "url": "https://github.com/iabdalkader"
+        }
+      ]
+    },
+    {
+      "title": "EthanArbuckle/fairplay-decrypt",
+      "url": "https://github.com/EthanArbuckle/fairplay-decrypt",
+      "description": "Offline FairPlay App Store IPA decryption with independent key derivation",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "2,609",
+      "forks": "421",
+      "addStars": "6",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4250718?s=40&v=4",
+          "name": "EthanArbuckle",
+          "url": "https://github.com/EthanArbuckle"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2159464?s=40&v=4",
+          "name": "jankais3r",
+          "url": "https://github.com/jankais3r"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/236059892?s=40&v=4",
+          "name": "Ayntagn",
+          "url": "https://github.com/Ayntagn"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1315097?s=40&v=4",
+          "name": "zhangyoufu",
+          "url": "https://github.com/zhangyoufu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10513841?s=40&v=4",
+          "name": "retX0",
+          "url": "https://github.com/retX0"
+        }
+      ]
+    },
+    {
+      "title": "meta/zstd",
+      "url": "https://github.com/meta/zstd",
+      "description": "Zstandard - Fast real-time compression algorithm",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "28,560",
+      "forks": "2,789",
+      "addStars": "10",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/750081?s=40&v=4",
+          "name": "Cyan4973",
+          "url": "https://github.com/Cyan4973"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6619134?s=40&v=4",
+          "name": "terrelln",
+          "url": "https://github.com/terrelln"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/15112322?s=40&v=4",
+          "name": "inikep",
+          "url": "https://github.com/inikep"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1154694?s=40&v=4",
+          "name": "felixhandte",
+          "url": "https://github.com/felixhandte"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7366343?s=40&v=4",
+          "name": "stellamplau",
+          "url": "https://github.com/stellamplau"
+        }
+      ]
+    },
+    {
+      "title": "ESPARGOS/esp-sdr",
+      "url": "https://github.com/ESPARGOS/esp-sdr",
+      "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "2,022",
+      "forks": "298",
+      "addStars": "54",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1311964?s=40&v=4",
+          "name": "Jeija",
+          "url": "https://github.com/Jeija"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12879385?s=40&v=4",
+          "name": "14sea",
+          "url": "https://github.com/14sea"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16337823?s=40&v=4",
+          "name": "zodoczi",
+          "url": "https://github.com/zodoczi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
+      "title": "microsoft/mimalloc",
+      "url": "https://github.com/microsoft/mimalloc",
+      "description": "mimalloc is a compact general purpose allocator with excellent performance.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "13,657",
+      "forks": "1,246",
+      "addStars": "2",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2171100?s=40&v=4",
+          "name": "daanx",
+          "url": "https://github.com/daanx"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4922778?s=40&v=4",
+          "name": "devnexen",
+          "url": "https://github.com/devnexen"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/478921?s=40&v=4",
+          "name": "jserv",
+          "url": "https://github.com/jserv"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4117506?s=40&v=4",
+          "name": "res2k",
+          "url": "https://github.com/res2k"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/67392?s=40&v=4",
+          "name": "asl",
+          "url": "https://github.com/asl"
+        }
+      ]
+    },
+    {
+      "title": "darktable-org/darktable",
+      "url": "https://github.com/darktable-org/darktable",
+      "description": "darktable is an open source photography workflow application and raw developer",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "13,809",
+      "forks": "1,564",
+      "addStars": "30",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/467069?s=40&v=4",
+          "name": "TurboGit",
+          "url": "https://github.com/TurboGit"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1574185?s=40&v=4",
+          "name": "hanatos",
+          "url": "https://github.com/hanatos"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1624064?s=40&v=4",
+          "name": "houz",
+          "url": "https://github.com/houz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/88600?s=40&v=4",
+          "name": "LebedevRI",
+          "url": "https://github.com/LebedevRI"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/50982232?s=40&v=4",
+          "name": "jenshannoschwalm",
+          "url": "https://github.com/jenshannoschwalm"
+        }
+      ]
+    },
+    {
+      "title": "FareedKhan-dev/kimi-k3-in-c",
+      "url": "https://github.com/FareedKhan-dev/kimi-k3-in-c",
+      "description": "A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "13,577",
+      "forks": "2,107",
+      "addStars": "112",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/63067900?s=40&v=4",
+          "name": "FareedKhan-dev",
+          "url": "https://github.com/FareedKhan-dev"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
+          "name": "rudycelekli",
+          "url": "https://github.com/rudycelekli"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12515041?s=40&v=4",
+          "name": "douglasmun",
+          "url": "https://github.com/douglasmun"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/913872?s=40&v=4",
+          "name": "Avicennasis",
+          "url": "https://github.com/Avicennasis"
         }
       ]
     },
@@ -47,8 +412,8 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "142,852",
-      "forks": "8,794",
+      "stars": "142,885",
+      "forks": "8,791",
       "addStars": "93",
       "contributors": [
         {
@@ -79,93 +444,24 @@
       ]
     },
     {
-      "title": "valkey-io/valkey",
-      "url": "https://github.com/valkey-io/valkey",
-      "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
+      "title": "DeusData/codebase-memory-mcp",
+      "url": "https://github.com/DeusData/codebase-memory-mcp",
+      "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "28,152",
-      "forks": "1,616",
-      "addStars": "11",
+      "stars": "50,345",
+      "forks": "4,182",
+      "addStars": "57",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/65632?s=40&v=4",
-          "name": "antirez",
-          "url": "https://github.com/antirez"
+          "avatar": "https://avatars.githubusercontent.com/u/81762164?s=40&v=4",
+          "name": "DeusData",
+          "url": "https://github.com/DeusData"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/22811481?s=40&v=4",
-          "name": "enjoy-binbin",
-          "url": "https://github.com/enjoy-binbin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7045099?s=40&v=4",
-          "name": "oranagra",
-          "url": "https://github.com/oranagra"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9845?s=40&v=4",
-          "name": "pietern",
-          "url": "https://github.com/pietern"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/34459052?s=40&v=4",
-          "name": "madolson",
-          "url": "https://github.com/madolson"
-        }
-      ]
-    },
-    {
-      "title": "openwrt/openwrt",
-      "url": "https://github.com/openwrt/openwrt",
-      "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "29,851",
-      "forks": "13,764",
-      "addStars": "32",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/19352056?s=40&v=4",
-          "name": "juhosg",
-          "url": "https://github.com/juhosg"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2529314?s=40&v=4",
-          "name": "nbd168",
-          "url": "https://github.com/nbd168"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1110044?s=40&v=4",
-          "name": "ffainelli",
-          "url": "https://github.com/ffainelli"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/78494?s=40&v=4",
-          "name": "hauke",
-          "url": "https://github.com/hauke"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2528802?s=40&v=4",
-          "name": "jow-",
-          "url": "https://github.com/jow-"
-        }
-      ]
-    },
-    {
-      "title": "Gamer92000/echo-dot-assist",
-      "url": "https://github.com/Gamer92000/echo-dot-assist",
-      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "3,171",
-      "forks": "286",
-      "addStars": "128",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/42619277?s=40&v=4",
-          "name": "Gamer92000",
-          "url": "https://github.com/Gamer92000"
+          "avatar": "https://avatars.githubusercontent.com/u/72750828?s=40&v=4",
+          "name": "BernhardJackiewicz",
+          "url": "https://github.com/BernhardJackiewicz"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -173,342 +469,157 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/86508179?s=40&v=4",
-          "name": "baudneo",
-          "url": "https://github.com/baudneo"
+          "avatar": "https://avatars.githubusercontent.com/u/144919470?s=40&v=4",
+          "name": "DavidHLP",
+          "url": "https://github.com/DavidHLP"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/122494589?s=40&v=4",
-          "name": "Nt-f",
-          "url": "https://github.com/Nt-f"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/625787?s=40&v=4",
-          "name": "Mongey",
-          "url": "https://github.com/Mongey"
+          "avatar": "https://avatars.githubusercontent.com/u/7033942?s=40&v=4",
+          "name": "GDemay",
+          "url": "https://github.com/GDemay"
         }
       ]
     },
     {
-      "title": "duixcom/Duix-Avatar",
-      "url": "https://github.com/duixcom/Duix-Avatar",
-      "description": "🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning.",
+      "title": "semgrep/semgrep",
+      "url": "https://github.com/semgrep/semgrep",
+      "description": "Lightweight static analysis for many languages. Find bug variants with patterns that look like source code.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "16,926",
-      "forks": "2,904",
-      "addStars": "17",
+      "stars": "18,475",
+      "forks": "1,263",
+      "addStars": "37",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/28629101?s=40&v=4",
-          "name": "whl88",
-          "url": "https://github.com/whl88"
+          "avatar": "https://avatars.githubusercontent.com/u/332336?s=40&v=4",
+          "name": "aryx",
+          "url": "https://github.com/aryx"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/208416229?s=40&v=4",
-          "name": "suifeng9203",
-          "url": "https://github.com/suifeng9203"
+          "avatar": "https://avatars.githubusercontent.com/u/5313615?s=40&v=4",
+          "name": "IagoAbal",
+          "url": "https://github.com/IagoAbal"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2870096?s=40&v=4",
-          "name": "haol666",
-          "url": "https://github.com/haol666"
+          "avatar": "https://avatars.githubusercontent.com/u/6498855?s=40&v=4",
+          "name": "brendongo",
+          "url": "https://github.com/brendongo"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/15390663?s=40&v=4",
-          "name": "flyingflyfly",
-          "url": "https://github.com/flyingflyfly"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/17336101?s=40&v=4",
-          "name": "Samge0",
-          "url": "https://github.com/Samge0"
+          "avatar": "https://avatars.githubusercontent.com/u/7988361?s=40&v=4",
+          "name": "nmote",
+          "url": "https://github.com/nmote"
         }
       ]
     },
     {
-      "title": "ESPARGOS/esp-sdr",
-      "url": "https://github.com/ESPARGOS/esp-sdr",
-      "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
+      "title": "FreeRTOS/FreeRTOS-Kernel",
+      "url": "https://github.com/FreeRTOS/FreeRTOS-Kernel",
+      "description": "FreeRTOS kernel files only, submoduled into https://github.com/FreeRTOS/FreeRTOS and various other repos.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,005",
-      "forks": "293",
-      "addStars": "77",
+      "stars": "4,744",
+      "forks": "1,679",
+      "addStars": "2",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1311964?s=40&v=4",
-          "name": "Jeija",
-          "url": "https://github.com/Jeija"
+          "avatar": "https://avatars.githubusercontent.com/u/3073890?s=40&v=4",
+          "name": "RichardBarry",
+          "url": "https://github.com/RichardBarry"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/12879385?s=40&v=4",
-          "name": "14sea",
-          "url": "https://github.com/14sea"
+          "avatar": "https://avatars.githubusercontent.com/u/33462878?s=40&v=4",
+          "name": "aggarg",
+          "url": "https://github.com/aggarg"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/16337823?s=40&v=4",
-          "name": "zodoczi",
-          "url": "https://github.com/zodoczi"
+          "avatar": "https://avatars.githubusercontent.com/u/118818625?s=40&v=4",
+          "name": "kar-rahul-aws",
+          "url": "https://github.com/kar-rahul-aws"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/61685396?s=40&v=4",
+          "name": "chinglee-iot",
+          "url": "https://github.com/chinglee-iot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/24749346?s=40&v=4",
+          "name": "Skptak",
+          "url": "https://github.com/Skptak"
         }
       ]
     },
     {
-      "title": "HandBrake/HandBrake",
-      "url": "https://github.com/HandBrake/HandBrake",
-      "description": "HandBrake's development repository",
+      "title": "betaflight/betaflight",
+      "url": "https://github.com/betaflight/betaflight",
+      "description": "Open Source Flight Controller Firmware",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,527",
-      "forks": "1,803",
-      "addStars": "25",
+      "stars": "11,958",
+      "forks": "4,243",
+      "addStars": "13",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/628593?s=40&v=4",
-          "name": "sr55",
-          "url": "https://github.com/sr55"
+          "avatar": "https://avatars.githubusercontent.com/u/4742747?s=40&v=4",
+          "name": "mikeller",
+          "url": "https://github.com/mikeller"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/709720?s=40&v=4",
-          "name": "jstebbins",
-          "url": "https://github.com/jstebbins"
+          "avatar": "https://avatars.githubusercontent.com/u/57075?s=40&v=4",
+          "name": "hydra",
+          "url": "https://github.com/hydra"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4305519?s=40&v=4",
-          "name": "galad87",
-          "url": "https://github.com/galad87"
+          "avatar": "https://avatars.githubusercontent.com/u/6168871?s=40&v=4",
+          "name": "blckmn",
+          "url": "https://github.com/blckmn"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/70239?s=40&v=4",
-          "name": "bradleysepos",
-          "url": "https://github.com/bradleysepos"
+          "avatar": "https://avatars.githubusercontent.com/u/194586?s=40&v=4",
+          "name": "martinbudden",
+          "url": "https://github.com/martinbudden"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/374913?s=40&v=4",
-          "name": "jbrjake",
-          "url": "https://github.com/jbrjake"
+          "avatar": "https://avatars.githubusercontent.com/u/10757508?s=40&v=4",
+          "name": "borisbstyle",
+          "url": "https://github.com/borisbstyle"
         }
       ]
     },
     {
-      "title": "jqlang/jq",
-      "url": "https://github.com/jqlang/jq",
-      "description": "Command-line JSON processor",
+      "title": "allinurl/goaccess",
+      "url": "https://github.com/allinurl/goaccess",
+      "description": "GoAccess is a real-time web log analyzer and interactive viewer that runs in a terminal in *nix systems or through your browser.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "36,535",
-      "forks": "2,042",
-      "addStars": "8",
+      "stars": "21,233",
+      "forks": "1,224",
+      "addStars": "3",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/79765?s=40&v=4",
-          "name": "stedolan",
-          "url": "https://github.com/stedolan"
+          "avatar": "https://avatars.githubusercontent.com/u/5005367?s=40&v=4",
+          "name": "allinurl",
+          "url": "https://github.com/allinurl"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/604851?s=40&v=4",
-          "name": "nicowilliams",
-          "url": "https://github.com/nicowilliams"
+          "avatar": "https://avatars.githubusercontent.com/u/6131885?s=40&v=4",
+          "name": "cgzones",
+          "url": "https://github.com/cgzones"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/375258?s=40&v=4",
-          "name": "itchyny",
-          "url": "https://github.com/itchyny"
+          "avatar": "https://avatars.githubusercontent.com/u/344493?s=40&v=4",
+          "name": "haricot",
+          "url": "https://github.com/haricot"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1940490?s=40&v=4",
-          "name": "dtolnay",
-          "url": "https://github.com/dtolnay"
-        }
-      ]
-    },
-    {
-      "title": "darktable-org/darktable",
-      "url": "https://github.com/darktable-org/darktable",
-      "description": "darktable is an open source photography workflow application and raw developer",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "13,794",
-      "forks": "1,562",
-      "addStars": "38",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/467069?s=40&v=4",
-          "name": "TurboGit",
-          "url": "https://github.com/TurboGit"
+          "avatar": "https://avatars.githubusercontent.com/u/10102616?s=40&v=4",
+          "name": "Sea-n",
+          "url": "https://github.com/Sea-n"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1574185?s=40&v=4",
-          "name": "hanatos",
-          "url": "https://github.com/hanatos"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1624064?s=40&v=4",
-          "name": "houz",
-          "url": "https://github.com/houz"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/88600?s=40&v=4",
-          "name": "LebedevRI",
-          "url": "https://github.com/LebedevRI"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/50982232?s=40&v=4",
-          "name": "jenshannoschwalm",
-          "url": "https://github.com/jenshannoschwalm"
-        }
-      ]
-    },
-    {
-      "title": "redis/redis",
-      "url": "https://github.com/redis/redis",
-      "description": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "78,011",
-      "forks": "25,005",
-      "addStars": "34",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/65632?s=40&v=4",
-          "name": "antirez",
-          "url": "https://github.com/antirez"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7045099?s=40&v=4",
-          "name": "oranagra",
-          "url": "https://github.com/oranagra"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9845?s=40&v=4",
-          "name": "pietern",
-          "url": "https://github.com/pietern"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/965798?s=40&v=4",
-          "name": "sundb",
-          "url": "https://github.com/sundb"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/22811481?s=40&v=4",
-          "name": "enjoy-binbin",
-          "url": "https://github.com/enjoy-binbin"
-        }
-      ]
-    },
-    {
-      "title": "php/php-src",
-      "url": "https://github.com/php/php-src",
-      "description": "The PHP Interpreter",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "42,054",
-      "forks": "8,588",
-      "addStars": "6",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2510034?s=40&v=4",
-          "name": "dstogov",
-          "url": "https://github.com/dstogov"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/216080?s=40&v=4",
-          "name": "nikic",
-          "url": "https://github.com/nikic"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/22016?s=40&v=4",
-          "name": "weltling",
-          "url": "https://github.com/weltling"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2306138?s=40&v=4",
-          "name": "cmb69",
-          "url": "https://github.com/cmb69"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/158724?s=40&v=4",
-          "name": "iliaal",
-          "url": "https://github.com/iliaal"
-        }
-      ]
-    },
-    {
-      "title": "zephyrproject-rtos/zephyr",
-      "url": "https://github.com/zephyrproject-rtos/zephyr",
-      "description": "Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "17,420",
-      "forks": "10,806",
-      "addStars": "5",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/180017?s=40&v=4",
-          "name": "nashif",
-          "url": "https://github.com/nashif"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1098415?s=40&v=4",
-          "name": "jukkar",
-          "url": "https://github.com/jukkar"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/128251?s=40&v=4",
-          "name": "kartben",
-          "url": "https://github.com/kartben"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16417047?s=40&v=4",
-          "name": "galak",
-          "url": "https://github.com/galak"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25011557?s=40&v=4",
-          "name": "gmarull",
-          "url": "https://github.com/gmarull"
-        }
-      ]
-    },
-    {
-      "title": "ventoy/Ventoy",
-      "url": "https://github.com/ventoy/Ventoy",
-      "description": "A new bootable USB solution.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "82,324",
-      "forks": "5,182",
-      "addStars": "72",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/59477474?s=40&v=4",
-          "name": "ventoy",
-          "url": "https://github.com/ventoy"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/67432394?s=40&v=4",
-          "name": "wiz64",
-          "url": "https://github.com/wiz64"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/53147200?s=40&v=4",
-          "name": "VenusGirl",
-          "url": "https://github.com/VenusGirl"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/54566818?s=40&v=4",
-          "name": "crasadure",
-          "url": "https://github.com/crasadure"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/31486344?s=40&v=4",
-          "name": "AnomSanjaya",
-          "url": "https://github.com/AnomSanjaya"
+          "avatar": "https://avatars.githubusercontent.com/u/1102886?s=40&v=4",
+          "name": "da2x",
+          "url": "https://github.com/da2x"
         }
       ]
     },
@@ -518,9 +629,9 @@
       "description": "Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics and native hardware integration.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "548",
+      "stars": "1,220",
       "forks": "8",
-      "addStars": "238",
+      "addStars": "943",
       "contributors": [],
       "source": "trendshift"
     },
@@ -530,21 +641,9 @@
       "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "15,358",
+      "stars": "15,875",
       "forks": "1,225",
-      "addStars": "311",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "FareedKhan-dev/kimi-k3-in-c",
-      "url": "https://github.com/FareedKhan-dev/kimi-k3-in-c",
-      "description": "A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "13,537",
-      "forks": "2,152",
-      "addStars": "43",
+      "addStars": "877",
       "contributors": [],
       "source": "trendshift"
     },
@@ -554,9 +653,9 @@
       "description": "ESP32-S3などのマイコンで動く軽量な日本語音声合成エンジン。ネット接続なしで音声を合成でき、ブラウザでも試せます。",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "83",
+      "stars": "108",
       "forks": "2",
-      "addStars": "27",
+      "addStars": "53",
       "contributors": [],
       "source": "trendshift"
     },
@@ -566,9 +665,9 @@
       "description": "PS5 14.23 kstuff-ng no-TF (history from mja00/kstuff-ng feat/14.00-no-tf) + 14.23 fixes/diagnostics",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "80",
+      "stars": "101",
       "forks": "18",
-      "addStars": "16",
+      "addStars": "39",
       "contributors": [],
       "source": "trendshift"
     },
@@ -578,21 +677,21 @@
       "description": "Native PC port and static recompiler for Pokémon Violet & Scarlet (Vulkan) — multi-game launcher, cheats, shared mods, independent saves",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "37",
+      "stars": "67",
       "forks": "2",
-      "addStars": "12",
+      "addStars": "37",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "jonathanmuller/NoModem",
-      "url": "https://github.com/jonathanmuller/NoModem",
-      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "title": "ventoy/Ventoy",
+      "url": "https://github.com/ventoy/Ventoy",
+      "description": "A new bootable USB solution.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "11,073",
-      "forks": "1,423",
-      "addStars": "52",
+      "stars": "82,366",
+      "forks": "5,514",
+      "addStars": "60",
       "contributors": [],
       "source": "trendshift"
     },
@@ -602,81 +701,33 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "158,978",
+      "stars": "159,028",
       "forks": "14,829",
-      "addStars": "26",
+      "addStars": "76",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "JustVugg/colibri",
-      "url": "https://github.com/JustVugg/colibri",
-      "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
+      "title": "Spidermonkey1234/gleam-os",
+      "url": "https://github.com/Spidermonkey1234/gleam-os",
+      "description": "One desktop. Every app. Any PC. Fast liquid-glass Debian 13 Wayland OS with universal app compatibility (0 MB idle), 31 4K wallpapers, and 1-click OTA updates.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "57,531",
-      "forks": "7,377",
-      "addStars": "23",
+      "stars": "89",
+      "forks": "8",
+      "addStars": "41",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "igawa6/peanuts-native",
-      "url": "https://github.com/igawa6/peanuts-native",
-      "description": "",
+      "title": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,029",
-      "forks": "512",
-      "addStars": "19",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "34736384/genshin-fps-unlock",
-      "url": "https://github.com/34736384/genshin-fps-unlock",
-      "description": "unlocks the 60 fps cap",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "3,734",
-      "forks": "280",
-      "addStars": "10",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "whstudio123/ChipCell",
-      "url": "https://github.com/whstudio123/ChipCell",
-      "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "1,085",
-      "forks": "203",
-      "addStars": "19",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "jeff-strutb/nativeshvc",
-      "url": "https://github.com/jeff-strutb/nativeshvc",
-      "description": "A native implementation of Super Nintendo / Super Famicom APIs for decompilations",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "75",
-      "forks": "6",
-      "addStars": "7",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "cosmo-wander-ai/cosmo-edge",
-      "url": "https://github.com/cosmo-wander-ai/cosmo-edge",
-      "description": "Production-grade C++ edge AI engine for video analytics and on-device VLM across Sophon, Rockchip RKNN, and x86, with visual orchestration, real-time OSD, events, and reproducible benchmarks.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "2,439",
-      "forks": "400",
-      "addStars": "11",
+      "stars": "11,177",
+      "forks": "1,423",
+      "addStars": "156",
       "contributors": [],
       "source": "trendshift"
     },
@@ -686,33 +737,45 @@
       "description": "this tool convert images into retro ascii art",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "83",
+      "stars": "108",
       "forks": "2",
-      "addStars": "6",
+      "addStars": "30",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "lengsukq/OpalDesk",
-      "url": "https://github.com/lengsukq/OpalDesk",
-      "description": "Root-free Android multi-display desktop workstation (LocalDeX, native macOS streaming & Type-C external display) with Liquid Glass window engine.",
+      "title": "whstudio123/ChipCell",
+      "url": "https://github.com/whstudio123/ChipCell",
+      "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "629",
-      "forks": "38",
-      "addStars": "11",
+      "stars": "1,131",
+      "forks": "203",
+      "addStars": "68",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "DeusData/codebase-memory-mcp",
-      "url": "https://github.com/DeusData/codebase-memory-mcp",
-      "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
+      "title": "JustVugg/colibri",
+      "url": "https://github.com/JustVugg/colibri",
+      "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "50,324",
-      "forks": "4,755",
-      "addStars": "11",
+      "stars": "57,573",
+      "forks": "7,389",
+      "addStars": "64",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "HSgod/ViceTuner",
+      "url": "https://github.com/HSgod/ViceTuner",
+      "description": "Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "896",
+      "forks": "54",
+      "addStars": "24",
       "contributors": [],
       "source": "trendshift"
     },
@@ -722,45 +785,69 @@
       "description": "OBS Studio - Free and open source software for live streaming and screen recording",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "81,554",
+      "stars": "81,595",
       "forks": "12,068",
-      "addStars": "11",
+      "addStars": "53",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "dn3305/ps5-ddd",
-      "url": "https://github.com/dn3305/ps5-ddd",
-      "description": "PS5 turnOffBdDrive patch for SceShellCore (13.60 DDD bypass)",
+      "title": "torvalds/linux",
+      "url": "https://github.com/torvalds/linux",
+      "description": "Linux kernel source tree",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "54",
-      "forks": "3",
-      "addStars": "3",
+      "stars": "257,711",
+      "forks": "63,968",
+      "addStars": "58",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "fpvdangy/dji-goggles-3-dangy-ofdm",
-      "url": "https://github.com/fpvdangy/dji-goggles-3-dangy-ofdm",
-      "description": "5.8 GHz OFDM digital FPV video on DJI Goggles 3 with the goggles' own radio. Experimental tinkerglass mod, receive-only.",
+      "title": "cosmo-wander-ai/cosmo-edge",
+      "url": "https://github.com/cosmo-wander-ai/cosmo-edge",
+      "description": "Production-grade C++ edge AI engine for video analytics and on-device VLM across Sophon, Rockchip RKNN, and x86, with visual orchestration, real-time OSD, events, and reproducible benchmarks.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "61",
-      "forks": "27",
-      "addStars": "3",
+      "stars": "2,461",
+      "forks": "402",
+      "addStars": "33",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "multikernel/kmorph",
-      "url": "https://github.com/multikernel/kmorph",
-      "description": "Transforms kernels without any reboot, zero downtime",
+      "title": "espressif/esp-drone",
+      "url": "https://github.com/espressif/esp-drone",
+      "description": "Mini Drone/Quadcopter Firmware for ESP32 and ESP32-S Series SoCs.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "146",
-      "forks": "11",
-      "addStars": "3",
+      "stars": "2,701",
+      "forks": "612",
+      "addStars": "18",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "FFmpeg/FFmpeg",
+      "url": "https://github.com/FFmpeg/FFmpeg",
+      "description": "Mirror of https://git.ffmpeg.org/ffmpeg.git",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "70,324",
+      "forks": "13,681",
+      "addStars": "45",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "aurora-silicon/linux",
+      "url": "https://github.com/aurora-silicon/linux",
+      "description": "Apple Silicon M targeted Linux kernel source tree",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "272",
+      "forks": "166",
+      "addStars": "20",
       "contributors": [],
       "source": "trendshift"
     }

@@ -2,53 +2,16 @@
   "title": "GitHub Kotlin Languages Daily Trending",
   "description": "Daily Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 24 Dec 2026 04:51:27 GMT",
+  "pubDate": "Thu, 24 Dec 2026 15:25:21 GMT",
   "items": [
-    {
-      "title": "JetBrains/kotlin",
-      "url": "https://github.com/JetBrains/kotlin",
-      "description": "The Kotlin Programming Language.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "53,701",
-      "forks": "6,534",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/292714?s=40&v=4",
-          "name": "udalov",
-          "url": "https://github.com/udalov"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1127631?s=40&v=4",
-          "name": "mglukhikh",
-          "url": "https://github.com/mglukhikh"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/14974409?s=40&v=4",
-          "name": "demiurg906",
-          "url": "https://github.com/demiurg906"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/22503910?s=40&v=4",
-          "name": "dimonchik0036",
-          "url": "https://github.com/dimonchik0036"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/908958?s=40&v=4",
-          "name": "goodwinnk",
-          "url": "https://github.com/goodwinnk"
-        }
-      ]
-    },
     {
       "title": "capcom6/android-sms-gateway",
       "url": "https://github.com/capcom6/android-sms-gateway",
       "description": "The SMS Gateway for Android™ app enables sending and receiving SMS messages through an API that can be accessed directly on the device or via a cloud server when direct device access is not possible.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "6,239",
-      "forks": "1,128",
+      "stars": "6,253",
+      "forks": "1,129",
       "addStars": "48",
       "contributors": [
         {
@@ -74,8 +37,8 @@
       "description": "Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "14,922",
-      "forks": "1,920",
+      "stars": "14,946",
+      "forks": "1,924",
       "addStars": "42",
       "contributors": [
         {
@@ -106,172 +69,182 @@
       ]
     },
     {
-      "title": "freestylefly/WeChatBridge",
-      "url": "https://github.com/freestylefly/WeChatBridge",
-      "description": "微信聊天记录一键转发到 AI Agent 与 Obsidian 的原生 macOS 工具",
+      "title": "JetBrains/intellij-community",
+      "url": "https://github.com/JetBrains/intellij-community",
+      "description": "IntelliJ IDEA & IntelliJ Platform",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,988",
-      "forks": "643",
+      "stars": "20,823",
+      "forks": "6,197",
+      "addStars": "7",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4306070?s=40&v=4",
+          "name": "akozlova",
+          "url": "https://github.com/akozlova"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/350686?s=40&v=4",
+          "name": "develar",
+          "url": "https://github.com/develar"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5497783?s=40&v=4",
+          "name": "cdracm",
+          "url": "https://github.com/cdracm"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/46553?s=40&v=4",
+          "name": "yole",
+          "url": "https://github.com/yole"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/122009?s=40&v=4",
+          "name": "donnerpeter",
+          "url": "https://github.com/donnerpeter"
+        }
+      ]
+    },
+    {
+      "title": "prototux/AARE",
+      "url": "https://github.com/prototux/AARE",
+      "description": "An open-source reimplementation of the phone side of Android Auto",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "893",
+      "forks": "103",
+      "addStars": "33",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1549232?s=40&v=4",
+          "name": "prototux",
+          "url": "https://github.com/prototux"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/29125090?s=40&v=4",
+          "name": "JVKeller",
+          "url": "https://github.com/JVKeller"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11708192?s=40&v=4",
+          "name": "HyperCriSiS",
+          "url": "https://github.com/HyperCriSiS"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2559407?s=40&v=4",
+          "name": "dustfeather",
+          "url": "https://github.com/dustfeather"
+        }
+      ]
+    },
+    {
+      "title": "2dust/v2rayNG",
+      "url": "https://github.com/2dust/v2rayNG",
+      "description": "A V2Ray client for Android, support Xray core and v2fly core",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "68,403",
+      "forks": "8,967",
+      "addStars": "87",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/31833384?s=40&v=4",
+          "name": "2dust",
+          "url": "https://github.com/2dust"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1588741?s=40&v=4",
+          "name": "yuhan6665",
+          "url": "https://github.com/yuhan6665"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1861169?s=40&v=4",
+          "name": "eliotcougar",
+          "url": "https://github.com/eliotcougar"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/132823494?s=40&v=4",
+          "name": "codewithtamim",
+          "url": "https://github.com/codewithtamim"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25316928?s=40&v=4",
+          "name": "solokot",
+          "url": "https://github.com/solokot"
+        }
+      ]
+    },
+    {
+      "title": "MuwMx/YumaPlayer",
+      "url": "https://github.com/MuwMx/YumaPlayer",
+      "description": "🎵 Hybrid music client for Android: Spotify discovery & UI + YouTube Music library + Hi-Res Lossless (FLAC) streaming with fluid Glassmorphism💫",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "1,658",
+      "forks": "82",
+      "addStars": "20",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/107134739?s=40&v=4",
+          "name": "rukamori",
+          "url": "https://github.com/rukamori"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/138480557?s=40&v=4",
+          "name": "MuwMx",
+          "url": "https://github.com/MuwMx"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/89002922?s=40&v=4",
+          "name": "mikooochi",
+          "url": "https://github.com/mikooochi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/93458424?s=40&v=4",
+          "name": "Windowstechtips",
+          "url": "https://github.com/Windowstechtips"
+        }
+      ]
+    },
+    {
+      "title": "amir1376/ab-download-manager",
+      "url": "https://github.com/amir1376/ab-download-manager",
+      "description": "A Download Manager that speeds up your downloads",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "20,045",
+      "forks": "1,064",
       "addStars": "24",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/332400562?s=40&v=4",
-          "name": "xiangmingAI",
-          "url": "https://github.com/xiangmingAI"
+          "avatar": "https://avatars.githubusercontent.com/u/38394888?s=40&v=4",
+          "name": "amir1376",
+          "url": "https://github.com/amir1376"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/80250844?s=40&v=4",
-          "name": "Hiwoniu",
-          "url": "https://github.com/Hiwoniu"
+          "avatar": "https://avatars.githubusercontent.com/u/50986612?s=40&v=4",
+          "name": "ehsannarmani",
+          "url": "https://github.com/ehsannarmani"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/43960064?s=40&v=4",
-          "name": "freestylefly",
-          "url": "https://github.com/freestylefly"
+          "avatar": "https://avatars.githubusercontent.com/u/129018081?s=40&v=4",
+          "name": "amirroid",
+          "url": "https://github.com/amirroid"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        }
-      ]
-    },
-    {
-      "title": "sudiptacmd/homedroid",
-      "url": "https://github.com/sudiptacmd/homedroid",
-      "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "4,782",
-      "forks": "456",
-      "addStars": "168",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/56980003?s=40&v=4",
-          "name": "sudiptacmd",
-          "url": "https://github.com/sudiptacmd"
+          "avatar": "https://avatars.githubusercontent.com/u/106905365?s=40&v=4",
+          "name": "dagimg-dot",
+          "url": "https://github.com/dagimg-dot"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9125406?s=40&v=4",
-          "name": "juniormichieletto",
-          "url": "https://github.com/juniormichieletto"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/199067504?s=40&v=4",
-          "name": "AlwinsonTGM",
-          "url": "https://github.com/AlwinsonTGM"
-        }
-      ]
-    },
-    {
-      "title": "newo-ether/Agora",
-      "url": "https://github.com/newo-ether/Agora",
-      "description": "Android BYOK LLM client with multi-provider access, agentic workflows, and remote device control.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "819",
-      "forks": "155",
-      "addStars": "5",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/173235011?s=40&v=4",
-          "name": "newo-ether",
-          "url": "https://github.com/newo-ether"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/297203382?s=40&v=4",
-          "name": "BebokOne",
-          "url": "https://github.com/BebokOne"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/29158971?s=40&v=4",
-          "name": "jpds",
-          "url": "https://github.com/jpds"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/130843931?s=40&v=4",
-          "name": "why-q",
-          "url": "https://github.com/why-q"
-        }
-      ]
-    },
-    {
-      "title": "andreknieriem/open-headunit",
-      "url": "https://github.com/andreknieriem/open-headunit",
-      "description": "Headunit App for displaying Android Auto and Apple CarPlay",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "3,932",
-      "forks": "414",
-      "addStars": "25",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/220272968?s=40&v=4",
-          "name": "o-jcardenass",
-          "url": "https://github.com/o-jcardenass"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4500367?s=40&v=4",
-          "name": "andreknieriem",
-          "url": "https://github.com/andreknieriem"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7474035?s=40&v=4",
-          "name": "andrecuellar",
-          "url": "https://github.com/andrecuellar"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/58318746?s=40&v=4",
-          "name": "emotionbug",
-          "url": "https://github.com/emotionbug"
-        }
-      ]
-    },
-    {
-      "title": "JunkFood02/Seal",
-      "url": "https://github.com/JunkFood02/Seal",
-      "description": "🦭 Video/Audio Downloader for Android, based on yt-dlp",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "31,925",
-      "forks": "1,681",
-      "addStars": "32",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/69683722?s=40&v=4",
-          "name": "JunkFood02",
-          "url": "https://github.com/JunkFood02"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1607653?s=40&v=4",
-          "name": "weblate",
-          "url": "https://github.com/weblate"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/41828058?s=40&v=4",
-          "name": "Marco-9456",
-          "url": "https://github.com/Marco-9456"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/30853081?s=40&v=4",
-          "name": "chiyi4488",
-          "url": "https://github.com/chiyi4488"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/47475676?s=40&v=4",
-          "name": "Linerly",
-          "url": "https://github.com/Linerly"
+          "avatar": "https://avatars.githubusercontent.com/u/57851661?s=40&v=4",
+          "name": "CoZooo",
+          "url": "https://github.com/CoZooo"
         }
       ]
     },
@@ -281,8 +254,8 @@
       "description": "原生、纯净、可扩展 —— 重新定义你的 B 站体验",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "5,930",
-      "forks": "482",
+      "stars": "5,955",
+      "forks": "484",
       "addStars": "57",
       "contributors": [
         {
@@ -313,140 +286,209 @@
       ]
     },
     {
-      "title": "mobile-dev-inc/Maestro",
-      "url": "https://github.com/mobile-dev-inc/Maestro",
-      "description": "Painless E2E Automation for Mobile and Web",
+      "title": "fahadalijaved/OneOS",
+      "url": "https://github.com/fahadalijaved/OneOS",
+      "description": "Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "16,844",
-      "forks": "1,079",
-      "addStars": "19",
+      "stars": "1,064",
+      "forks": "183",
+      "addStars": "9",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2990722?s=40&v=4",
-          "name": "dmitry-zaitsev",
-          "url": "https://github.com/dmitry-zaitsev"
+          "avatar": "https://avatars.githubusercontent.com/u/289961908?s=40&v=4",
+          "name": "fahadalijaved",
+          "url": "https://github.com/fahadalijaved"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/12881364?s=40&v=4",
-          "name": "amanjeetsingh150",
-          "url": "https://github.com/amanjeetsingh150"
+          "avatar": "https://avatars.githubusercontent.com/u/113133532?s=40&v=4",
+          "name": "thatjoshguy67",
+          "url": "https://github.com/thatjoshguy67"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2117083?s=40&v=4",
-          "name": "Fishbowler",
-          "url": "https://github.com/Fishbowler"
+          "avatar": "https://avatars.githubusercontent.com/u/63583961?s=40&v=4",
+          "name": "kyoyacchi",
+          "url": "https://github.com/kyoyacchi"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/35415752?s=40&v=4",
-          "name": "proksh",
-          "url": "https://github.com/proksh"
+          "avatar": "https://avatars.githubusercontent.com/u/23412507?s=40&v=4",
+          "name": "Sunehildeep",
+          "url": "https://github.com/Sunehildeep"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/847683?s=40&v=4",
-          "name": "Leland-Takamine",
-          "url": "https://github.com/Leland-Takamine"
+          "avatar": "https://avatars.githubusercontent.com/u/241297809?s=40&v=4",
+          "name": "vdcoolok",
+          "url": "https://github.com/vdcoolok"
         }
       ]
     },
     {
-      "title": "tanujnotes/Supernova",
-      "url": "https://github.com/tanujnotes/Supernova",
-      "description": "Infinitely customisable Android launcher.",
+      "title": "utkarshdalal/GameNative",
+      "url": "https://github.com/utkarshdalal/GameNative",
+      "description": "Native PC gaming with Steam, Epic, GOG and Amazon integrations on Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "824",
-      "forks": "72",
-      "addStars": "21",
+      "stars": "12,517",
+      "forks": "568",
+      "addStars": "16",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/11060605?s=40&v=4",
-          "name": "tanujnotes",
-          "url": "https://github.com/tanujnotes"
+          "avatar": "https://avatars.githubusercontent.com/u/3746571?s=40&v=4",
+          "name": "utkarshdalal",
+          "url": "https://github.com/utkarshdalal"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5720296?s=40&v=4",
-          "name": "skay1994",
-          "url": "https://github.com/skay1994"
+          "avatar": "https://avatars.githubusercontent.com/u/4994318?s=40&v=4",
+          "name": "LossyDragon",
+          "url": "https://github.com/LossyDragon"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/96864989?s=40&v=4",
-          "name": "R7010A",
-          "url": "https://github.com/R7010A"
+          "avatar": "https://avatars.githubusercontent.com/u/15348986?s=40&v=4",
+          "name": "oxters168",
+          "url": "https://github.com/oxters168"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/297250?s=40&v=4",
+          "name": "joshuatam",
+          "url": "https://github.com/joshuatam"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5970062?s=40&v=4",
+          "name": "phobos665",
+          "url": "https://github.com/phobos665"
         }
       ]
     },
     {
-      "title": "ozyern/exhale",
-      "url": "https://github.com/ozyern/exhale",
-      "description": "A breath of fresh air for your music. A premium, open-source Android music player featuring a fluid Liquid Glass UI.",
+      "title": "LegadoTeam/legado",
+      "url": "https://github.com/LegadoTeam/legado",
+      "description": "Legado 3.0 Book Reader with powerful controls",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "101",
-      "forks": "7",
-      "addStars": "6",
+      "stars": "2,329",
+      "forks": "526",
+      "addStars": "12",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/87346871?s=40&v=4",
-          "name": "Arturo254",
-          "url": "https://github.com/Arturo254"
+          "avatar": "https://avatars.githubusercontent.com/u/8674809?s=40&v=4",
+          "name": "821938089",
+          "url": "https://github.com/821938089"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/239429285?s=40&v=4",
-          "name": "ozyern",
-          "url": "https://github.com/ozyern"
+          "avatar": "https://avatars.githubusercontent.com/u/69211489?s=40&v=4",
+          "name": "mgz0227",
+          "url": "https://github.com/mgz0227"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/208284282?s=40&v=4",
-          "name": "vivizzz007",
-          "url": "https://github.com/vivizzz007"
+          "avatar": "https://avatars.githubusercontent.com/u/82232510?s=40&v=4",
+          "name": "Xwite",
+          "url": "https://github.com/Xwite"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/146110938?s=40&v=4",
-          "name": "CosmicIsAryan",
-          "url": "https://github.com/CosmicIsAryan"
+          "avatar": "https://avatars.githubusercontent.com/u/59725261?s=40&v=4",
+          "name": "Luoyacheng",
+          "url": "https://github.com/Luoyacheng"
+        }
+      ]
+    },
+    {
+      "title": "macedonga/visor",
+      "url": "https://github.com/macedonga/visor",
+      "description": "A de-metaified Meta Glasses client.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "336",
+      "forks": "81",
+      "addStars": "7",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/19750900?s=40&v=4",
+          "name": "macedonga",
+          "url": "https://github.com/macedonga"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/365447151?s=40&v=4",
+          "name": "BreakingLevels",
+          "url": "https://github.com/BreakingLevels"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/18352572?s=40&v=4",
+          "name": "kennedysmartins",
+          "url": "https://github.com/kennedysmartins"
         }
       ]
     },
     {
-      "title": "ModinMobileSTS/SlayTheAmethystModded",
-      "url": "https://github.com/ModinMobileSTS/SlayTheAmethystModded",
-      "description": "A modded Slay the Spire I/II experience on Android.",
+      "title": "pengchujin/aerial-tv",
+      "url": "https://github.com/pengchujin/aerial-tv",
+      "description": "给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "626",
-      "forks": "16",
-      "addStars": "16",
+      "stars": "15,368",
+      "forks": "1,324",
+      "addStars": "75",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/78242039?s=40&v=4",
-          "name": "Apricityx",
-          "url": "https://github.com/Apricityx"
+          "avatar": "https://avatars.githubusercontent.com/u/16513318?s=40&v=4",
+          "name": "pengchujin",
+          "url": "https://github.com/pengchujin"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/194583592?s=40&v=4",
-          "name": "ZJustin117",
-          "url": "https://github.com/ZJustin117"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/41381927?s=40&v=4",
-          "name": "keta1",
-          "url": "https://github.com/keta1"
+          "avatar": "https://avatars.githubusercontent.com/u/70996072?s=40&v=4",
+          "name": "deepfry666",
+          "url": "https://github.com/deepfry666"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/54444305?s=40&v=4",
-          "name": "freude916",
-          "url": "https://github.com/freude916"
+          "avatar": "https://avatars.githubusercontent.com/u/107969766?s=40&v=4",
+          "name": "oiltea94",
+          "url": "https://github.com/oiltea94"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/265697?s=40&v=4",
-          "name": "OpenCode",
-          "url": "https://github.com/OpenCode"
+          "avatar": "https://avatars.githubusercontent.com/u/11196986?s=40&v=4",
+          "name": "sln162",
+          "url": "https://github.com/sln162"
+        }
+      ]
+    },
+    {
+      "title": "wxxsfxyzm/InstallerX-Revived",
+      "url": "https://github.com/wxxsfxyzm/InstallerX-Revived",
+      "description": "More Expressive InstallerX !",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "8,203",
+      "forks": "312",
+      "addStars": "19",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/65166044?s=40&v=4",
+          "name": "wxxsfxyzm",
+          "url": "https://github.com/wxxsfxyzm"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1607653?s=40&v=4",
+          "name": "weblate",
+          "url": "https://github.com/weblate"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2564929?s=40&v=4",
+          "name": "marciozomb13",
+          "url": "https://github.com/marciozomb13"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/41138521?s=40&v=4",
+          "name": "iamr0s",
+          "url": "https://github.com/iamr0s"
         }
       ]
     },
@@ -456,9 +498,9 @@
       "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "195",
+      "stars": "264",
       "forks": "10",
-      "addStars": "31",
+      "addStars": "111",
       "contributors": [],
       "source": "trendshift"
     },
@@ -468,45 +510,9 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "10,424",
+      "stars": "10,544",
       "forks": "393",
-      "addStars": "55",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "ingriddaleusag-dotcom/Koreplay",
-      "url": "https://github.com/ingriddaleusag-dotcom/Koreplay",
-      "description": "",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "344",
-      "forks": "112",
-      "addStars": "14",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "Rinrroy/Pexiov",
-      "url": "https://github.com/Rinrroy/Pexiov",
-      "description": "pixiv 排行/搜索/收藏 Android 客户端 · NexioUI 液态玻璃",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "85",
-      "forks": "2",
-      "addStars": "12",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "ahXN00/OwnTV",
-      "url": "https://github.com/ahXN00/OwnTV",
-      "description": "Native Android TV IPTV player — Kotlin, Compose for TV, ExoPlayer + mpv. Xtream, M3U and Stalker portals, EPG, catch-up TV, profiles and downloads.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "1,003",
-      "forks": "275",
-      "addStars": "11",
+      "addStars": "182",
       "contributors": [],
       "source": "trendshift"
     },
@@ -516,33 +522,9 @@
       "description": "🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "26,572",
+      "stars": "26,674",
       "forks": "1,042",
-      "addStars": "36",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "ahdsx/mi-preinstall-cleaner",
-      "url": "https://github.com/ahdsx/mi-preinstall-cleaner",
-      "description": "",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "75",
-      "forks": "4",
-      "addStars": "10",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "Costben/COBO",
-      "url": "https://github.com/Costben/COBO",
-      "description": "Cobo COUI 第三方微博客户端",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "176",
-      "forks": "9",
-      "addStars": "10",
+      "addStars": "144",
       "contributors": [],
       "source": "trendshift"
     },
@@ -552,141 +534,45 @@
       "description": "DroidDeck brings the SteamOS experience to Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "25,682",
-      "forks": "1,383",
-      "addStars": "27",
+      "stars": "25,740",
+      "forks": "1,387",
+      "addStars": "92",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "aitvbee/tvbee-sender",
-      "url": "https://github.com/aitvbee/tvbee-sender",
-      "description": "TVBee 助手 — 纯原生 1.4 MB 极轻 Android TV 装机与远程推送客户端（4 位口令装机 · 6 位码远程推送 · Android 4.4–15+）",
+      "title": "ingriddaleusag-dotcom/Koreplay",
+      "url": "https://github.com/ingriddaleusag-dotcom/Koreplay",
+      "description": "",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "79",
-      "forks": "4",
-      "addStars": "7",
+      "stars": "382",
+      "forks": "112",
+      "addStars": "46",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "Eynnzerr/TelemetryCleaner",
-      "url": "https://github.com/Eynnzerr/TelemetryCleaner",
-      "description": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
+      "title": "Rinrroy/Pexiov",
+      "url": "https://github.com/Rinrroy/Pexiov",
+      "description": "pixiv 排行/搜索/收藏 Android 客户端 · NexioUI 液态玻璃",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "11,198",
-      "forks": "665",
-      "addStars": "22",
+      "stars": "121",
+      "forks": "2",
+      "addStars": "43",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "frank-vpl/Veloce",
-      "url": "https://github.com/frank-vpl/Veloce",
-      "description": "Veloce — a fast, modern VPN client for Android, powered by Hiddify Core and Aether Core",
+      "title": "sudiptacmd/homedroid",
+      "url": "https://github.com/sudiptacmd/homedroid",
+      "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "67",
-      "forks": "4",
-      "addStars": "6",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "pengchujin/aerial-tv",
-      "url": "https://github.com/pengchujin/aerial-tv",
-      "description": "给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "15,322",
-      "forks": "1,364",
-      "addStars": "18",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "gkd-kit/gkd",
-      "url": "https://github.com/gkd-kit/gkd",
-      "description": "基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 | An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "46,784",
-      "forks": "2,303",
-      "addStars": "15",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "RikkaApps/Shizuku",
-      "url": "https://github.com/RikkaApps/Shizuku",
-      "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "37,653",
-      "forks": "3,882",
-      "addStars": "17",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "lucaslus/LinDo",
-      "url": "https://github.com/lucaslus/LinDo",
-      "description": "LinDo — High-performance Kotlin Multiplatform & Compose Multiplatform client for LINUX DO (Android / macOS / Windows)",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "515",
-      "forks": "27",
-      "addStars": "12",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "ShintoKosei/Opusetta",
-      "url": "https://github.com/ShintoKosei/Opusetta",
-      "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "1,245",
-      "forks": "111",
-      "addStars": "12",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "MetaCubeX/ClashMetaForAndroid",
-      "url": "https://github.com/MetaCubeX/ClashMetaForAndroid",
-      "description": "A rule-based tunnel for Android.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "52,101",
-      "forks": "3,408",
-      "addStars": "14",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "Jaqennn/LiteCast",
-      "url": "https://github.com/Jaqennn/LiteCast",
-      "description": "轻投：免费无广告的安卓电视 / 索尼电视投屏接收端，iPhone AirPlay 屏幕镜像和 DLNA 都能投，替代收费的乐播投屏，Android 5.0 起的老电视也能用。Free AirPlay + DLNA casting receiver for Android TV and Sony Bravia (Android 5.0+).",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "167",
-      "forks": "22",
-      "addStars": "10",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "fw867/hypercar",
-      "url": "https://github.com/fw867/hypercar",
-      "description": "安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay ",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "515",
-      "forks": "74",
-      "addStars": "11",
+      "stars": "4,835",
+      "forks": "451",
+      "addStars": "94",
       "contributors": [],
       "source": "trendshift"
     },
@@ -696,9 +582,93 @@
       "description": "Simple Android YouTube Music client with Material UI, Liquid Glass, Bit-Perfect playback, Automix, Lossless addons & advanced audiophile features.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "7,518",
-      "forks": "348",
-      "addStars": "15",
+      "stars": "7,599",
+      "forks": "354",
+      "addStars": "100",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "ahdsx/mi-preinstall-cleaner",
+      "url": "https://github.com/ahdsx/mi-preinstall-cleaner",
+      "description": "",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "98",
+      "forks": "4",
+      "addStars": "36",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "tanujnotes/Supernova",
+      "url": "https://github.com/tanujnotes/Supernova",
+      "description": "Open source alternative to Nova launcher.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "853",
+      "forks": "75",
+      "addStars": "38",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "ahXN00/OwnTV",
+      "url": "https://github.com/ahXN00/OwnTV",
+      "description": "Native Android TV IPTV player — Kotlin, Compose for TV, ExoPlayer + mpv. Xtream, M3U and Stalker portals, EPG, catch-up TV, profiles and downloads.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "1,027",
+      "forks": "279",
+      "addStars": "31",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "RikkaApps/Shizuku",
+      "url": "https://github.com/RikkaApps/Shizuku",
+      "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "37,710",
+      "forks": "3,901",
+      "addStars": "66",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "Eynnzerr/TelemetryCleaner",
+      "url": "https://github.com/Eynnzerr/TelemetryCleaner",
+      "description": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "11,258",
+      "forks": "665",
+      "addStars": "74",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "MetaCubeX/ClashMetaForAndroid",
+      "url": "https://github.com/MetaCubeX/ClashMetaForAndroid",
+      "description": "A rule-based tunnel for Android.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "52,145",
+      "forks": "3,415",
+      "addStars": "56",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "deniscerri/ytdlnis",
+      "url": "https://github.com/deniscerri/ytdlnis",
+      "description": "Full-featured audio/video downloader for Android using yt-dlp",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "11,788",
+      "forks": "628",
+      "addStars": "33",
       "contributors": [],
       "source": "trendshift"
     },
@@ -708,33 +678,69 @@
       "description": "MonetSU · Android ADB / Root 授权管理器，采用超级莫奈液态玻璃控件",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "155",
+      "stars": "172",
       "forks": "6",
-      "addStars": "9",
+      "addStars": "28",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "cx342662/CatTV",
-      "url": "https://github.com/cx342662/CatTV",
-      "description": "",
+      "title": "Jaqennn/LiteCast",
+      "url": "https://github.com/Jaqennn/LiteCast",
+      "description": "轻投：免费无广告的安卓电视 / 索尼电视投屏接收端，iPhone AirPlay 屏幕镜像和 DLNA 都能投，替代收费的乐播投屏，Android 5.0 起的老电视也能用。Free AirPlay + DLNA casting receiver for Android TV and Sony Bravia (Android 5.0+).",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "685",
-      "forks": "77",
-      "addStars": "10",
+      "stars": "186",
+      "forks": "22",
+      "addStars": "29",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "rukamori/ArchiveTune",
-      "url": "https://github.com/rukamori/ArchiveTune",
-      "description": "🌸 The Cutest Music Player With Support Local File and Youtube Music for Android!",
+      "title": "aitvbee/tvbee-sender",
+      "url": "https://github.com/aitvbee/tvbee-sender",
+      "description": "TVBee 助手 — 纯原生 1.4 MB 极轻 Android TV 装机与远程推送客户端（4 位口令装机 · 6 位码远程推送 · Android 4.4–15+）",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "9,684",
-      "forks": "533",
-      "addStars": "10",
+      "stars": "94",
+      "forks": "4",
+      "addStars": "21",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "budongdaimadejilao/BandPilot",
+      "url": "https://github.com/budongdaimadejilao/BandPilot",
+      "description": "BandPilot（频段领航）1.3.2：无开屏广告；频段排行页修复；root 授权自动识别；MediaTek AT+EPBSE/AT+EPBSEH + rild-atci 强锁；Android APK + iOS 16+ 未签名 IPA。",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "361",
+      "forks": "149",
+      "addStars": "20",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "gkd-kit/gkd",
+      "url": "https://github.com/gkd-kit/gkd",
+      "description": "基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 | An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "46,806",
+      "forks": "2,303",
+      "addStars": "40",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "frank-vpl/Veloce",
+      "url": "https://github.com/frank-vpl/Veloce",
+      "description": "Veloce — a fast, modern VPN client for Android, powered by Hiddify Core and Aether Core",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "80",
+      "forks": "4",
+      "addStars": "19",
       "contributors": [],
       "source": "trendshift"
     }
