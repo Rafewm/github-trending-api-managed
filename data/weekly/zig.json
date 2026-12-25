@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Weekly Trending",
   "description": "Weekly Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 25 Dec 2026 15:28:23 GMT",
+  "pubDate": "Fri, 25 Dec 2026 21:06:11 GMT",
   "items": [
     {
       "title": "beamivalice/sushi",
@@ -10,8 +10,8 @@
       "description": "Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning technology to achieve frontier sub 4 bits compression.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "767",
-      "forks": "88",
+      "stars": "770",
+      "forks": "90",
       "addStars": "68",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,856",
+      "stars": "43,862",
       "forks": "2,254",
       "addStars": "428",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Moved to Codeberg",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,374",
+      "stars": "43,375",
       "forks": "3,057",
       "addStars": "54",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "The financial transactions database designed for mission critical safety and performance.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "17,661",
+      "stars": "17,663",
       "forks": "964",
       "addStars": "37",
       "contributors": [
@@ -158,8 +158,8 @@
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,866",
-      "forks": "612",
+      "stars": "2,871",
+      "forks": "615",
       "addStars": "86",
       "contributors": [
         {
@@ -190,7 +190,7 @@
       "description": "Unix like coding agent",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "4,421",
+      "stars": "4,422",
       "forks": "521",
       "addStars": "48",
       "contributors": [
@@ -227,8 +227,8 @@
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "65,462",
-      "forks": "4,120",
+      "stars": "65,468",
+      "forks": "4,119",
       "addStars": "234",
       "contributors": [
         {
@@ -292,7 +292,7 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "6,380",
-      "forks": "443",
+      "forks": "444",
       "addStars": "14",
       "contributors": [
         {
@@ -328,7 +328,7 @@
       "description": "Toolkit for building native desktop apps",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "7,897",
+      "stars": "7,896",
       "forks": "337",
       "addStars": "11",
       "contributors": [
@@ -397,9 +397,9 @@
       "description": "Ultra-light, blazing-fast screenshot and pin tool",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "1,479",
-      "forks": "129",
-      "addStars": "127",
+      "stars": "1,481",
+      "forks": "132",
+      "addStars": "128",
       "contributors": [],
       "source": "trendshift"
     },
@@ -440,6 +440,30 @@
       "source": "trendshift"
     },
     {
+      "title": "duty1g/x64dbg-mcp-server",
+      "url": "https://github.com/duty1g/x64dbg-mcp-server",
+      "description": "x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger's full functionality over HTTP. Connect any MCP-compatible AI assistant and control x64dbg programmatically: set breakpoints, step through code, read memory, dump registers, and more.  Built with Zig — zero dependencies, single-binary output, cros",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "3,044",
+      "forks": "388",
+      "addStars": "30",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "GigLang/gig",
+      "url": "https://github.com/GigLang/gig",
+      "description": "Gig language: Zig + safe pointers + affine types + courotines",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "82",
+      "forks": "2",
+      "addStars": "15",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
       "title": "justrach/codegraff",
       "url": "https://github.com/justrach/codegraff",
       "description": "graff — a fast agentic coding harness in Zig: multi-provider, MCP, workflows, DGM evolution loop, TS/Python SDKs",
@@ -452,38 +476,26 @@
       "source": "trendshift"
     },
     {
-      "title": "GigLang/gig",
-      "url": "https://github.com/GigLang/gig",
-      "description": "Gig language: Zig + safe pointers + affine types + courotines",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "81",
-      "forks": "2",
-      "addStars": "14",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "duty1g/x64dbg-mcp-server",
-      "url": "https://github.com/duty1g/x64dbg-mcp-server",
-      "description": "x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger's full functionality over HTTP. Connect any MCP-compatible AI assistant and control x64dbg programmatically: set breakpoints, step through code, read memory, dump registers, and more.  Built with Zig — zero dependencies, single-binary output, cros",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "3,041",
-      "forks": "388",
-      "addStars": "28",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
       "title": "justrach/nanoui",
       "url": "https://github.com/justrach/nanoui",
       "description": "Desktop apps in Zig, with native UI drawn on the GPU or a web frontend",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "1,113",
+      "stars": "1,114",
       "forks": "75",
       "addStars": "20",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "sleep3r/mtproto.zig",
+      "url": "https://github.com/sleep3r/mtproto.zig",
+      "description": "Keep the people you love connected — a tiny self-hosted Telegram proxy that hides in plain HTTPS",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "2,120",
+      "forks": "149",
+      "addStars": "28",
       "contributors": [],
       "source": "trendshift"
     },
@@ -500,18 +512,6 @@
       "source": "trendshift"
     },
     {
-      "title": "sleep3r/mtproto.zig",
-      "url": "https://github.com/sleep3r/mtproto.zig",
-      "description": "Keep the people you love connected — a tiny self-hosted Telegram proxy that hides in plain HTTPS",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "2,118",
-      "forks": "149",
-      "addStars": "26",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
       "title": "simoarpe/ziggity",
       "url": "https://github.com/simoarpe/ziggity",
       "description": "⚡️  Ziggity an ultra fast, keyboard driven terminal UI for Git, written in Zig. ",
@@ -520,6 +520,42 @@
       "stars": "541",
       "forks": "31",
       "addStars": "11",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "tonybanters/oxwm",
+      "url": "https://github.com/tonybanters/oxwm",
+      "description": "",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "1,087",
+      "forks": "100",
+      "addStars": "11",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "Seafoam-Labs/Shelly-ALPM",
+      "url": "https://github.com/Seafoam-Labs/Shelly-ALPM",
+      "description": "Pacman alternative for ArchLinux, designed with you in mind.",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "1,346",
+      "forks": "178",
+      "addStars": "14",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "zml/zml",
+      "url": "https://github.com/zml/zml",
+      "description": "Any model. Any hardware. Zero compromise. Built with @ziglang / @openxla / MLIR / @bazelbuild",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "4,557",
+      "forks": "237",
+      "addStars": "13",
       "contributors": [],
       "source": "trendshift"
     },
@@ -544,42 +580,6 @@
       "stars": "236",
       "forks": "33",
       "addStars": "11",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "Seafoam-Labs/Shelly-ALPM",
-      "url": "https://github.com/Seafoam-Labs/Shelly-ALPM",
-      "description": "Pacman alternative for ArchLinux, designed with you in mind.",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "1,344",
-      "forks": "178",
-      "addStars": "13",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "tonybanters/oxwm",
-      "url": "https://github.com/tonybanters/oxwm",
-      "description": "",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "1,086",
-      "forks": "100",
-      "addStars": "10",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "zml/zml",
-      "url": "https://github.com/zml/zml",
-      "description": "Any model. Any hardware. Zero compromise. Built with @ziglang / @openxla / MLIR / @bazelbuild",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "4,556",
-      "forks": "237",
-      "addStars": "12",
       "contributors": [],
       "source": "trendshift"
     },
