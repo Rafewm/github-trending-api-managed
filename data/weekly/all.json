@@ -2,16 +2,53 @@
   "title": "GitHub All Languages Weekly Trending",
   "description": "Weekly Trending of All Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 04:34:31 GMT",
+  "pubDate": "Sat, 26 Dec 2026 14:40:08 GMT",
   "items": [
+    {
+      "title": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "10,061",
+      "forks": "926",
+      "addStars": "7,767",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1136795?s=40&v=4",
+          "name": "gaspardzoss",
+          "url": "https://github.com/gaspardzoss"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5279482?s=40&v=4",
+          "name": "bednarikjan",
+          "url": "https://github.com/bednarikjan"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/296568301?s=40&v=4",
+          "name": "mircom-g",
+          "url": "https://github.com/mircom-g"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3314985?s=40&v=4",
+          "name": "alexanderwaldin",
+          "url": "https://github.com/alexanderwaldin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26604270?s=40&v=4",
+          "name": "winbergs",
+          "url": "https://github.com/winbergs"
+        }
+      ]
+    },
     {
       "title": "Leonxlnx/cinetic",
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "13,074",
-      "forks": "814",
+      "stars": "13,433",
+      "forks": "836",
       "addStars": "9,306",
       "contributors": [
         {
@@ -37,50 +74,13 @@
       ]
     },
     {
-      "title": "deepseek-ai/3FS",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "12,821",
-      "forks": "1,344",
-      "addStars": "2,137",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7477599?s=40&v=4",
-          "name": "SF-Zhou",
-          "url": "https://github.com/SF-Zhou"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5056899?s=40&v=4",
-          "name": "mrin9",
-          "url": "https://github.com/mrin9"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/17928158?s=40&v=4",
-          "name": "ApacheWang",
-          "url": "https://github.com/ApacheWang"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25190284?s=40&v=4",
-          "name": "nautaa",
-          "url": "https://github.com/nautaa"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/91060732?s=40&v=4",
-          "name": "yigitkucuk",
-          "url": "https://github.com/yigitkucuk"
-        }
-      ]
-    },
-    {
       "title": "kalil0321/reverse-api-engineer",
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "11,760",
-      "forks": "1,086",
+      "stars": "12,322",
+      "forks": "1,135",
       "addStars": "4,978",
       "contributors": [
         {
@@ -111,13 +111,50 @@
       ]
     },
     {
+      "title": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "12,850",
+      "forks": "1,347",
+      "addStars": "2,137",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7477599?s=40&v=4",
+          "name": "SF-Zhou",
+          "url": "https://github.com/SF-Zhou"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5056899?s=40&v=4",
+          "name": "mrin9",
+          "url": "https://github.com/mrin9"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17928158?s=40&v=4",
+          "name": "ApacheWang",
+          "url": "https://github.com/ApacheWang"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25190284?s=40&v=4",
+          "name": "nautaa",
+          "url": "https://github.com/nautaa"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/91060732?s=40&v=4",
+          "name": "yigitkucuk",
+          "url": "https://github.com/yigitkucuk"
+        }
+      ]
+    },
+    {
       "title": "fastrepl/anarlog",
       "url": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "14,504",
-      "forks": "1,068",
+      "stars": "14,605",
+      "forks": "1,072",
       "addStars": "4,169",
       "contributors": [
         {
@@ -143,45 +180,13 @@
       ]
     },
     {
-      "title": "shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "language": "HTML",
-      "languageColor": "#e34c26",
-      "stars": "75,945",
-      "forks": "7,339",
-      "addStars": "2,788",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11731897?s=40&v=4",
-          "name": "shanraisshan",
-          "url": "https://github.com/shanraisshan"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1303131?s=40&v=4",
-          "name": "neutmute",
-          "url": "https://github.com/neutmute"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/192189596?s=40&v=4",
-          "name": "shayangd",
-          "url": "https://github.com/shayangd"
-        }
-      ]
-    },
-    {
       "title": "NVIDIA/garak",
       "url": "https://github.com/NVIDIA/garak",
       "description": "the LLM vulnerability scanner",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "13,266",
-      "forks": "1,943",
+      "stars": "13,307",
+      "forks": "1,950",
       "addStars": "2,675",
       "contributors": [
         {
@@ -212,8 +217,8 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "43,759",
-      "forks": "6,870",
+      "stars": "43,850",
+      "forks": "6,887",
       "addStars": "3,482",
       "contributors": [
         {
@@ -244,8 +249,8 @@
       "description": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "55,080",
-      "forks": "7,884",
+      "stars": "55,153",
+      "forks": "7,893",
       "addStars": "3,351",
       "contributors": [
         {
@@ -271,13 +276,109 @@
       ]
     },
     {
+      "title": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "18,994",
+      "forks": "2,663",
+      "addStars": "2,685",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/72613958?s=40&v=4",
+          "name": "Thysrael",
+          "url": "https://github.com/Thysrael"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
+          "name": "rudycelekli",
+          "url": "https://github.com/rudycelekli"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/23101420?s=40&v=4",
+          "name": "SanderYaz",
+          "url": "https://github.com/SanderYaz"
+        }
+      ]
+    },
+    {
+      "title": "immich-app/immich",
+      "url": "https://github.com/immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": "124,211",
+      "forks": "8,096",
+      "addStars": "2,295",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/27055614?s=40&v=4",
+          "name": "alextran1502",
+          "url": "https://github.com/alextran1502"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4334196?s=40&v=4",
+          "name": "jrasm91",
+          "url": "https://github.com/jrasm91"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/36593685?s=40&v=4",
+          "name": "danieldietzler",
+          "url": "https://github.com/danieldietzler"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/101130780?s=40&v=4",
+          "name": "mertalev",
+          "url": "https://github.com/mertalev"
+        }
+      ]
+    },
+    {
+      "title": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "languageColor": "#e34c26",
+      "stars": "76,055",
+      "forks": "7,348",
+      "addStars": "2,788",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11731897?s=40&v=4",
+          "name": "shanraisshan",
+          "url": "https://github.com/shanraisshan"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1303131?s=40&v=4",
+          "name": "neutmute",
+          "url": "https://github.com/neutmute"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/192189596?s=40&v=4",
+          "name": "shayangd",
+          "url": "https://github.com/shayangd"
+        }
+      ]
+    },
+    {
       "title": "Ray-lea/Argus",
       "url": "https://github.com/Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "37,566",
-      "forks": "1,225",
+      "stars": "38,237",
+      "forks": "1,244",
       "addStars": "11,506",
       "contributors": [
         {
@@ -308,115 +409,29 @@
       ]
     },
     {
-      "title": "immich-app/immich",
-      "url": "https://github.com/immich-app/immich",
-      "description": "High performance self-hosted photo and video management solution.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": "124,141",
-      "forks": "8,094",
-      "addStars": "2,295",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/27055614?s=40&v=4",
-          "name": "alextran1502",
-          "url": "https://github.com/alextran1502"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4334196?s=40&v=4",
-          "name": "jrasm91",
-          "url": "https://github.com/jrasm91"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/36593685?s=40&v=4",
-          "name": "danieldietzler",
-          "url": "https://github.com/danieldietzler"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/101130780?s=40&v=4",
-          "name": "mertalev",
-          "url": "https://github.com/mertalev"
-        }
-      ]
-    },
-    {
-      "title": "anomalyco/rune",
-      "url": "https://github.com/anomalyco/rune",
-      "description": "Rune: Native UI framework",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "14,709",
-      "forks": "682",
-      "addStars": "2,885",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10430890?s=40&v=4",
-          "name": "Hona",
-          "url": "https://github.com/Hona"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7587245?s=40&v=4",
-          "name": "kitlangton",
-          "url": "https://github.com/kitlangton"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/826656?s=40&v=4",
-          "name": "thdxr",
-          "url": "https://github.com/thdxr"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/335157?s=40&v=4",
-          "name": "kommander",
-          "url": "https://github.com/kommander"
-        }
-      ]
-    },
-    {
-      "title": "google-gemini/gemini-skills",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "title": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "8,235",
-      "forks": "812",
-      "addStars": "1,810",
+      "stars": "102,369",
+      "forks": "14,876",
+      "addStars": "2,749",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/32632186?s=40&v=4",
-          "name": "philschmid",
-          "url": "https://github.com/philschmid"
+          "avatar": "https://avatars.githubusercontent.com/u/1267200?s=40&v=4",
+          "name": "hacksider",
+          "url": "https://github.com/hacksider"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/109308?s=40&v=4",
-          "name": "markmcd",
-          "url": "https://github.com/markmcd"
+          "avatar": "https://avatars.githubusercontent.com/u/136873090?s=40&v=4",
+          "name": "KRSHH",
+          "url": "https://github.com/KRSHH"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/3638972?s=40&v=4",
-          "name": "Giom-V",
-          "url": "https://github.com/Giom-V"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5748289?s=40&v=4",
-          "name": "thorwebdev",
-          "url": "https://github.com/thorwebdev"
-        }
-      ]
-    },
-    {
-      "title": "1jehuang/jcode",
-      "url": "https://github.com/1jehuang/jcode",
-      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "24,112",
-      "forks": "2,815",
-      "addStars": "1,435",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/94247773?s=40&v=4",
-          "name": "1jehuang",
-          "url": "https://github.com/1jehuang"
+          "avatar": "https://avatars.githubusercontent.com/u/8604601?s=40&v=4",
+          "name": "kier007",
+          "url": "https://github.com/kier007"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -424,36 +439,36 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/98006245?s=40&v=4",
-          "name": "SiavZ",
-          "url": "https://github.com/SiavZ"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/276261816?s=40&v=4",
-          "name": "gdamprint-cmyk",
-          "url": "https://github.com/gdamprint-cmyk"
+          "avatar": "https://avatars.githubusercontent.com/u/4339561?s=40&v=4",
+          "name": "maxwbuckley",
+          "url": "https://github.com/maxwbuckley"
         }
       ]
     },
     {
-      "title": "0x4m4/hexstrike-ai",
-      "url": "https://github.com/0x4m4/hexstrike-ai",
-      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "title": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "16,884",
-      "forks": "3,417",
-      "addStars": "1,690",
+      "stars": "30,483",
+      "forks": "6,859",
+      "addStars": "934",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/127080303?s=40&v=4",
-          "name": "0x4m4",
-          "url": "https://github.com/0x4m4"
+          "avatar": "https://avatars.githubusercontent.com/u/17039389?s=40&v=4",
+          "name": "harupy",
+          "url": "https://github.com/harupy"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/24130283?s=40&v=4",
-          "name": "aoxley",
-          "url": "https://github.com/aoxley"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/31463517?s=40&v=4",
+          "name": "B-Step62",
+          "url": "https://github.com/B-Step62"
         }
       ]
     },
@@ -463,8 +478,8 @@
       "description": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "8,069",
-      "forks": "375",
+      "stars": "8,122",
+      "forks": "378",
       "addStars": "1,047",
       "contributors": [
         {
@@ -490,9 +505,9 @@
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "13,059",
+      "stars": "13,236",
       "forks": "1,100",
-      "addStars": "10,547",
+      "addStars": "10,715",
       "contributors": [],
       "source": "trendshift"
     },
@@ -502,9 +517,9 @@
       "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
       "language": "",
       "languageColor": "",
-      "stars": "11,937",
+      "stars": "12,893",
       "forks": "374",
-      "addStars": "9,255",
+      "addStars": "10,173",
       "contributors": [],
       "source": "trendshift"
     },
@@ -514,9 +529,9 @@
       "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "14,957",
+      "stars": "15,574",
       "forks": "841",
-      "addStars": "7,851",
+      "addStars": "8,545",
       "contributors": [],
       "source": "trendshift"
     },
@@ -526,9 +541,9 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "213,661",
+      "stars": "214,631",
       "forks": "15,203",
-      "addStars": "14,927",
+      "addStars": "15,911",
       "contributors": [],
       "source": "trendshift"
     },
@@ -538,33 +553,9 @@
       "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "language": "",
       "languageColor": "",
-      "stars": "24,774",
+      "stars": "25,009",
       "forks": "694",
-      "addStars": "12,724",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "google/GNM",
-      "url": "https://github.com/google/GNM",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "9,865",
-      "forks": "856",
-      "addStars": "5,706",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "171,884",
-      "forks": "18,689",
-      "addStars": "5,896",
+      "addStars": "12,946",
       "contributors": [],
       "source": "trendshift"
     },
@@ -574,21 +565,21 @@
       "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "78,050",
+      "stars": "79,274",
       "forks": "3,288",
-      "addStars": "10,815",
+      "addStars": "12,107",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-      "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "3,815",
-      "forks": "564",
-      "addStars": "3,582",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "172,386",
+      "forks": "18,823",
+      "addStars": "6,435",
       "contributors": [],
       "source": "trendshift"
     },
@@ -598,21 +589,21 @@
       "description": "收录某些奇怪的视频。",
       "language": "",
       "languageColor": "",
-      "stars": "5,624",
+      "stars": "6,123",
       "forks": "316",
-      "addStars": "4,787",
+      "addStars": "5,265",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "21ar/open-ui",
-      "url": "https://github.com/21ar/open-ui",
-      "description": "",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "4,709",
-      "forks": "461",
-      "addStars": "4,427",
+      "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "3,881",
+      "forks": "564",
+      "addStars": "3,646",
       "contributors": [],
       "source": "trendshift"
     },
@@ -622,9 +613,21 @@
       "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "5,167",
+      "stars": "5,874",
       "forks": "658",
-      "addStars": "4,789",
+      "addStars": "5,493",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "description": "",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": "4,832",
+      "forks": "461",
+      "addStars": "4,559",
       "contributors": [],
       "source": "trendshift"
     },
@@ -634,45 +637,9 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "112,413",
+      "stars": "112,920",
       "forks": "20,550",
-      "addStars": "5,805",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "ruvnet/RuView",
-      "url": "https://github.com/ruvnet/RuView",
-      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "110,469",
-      "forks": "15,245",
-      "addStars": "2,599",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "hacksider/Deep-Live-Cam",
-      "url": "https://github.com/hacksider/Deep-Live-Cam",
-      "description": "real time face swap and one-click video deepfake with only a single image",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "102,312",
-      "forks": "15,442",
-      "addStars": "2,555",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "anthropics/rattle",
-      "url": "https://github.com/anthropics/rattle",
-      "description": "",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "33,294",
-      "forks": "2,738",
-      "addStars": "7,664",
+      "addStars": "6,309",
       "contributors": [],
       "source": "trendshift"
     },
@@ -682,33 +649,33 @@
       "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "27,138",
+      "stars": "27,566",
       "forks": "1,089",
-      "addStars": "5,979",
+      "addStars": "6,448",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "Moh4696/300-free-resource-websites",
-      "url": "https://github.com/Moh4696/300-free-resource-websites",
-      "description": "300 hand-picked free websites across 19 categories, each with an honest one-line review.",
-      "language": "HTML",
-      "languageColor": "#e34c26",
-      "stars": "2,992",
-      "forks": "372",
-      "addStars": "2,605",
+      "title": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "4,934",
+      "forks": "5",
+      "addStars": "4,856",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "localtonet/elio",
-      "url": "https://github.com/localtonet/elio",
-      "description": "A fast, free and open-source terminal and SSH client for Windows, macOS, Linux, iOS and Android.",
-      "language": "C#",
-      "languageColor": "",
-      "stars": "2,665",
-      "forks": "21",
-      "addStars": "2,595",
+      "title": "gelenmedya/rustyfiles",
+      "url": "https://github.com/gelenmedya/rustyfiles",
+      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "22,645",
+      "forks": "1,320",
+      "addStars": "5,987",
       "contributors": [],
       "source": "trendshift"
     },
@@ -718,21 +685,33 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "52,971",
+      "stars": "53,374",
       "forks": "19,442",
-      "addStars": "5,285",
+      "addStars": "5,712",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "walidboulanouar/freefall",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "43,755",
-      "forks": "7,293",
-      "addStars": "7,695",
+      "title": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": "511,337",
+      "forks": "125,097",
+      "addStars": "5,725",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "ruvnet/RuView",
+      "url": "https://github.com/ruvnet/RuView",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "110,487",
+      "forks": "15,245",
+      "addStars": "2,616",
       "contributors": [],
       "source": "trendshift"
     }

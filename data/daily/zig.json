@@ -2,80 +2,16 @@
   "title": "GitHub Zig Languages Daily Trending",
   "description": "Daily Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 04:34:31 GMT",
+  "pubDate": "Sat, 26 Dec 2026 14:40:08 GMT",
   "items": [
-    {
-      "title": "ddalcu/mlx-serve",
-      "url": "https://github.com/ddalcu/mlx-serve",
-      "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "2,989",
-      "forks": "342",
-      "addStars": "12",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/869085?s=40&v=4",
-          "name": "ddalcu",
-          "url": "https://github.com/ddalcu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1197375?s=40&v=4",
-          "name": "STRML",
-          "url": "https://github.com/STRML"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/554474?s=40&v=4",
-          "name": "thoro",
-          "url": "https://github.com/thoro"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/197176783?s=40&v=4",
-          "name": "beamivalice",
-          "url": "https://github.com/beamivalice"
-        }
-      ]
-    },
-    {
-      "title": "ashhart/TensorFold",
-      "url": "https://github.com/ashhart/TensorFold",
-      "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "2,871",
-      "forks": "615",
-      "addStars": "15",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/71890694?s=40&v=4",
-          "name": "ashhart",
-          "url": "https://github.com/ashhart"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/600316?s=40&v=4",
-          "name": "jschmied",
-          "url": "https://github.com/jschmied"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/30091157?s=40&v=4",
-          "name": "Bizuayeu",
-          "url": "https://github.com/Bizuayeu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/106273?s=40&v=4",
-          "name": "laudney",
-          "url": "https://github.com/laudney"
-        }
-      ]
-    },
     {
       "title": "lightpanda-io/browser",
       "url": "https://github.com/lightpanda-io/browser",
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,869",
-      "forks": "2,254",
+      "stars": "43,877",
+      "forks": "2,255",
       "addStars": "37",
       "contributors": [
         {
@@ -106,49 +42,12 @@
       ]
     },
     {
-      "title": "tigerbeetle/tigerbeetle",
-      "url": "https://github.com/tigerbeetle/tigerbeetle",
-      "description": "The financial transactions database designed for mission critical safety and performance.",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "17,666",
-      "forks": "964",
-      "addStars": "4",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/461112?s=40&v=4",
-          "name": "sentientwaffle",
-          "url": "https://github.com/sentientwaffle"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1711539?s=40&v=4",
-          "name": "matklad",
-          "url": "https://github.com/matklad"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5728002?s=40&v=4",
-          "name": "batiati",
-          "url": "https://github.com/batiati"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/703017?s=40&v=4",
-          "name": "cb22",
-          "url": "https://github.com/cb22"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/473672?s=40&v=4",
-          "name": "fabioarnold",
-          "url": "https://github.com/fabioarnold"
-        }
-      ]
-    },
-    {
       "title": "roc-lang/roc",
       "url": "https://github.com/roc-lang/roc",
       "description": "A fast, friendly, functional language.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "6,382",
+      "stars": "6,385",
       "forks": "444",
       "addStars": "5",
       "contributors": [
@@ -185,8 +84,8 @@
       "description": "Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning technology to achieve frontier sub 4 bits compression.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "771",
-      "forks": "90",
+      "stars": "773",
+      "forks": "91",
       "addStars": "4",
       "contributors": [
         {
@@ -213,6 +112,80 @@
           "avatar": "https://avatars.githubusercontent.com/u/338217928?s=40&v=4",
           "name": "odokododok",
           "url": "https://github.com/odokododok"
+        }
+      ]
+    },
+    {
+      "title": "blackboardsh/electrobun",
+      "url": "https://github.com/blackboardsh/electrobun",
+      "description": "Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Rust, Go, or Odin.",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "13,173",
+      "forks": "395",
+      "addStars": "3",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/75102186?s=40&v=4",
+          "name": "YoavCodes",
+          "url": "https://github.com/YoavCodes"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/56759001?s=40&v=4",
+          "name": "devallibus",
+          "url": "https://github.com/devallibus"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/22935000?s=40&v=4",
+          "name": "NullDev",
+          "url": "https://github.com/NullDev"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/61791080?s=40&v=4",
+          "name": "ungedenstad",
+          "url": "https://github.com/ungedenstad"
+        }
+      ]
+    },
+    {
+      "title": "vercel-labs/fx",
+      "url": "https://github.com/vercel-labs/fx",
+      "description": "Unix like coding agent",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "4,425",
+      "forks": "521",
+      "addStars": "11",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/221089582?s=40&v=4",
+          "name": "fazxes",
+          "url": "https://github.com/fazxes"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/20717318?s=40&v=4",
+          "name": "suarezesteban",
+          "url": "https://github.com/suarezesteban"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/108890394?s=40&v=4",
+          "name": "DarlingtonDeveloper",
+          "url": "https://github.com/DarlingtonDeveloper"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/28912696?s=40&v=4",
+          "name": "samcx",
+          "url": "https://github.com/samcx"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/865200?s=40&v=4",
+          "name": "andresriancho",
+          "url": "https://github.com/andresriancho"
         }
       ]
     },
@@ -254,39 +227,34 @@
       ]
     },
     {
-      "title": "vercel-labs/fx",
-      "url": "https://github.com/vercel-labs/fx",
-      "description": "Unix like coding agent",
+      "title": "ashhart/TensorFold",
+      "url": "https://github.com/ashhart/TensorFold",
+      "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "4,424",
-      "forks": "521",
-      "addStars": "11",
+      "stars": "2,875",
+      "forks": "618",
+      "addStars": "15",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/221089582?s=40&v=4",
-          "name": "fazxes",
-          "url": "https://github.com/fazxes"
+          "avatar": "https://avatars.githubusercontent.com/u/71890694?s=40&v=4",
+          "name": "ashhart",
+          "url": "https://github.com/ashhart"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/20717318?s=40&v=4",
-          "name": "suarezesteban",
-          "url": "https://github.com/suarezesteban"
+          "avatar": "https://avatars.githubusercontent.com/u/600316?s=40&v=4",
+          "name": "jschmied",
+          "url": "https://github.com/jschmied"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/108890394?s=40&v=4",
-          "name": "DarlingtonDeveloper",
-          "url": "https://github.com/DarlingtonDeveloper"
+          "avatar": "https://avatars.githubusercontent.com/u/30091157?s=40&v=4",
+          "name": "Bizuayeu",
+          "url": "https://github.com/Bizuayeu"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/28912696?s=40&v=4",
-          "name": "samcx",
-          "url": "https://github.com/samcx"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/865200?s=40&v=4",
-          "name": "andresriancho",
-          "url": "https://github.com/andresriancho"
+          "avatar": "https://avatars.githubusercontent.com/u/106273?s=40&v=4",
+          "name": "laudney",
+          "url": "https://github.com/laudney"
         }
       ]
     },
@@ -296,8 +264,8 @@
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "65,475",
-      "forks": "4,119",
+      "stars": "65,478",
+      "forks": "4,122",
       "addStars": "18",
       "contributors": [
         {
@@ -318,24 +286,98 @@
       ]
     },
     {
-      "title": "justrach/nanoui",
-      "url": "https://github.com/justrach/nanoui",
-      "description": "Desktop apps in Zig, with native UI drawn on the GPU or a web frontend",
+      "title": "tigerbeetle/tigerbeetle",
+      "url": "https://github.com/tigerbeetle/tigerbeetle",
+      "description": "The financial transactions database designed for mission critical safety and performance.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "1,115",
-      "forks": "73",
+      "stars": "17,666",
+      "forks": "964",
+      "addStars": "4",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/461112?s=40&v=4",
+          "name": "sentientwaffle",
+          "url": "https://github.com/sentientwaffle"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1711539?s=40&v=4",
+          "name": "matklad",
+          "url": "https://github.com/matklad"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5728002?s=40&v=4",
+          "name": "batiati",
+          "url": "https://github.com/batiati"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/703017?s=40&v=4",
+          "name": "cb22",
+          "url": "https://github.com/cb22"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/473672?s=40&v=4",
+          "name": "fabioarnold",
+          "url": "https://github.com/fabioarnold"
+        }
+      ]
+    },
+    {
+      "title": "ddalcu/mlx-serve",
+      "url": "https://github.com/ddalcu/mlx-serve",
+      "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "2,995",
+      "forks": "342",
+      "addStars": "12",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/869085?s=40&v=4",
+          "name": "ddalcu",
+          "url": "https://github.com/ddalcu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1197375?s=40&v=4",
+          "name": "STRML",
+          "url": "https://github.com/STRML"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/554474?s=40&v=4",
+          "name": "thoro",
+          "url": "https://github.com/thoro"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/197176783?s=40&v=4",
+          "name": "beamivalice",
+          "url": "https://github.com/beamivalice"
+        }
+      ]
+    },
+    {
+      "title": "nullclaw/nullclaw",
+      "url": "https://github.com/nullclaw/nullclaw",
+      "description": "Fastest, smallest, and fully autonomous AI assistant infrastructure written in Zig",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "8,267",
+      "forks": "969",
       "addStars": "1",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/54503978?s=40&v=4",
-          "name": "justrach",
-          "url": "https://github.com/justrach"
+          "avatar": "https://avatars.githubusercontent.com/u/5755838?s=40&v=4",
+          "name": "DonPrus",
+          "url": "https://github.com/DonPrus"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/20767068?s=40&v=4",
-          "name": "MarkusSagen",
-          "url": "https://github.com/MarkusSagen"
+          "avatar": "https://avatars.githubusercontent.com/u/2245073?s=40&v=4",
+          "name": "manelsen",
+          "url": "https://github.com/manelsen"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8304954?s=40&v=4",
+          "name": "vernonstinebaker",
+          "url": "https://github.com/vernonstinebaker"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -343,14 +385,78 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/295582517?s=40&v=4",
-          "name": "blackfloofi",
-          "url": "https://github.com/blackfloofi"
+          "avatar": "https://avatars.githubusercontent.com/u/1498938?s=40&v=4",
+          "name": "racribeiro",
+          "url": "https://github.com/racribeiro"
+        }
+      ]
+    },
+    {
+      "title": "Seafoam-Labs/Shelly-ALPM",
+      "url": "https://github.com/Seafoam-Labs/Shelly-ALPM",
+      "description": "Pacman alternative for ArchLinux, designed with you in mind.",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "1,346",
+      "forks": "126",
+      "addStars": "2",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/40698010?s=40&v=4",
+          "name": "ZoeyErinBauer",
+          "url": "https://github.com/ZoeyErinBauer"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/18431344?s=40&v=4",
-          "name": "jhodges10",
-          "url": "https://github.com/jhodges10"
+          "avatar": "https://avatars.githubusercontent.com/u/69315797?s=40&v=4",
+          "name": "caroberrie",
+          "url": "https://github.com/caroberrie"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/142009768?s=40&v=4",
+          "name": "VinnyQF",
+          "url": "https://github.com/VinnyQF"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6123841?s=40&v=4",
+          "name": "azdanov",
+          "url": "https://github.com/azdanov"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/71833988?s=40&v=4",
+          "name": "treshaun",
+          "url": "https://github.com/treshaun"
+        }
+      ]
+    },
+    {
+      "title": "Loongphy/codex-auth",
+      "url": "https://github.com/Loongphy/codex-auth",
+      "description": "A CLI tool to switch and manage Codex accounts",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "2,959",
+      "forks": "172",
+      "addStars": "4",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/42089082?s=40&v=4",
+          "name": "Loongphy",
+          "url": "https://github.com/Loongphy"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/198355839?s=40&v=4",
+          "name": "DRanger666",
+          "url": "https://github.com/DRanger666"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+          "name": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/201271?s=40&v=4",
+          "name": "johnknott",
+          "url": "https://github.com/johnknott"
         }
       ]
     },
@@ -360,9 +466,69 @@
       "description": "A language server (LSP) for Zig, built on an incremental query engine.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "48",
+      "stars": "62",
       "forks": "6",
-      "addStars": "5",
+      "addStars": "18",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "MrTangLuyao/sniplite",
+      "url": "https://github.com/MrTangLuyao/sniplite",
+      "description": "Ultra-light, blazing-fast screenshot and pin tool",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "1,490",
+      "forks": "132",
+      "addStars": "8",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "g13net/lockjaw",
+      "url": "https://github.com/g13net/lockjaw",
+      "description": "Rust based C2 Framework",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "42",
+      "forks": "5",
+      "addStars": "2",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "zoxy-io/zrk",
+      "url": "https://github.com/zoxy-io/zrk",
+      "description": "A constant/linear throughput load generator in Zig ⚡",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "31",
+      "forks": "0",
+      "addStars": "1",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "justrach/codedb",
+      "url": "https://github.com/justrach/codedb",
+      "description": "Zig code intelligence server and MCP toolset for AI agents. Fast tree, outline, symbol, search, read, edit, deps, snapshot, and remote GitHub repo queries.",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "1,419",
+      "forks": "102",
+      "addStars": "1",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "paulilaaso/hys",
+      "url": "https://github.com/paulilaaso/hys",
+      "description": "Terminal RSS Reader for Digital Minimalists — Tool for Escaping the Doomscroll",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "278",
+      "forks": "8",
+      "addStars": "1",
       "contributors": [],
       "source": "trendshift"
     },
@@ -374,6 +540,30 @@
       "languageColor": "#ec915c",
       "stars": "137",
       "forks": "34",
+      "addStars": "1",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "jackielii/skhd.zig",
+      "url": "https://github.com/jackielii/skhd.zig",
+      "description": "Simple Hotkey Daemon for macOS, ported from skhd by asmvik",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "692",
+      "forks": "34",
+      "addStars": "1",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "srijan-paul/nez",
+      "url": "https://github.com/srijan-paul/nez",
+      "description": "An emulator for the NES. For fun and profit and all that.",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "70",
+      "forks": "8",
       "addStars": "1",
       "contributors": [],
       "source": "trendshift"
@@ -391,6 +581,18 @@
       "source": "trendshift"
     },
     {
+      "title": "OpalPlayer/OpalPlayer",
+      "url": "https://github.com/OpalPlayer/OpalPlayer",
+      "description": "Open-source media player and streaming hub: a Stremio & Kodi alternative and a Plex/Jellyfin/Emby client in one native app. Movies, TV, anime, live TV, YouTube, torrents, manga, music, podcasts and local AI. macOS, Linux, Windows, iOS & Android (preview).",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "238",
+      "forks": "33",
+      "addStars": "2",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
       "title": "antflydb/antfly",
       "url": "https://github.com/antflydb/antfly",
       "description": "",
@@ -403,14 +605,38 @@
       "source": "trendshift"
     },
     {
-      "title": "Loongphy/codex-auth",
-      "url": "https://github.com/Loongphy/codex-auth",
-      "description": "A CLI tool to switch and manage Codex accounts",
+      "title": "justrach/nanoui",
+      "url": "https://github.com/justrach/nanoui",
+      "description": "Desktop apps in Zig, with native UI drawn on the GPU or a web frontend",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,957",
-      "forks": "201",
+      "stars": "1,116",
+      "forks": "75",
       "addStars": "2",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "tenderlove/zruby",
+      "url": "https://github.com/tenderlove/zruby",
+      "description": "A Ruby implementation in Zig",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "414",
+      "forks": "20",
+      "addStars": "2",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "JonathanRiche/verde",
+      "url": "https://github.com/JonathanRiche/verde",
+      "description": "Native Zig desktop workspace for AI coding agents: run Claude Code, Codex, Cursor and more side by side with a terminal and browser. Local-first, MIT.",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "40",
+      "forks": "5",
+      "addStars": "1",
       "contributors": [],
       "source": "trendshift"
     },
@@ -423,150 +649,6 @@
       "stars": "53",
       "forks": "5",
       "addStars": "1",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "karlseguin/cache.zig",
-      "url": "https://github.com/karlseguin/cache.zig",
-      "description": "A thread-safe, expiration-aware, LRU cache for Zig",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "97",
-      "forks": "10",
-      "addStars": "1",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "nullclaw/nullclaw",
-      "url": "https://github.com/nullclaw/nullclaw",
-      "description": "Fastest, smallest, and fully autonomous AI assistant infrastructure written in Zig",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "8,267",
-      "forks": "1,052",
-      "addStars": "1",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "MrTangLuyao/sniplite",
-      "url": "https://github.com/MrTangLuyao/sniplite",
-      "description": "Ultra-light, blazing-fast screenshot and pin tool",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "1,483",
-      "forks": "132",
-      "addStars": "2",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "crane-casa/crane",
-      "url": "https://github.com/crane-casa/crane",
-      "description": "",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "58",
-      "forks": "3",
-      "addStars": "1",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "neurocyte/flow",
-      "url": "https://github.com/neurocyte/flow",
-      "description": "Flow Control: a programmer's text editor",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "2,602",
-      "forks": "151",
-      "addStars": "1",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "simoarpe/ziggity",
-      "url": "https://github.com/simoarpe/ziggity",
-      "description": "⚡️  Ziggity an ultra fast, keyboard driven terminal UI for Git, written in Zig. ",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "542",
-      "forks": "31",
-      "addStars": "1",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "fairyglade/ly",
-      "url": "https://github.com/fairyglade/ly",
-      "description": "A lightweight TUI (ncurses-like) display manager for Linux and BSD (mirror of https://codeberg.org/fairyglade/ly).",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "7,726",
-      "forks": "356",
-      "addStars": "1",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "tenderlove/zruby",
-      "url": "https://github.com/tenderlove/zruby",
-      "description": "A Ruby implementation in Zig",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "413",
-      "forks": "20",
-      "addStars": "1",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "duty1g/x64dbg-mcp-server",
-      "url": "https://github.com/duty1g/x64dbg-mcp-server",
-      "description": "x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger's full functionality over HTTP. Connect any MCP-compatible AI assistant and control x64dbg programmatically: set breakpoints, step through code, read memory, dump registers, and more.  Built with Zig — zero dependencies, single-binary output, cros",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "3,046",
-      "forks": "388",
-      "addStars": "1",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "vercel-labs/native",
-      "url": "https://github.com/vercel-labs/native",
-      "description": "Toolkit for building native desktop apps",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "7,896",
-      "forks": "375",
-      "addStars": "0",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "zolotukhin/zinc",
-      "url": "https://github.com/zolotukhin/zinc",
-      "description": "Zig INferenCe Engine — Local LLM inference on AMD GPUs and Apple Silicon",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "573",
-      "forks": "102",
-      "addStars": "0",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "david-vanderson/dvui",
-      "url": "https://github.com/david-vanderson/dvui",
-      "description": "Immediate Zig GUI for Apps and Games",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "1,809",
-      "forks": "170",
-      "addStars": "0",
       "contributors": [],
       "source": "trendshift"
     }
