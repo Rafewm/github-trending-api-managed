@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Weekly Trending",
   "description": "Weekly Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 14:40:08 GMT",
+  "pubDate": "Sat, 26 Dec 2026 19:55:17 GMT",
   "items": [
     {
       "title": "lightpanda-io/browser",
@@ -10,8 +10,8 @@
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,877",
-      "forks": "2,255",
+      "stars": "43,881",
+      "forks": "2,256",
       "addStars": "407",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Moved to Codeberg",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,376",
-      "forks": "3,056",
+      "stars": "43,384",
+      "forks": "3,058",
       "addStars": "52",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning technology to achieve frontier sub 4 bits compression.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "773",
+      "stars": "772",
       "forks": "91",
       "addStars": "62",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "The financial transactions database designed for mission critical safety and performance.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "17,666",
+      "stars": "17,667",
       "forks": "964",
       "addStars": "37",
       "contributors": [
@@ -158,8 +158,8 @@
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,875",
-      "forks": "618",
+      "stars": "2,878",
+      "forks": "617",
       "addStars": "91",
       "contributors": [
         {
@@ -190,7 +190,7 @@
       "description": "A fast, friendly, functional language.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "6,385",
+      "stars": "6,386",
       "forks": "444",
       "addStars": "14",
       "contributors": [
@@ -264,8 +264,8 @@
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "65,478",
-      "forks": "4,122",
+      "stars": "65,485",
+      "forks": "4,123",
       "addStars": "226",
       "contributors": [
         {
@@ -291,7 +291,7 @@
       "description": "A CLI tool to switch and manage Codex accounts",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,959",
+      "stars": "2,960",
       "forks": "172",
       "addStars": "32",
       "contributors": [
@@ -323,7 +323,7 @@
       "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,995",
+      "stars": "3,000",
       "forks": "342",
       "addStars": "72",
       "contributors": [
@@ -355,7 +355,7 @@
       "description": "Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Rust, Go, or Odin.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "13,173",
+      "stars": "13,174",
       "forks": "395",
       "addStars": "24",
       "contributors": [
@@ -466,9 +466,9 @@
       "description": "Ultra-light, blazing-fast screenshot and pin tool",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "1,490",
+      "stars": "1,496",
       "forks": "132",
-      "addStars": "138",
+      "addStars": "144",
       "contributors": [],
       "source": "trendshift"
     },
@@ -497,14 +497,26 @@
       "source": "trendshift"
     },
     {
+      "title": "jinzhongjia/zig-analyzer",
+      "url": "https://github.com/jinzhongjia/zig-analyzer",
+      "description": "A language server (LSP) for Zig, built on an incremental query engine.",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "66",
+      "forks": "6",
+      "addStars": "26",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
       "title": "justrach/nanoattention",
       "url": "https://github.com/justrach/nanoattention",
       "description": "Native Zig and Metal inference for Flint with checked execution contracts",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "353",
+      "stars": "354",
       "forks": "27",
-      "addStars": "20",
+      "addStars": "21",
       "contributors": [],
       "source": "trendshift"
     },
@@ -516,31 +528,19 @@
       "languageColor": "#ec915c",
       "stars": "3,046",
       "forks": "389",
-      "addStars": "32",
+      "addStars": "33",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "jinzhongjia/zig-analyzer",
-      "url": "https://github.com/jinzhongjia/zig-analyzer",
-      "description": "A language server (LSP) for Zig, built on an incremental query engine.",
+      "title": "justrach/nanoui",
+      "url": "https://github.com/justrach/nanoui",
+      "description": "Desktop apps in Zig, with native UI drawn on the GPU or a web frontend",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "62",
-      "forks": "6",
-      "addStars": "20",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "GigLang/gig",
-      "url": "https://github.com/GigLang/gig",
-      "description": "Gig language: Zig + safe pointers + affine types + courotines",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "83",
-      "forks": "2",
-      "addStars": "16",
+      "stars": "1,118",
+      "forks": "76",
+      "addStars": "24",
       "contributors": [],
       "source": "trendshift"
     },
@@ -557,14 +557,14 @@
       "source": "trendshift"
     },
     {
-      "title": "justrach/nanoui",
-      "url": "https://github.com/justrach/nanoui",
-      "description": "Desktop apps in Zig, with native UI drawn on the GPU or a web frontend",
+      "title": "simoarpe/ziggity",
+      "url": "https://github.com/simoarpe/ziggity",
+      "description": "⚡️  Ziggity an ultra fast, keyboard driven terminal UI for Git, written in Zig. ",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "1,116",
-      "forks": "75",
-      "addStars": "22",
+      "stars": "542",
+      "forks": "32",
+      "addStars": "13",
       "contributors": [],
       "source": "trendshift"
     },
@@ -577,18 +577,6 @@
       "stars": "2,120",
       "forks": "150",
       "addStars": "29",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "simoarpe/ziggity",
-      "url": "https://github.com/simoarpe/ziggity",
-      "description": "⚡️  Ziggity an ultra fast, keyboard driven terminal UI for Git, written in Zig. ",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "542",
-      "forks": "32",
-      "addStars": "12",
       "contributors": [],
       "source": "trendshift"
     },
@@ -625,6 +613,18 @@
       "stars": "4,558",
       "forks": "237",
       "addStars": "14",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "DivyanshGolyan/rui",
+      "url": "https://github.com/DivyanshGolyan/rui",
+      "description": "Run 1,000 agents from your app in 13 MB, durably. TypeScript client, and a TUI.",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "12",
+      "forks": "1",
+      "addStars": "0",
       "contributors": [],
       "source": "trendshift"
     }
