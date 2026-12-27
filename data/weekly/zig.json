@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Weekly Trending",
   "description": "Weekly Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 19:55:17 GMT",
+  "pubDate": "Sat, 26 Dec 2026 23:23:12 GMT",
   "items": [
     {
       "title": "lightpanda-io/browser",
@@ -10,7 +10,7 @@
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,881",
+      "stars": "43,883",
       "forks": "2,256",
       "addStars": "407",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Moved to Codeberg",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,384",
+      "stars": "43,387",
       "forks": "3,058",
       "addStars": "52",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "The financial transactions database designed for mission critical safety and performance.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "17,667",
+      "stars": "17,669",
       "forks": "964",
       "addStars": "37",
       "contributors": [
@@ -158,8 +158,8 @@
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,878",
-      "forks": "617",
+      "stars": "2,881",
+      "forks": "616",
       "addStars": "91",
       "contributors": [
         {
@@ -264,7 +264,7 @@
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "65,485",
+      "stars": "65,487",
       "forks": "4,123",
       "addStars": "226",
       "contributors": [
@@ -323,7 +323,7 @@
       "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "3,000",
+      "stars": "3,001",
       "forks": "342",
       "addStars": "72",
       "contributors": [
@@ -355,8 +355,8 @@
       "description": "Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Rust, Go, or Odin.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "13,174",
-      "forks": "395",
+      "stars": "13,175",
+      "forks": "394",
       "addStars": "24",
       "contributors": [
         {
@@ -466,8 +466,8 @@
       "description": "Ultra-light, blazing-fast screenshot and pin tool",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "1,496",
-      "forks": "132",
+      "stars": "1,497",
+      "forks": "133",
       "addStars": "144",
       "contributors": [],
       "source": "trendshift"
@@ -485,6 +485,18 @@
       "source": "trendshift"
     },
     {
+      "title": "jinzhongjia/zig-analyzer",
+      "url": "https://github.com/jinzhongjia/zig-analyzer",
+      "description": "A language server (LSP) for Zig, built on an incremental query engine.",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "75",
+      "forks": "7",
+      "addStars": "36",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
       "title": "oxydizer/rediwm",
       "url": "https://github.com/oxydizer/rediwm",
       "description": "An independent Wayland desktop environment for Linux and FreeBSD.",
@@ -493,18 +505,6 @@
       "stars": "305",
       "forks": "17",
       "addStars": "24",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "jinzhongjia/zig-analyzer",
-      "url": "https://github.com/jinzhongjia/zig-analyzer",
-      "description": "A language server (LSP) for Zig, built on an incremental query engine.",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "66",
-      "forks": "6",
-      "addStars": "26",
       "contributors": [],
       "source": "trendshift"
     },
@@ -521,26 +521,26 @@
       "source": "trendshift"
     },
     {
-      "title": "duty1g/x64dbg-mcp-server",
-      "url": "https://github.com/duty1g/x64dbg-mcp-server",
-      "description": "x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger's full functionality over HTTP. Connect any MCP-compatible AI assistant and control x64dbg programmatically: set breakpoints, step through code, read memory, dump registers, and more.  Built with Zig — zero dependencies, single-binary output, cros",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "3,046",
-      "forks": "389",
-      "addStars": "33",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
       "title": "justrach/nanoui",
       "url": "https://github.com/justrach/nanoui",
       "description": "Desktop apps in Zig, with native UI drawn on the GPU or a web frontend",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "1,118",
+      "stars": "1,120",
       "forks": "76",
-      "addStars": "24",
+      "addStars": "27",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "duty1g/x64dbg-mcp-server",
+      "url": "https://github.com/duty1g/x64dbg-mcp-server",
+      "description": "x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger's full functionality over HTTP. Connect any MCP-compatible AI assistant and control x64dbg programmatically: set breakpoints, step through code, read memory, dump registers, and more.  Built with Zig — zero dependencies, single-binary output, cros",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "3,047",
+      "forks": "389",
+      "addStars": "33",
       "contributors": [],
       "source": "trendshift"
     },
@@ -562,7 +562,7 @@
       "description": "⚡️  Ziggity an ultra fast, keyboard driven terminal UI for Git, written in Zig. ",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "542",
+      "stars": "543",
       "forks": "32",
       "addStars": "13",
       "contributors": [],
@@ -586,9 +586,33 @@
       "description": "Open-source media player and streaming hub: a Stremio & Kodi alternative and a Plex/Jellyfin/Emby client in one native app. Movies, TV, anime, live TV, YouTube, torrents, manga, music, podcasts and local AI. macOS, Linux, Windows, iOS & Android (preview).",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "238",
+      "stars": "239",
       "forks": "33",
-      "addStars": "13",
+      "addStars": "14",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "tonybanters/oxwm",
+      "url": "https://github.com/tonybanters/oxwm",
+      "description": "",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "1,088",
+      "forks": "101",
+      "addStars": "12",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "zml/zml",
+      "url": "https://github.com/zml/zml",
+      "description": "Any model. Any hardware. Zero compromise. Built with @ziglang / @openxla / MLIR / @bazelbuild",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "4,559",
+      "forks": "237",
+      "addStars": "15",
       "contributors": [],
       "source": "trendshift"
     },
@@ -601,18 +625,6 @@
       "stars": "728",
       "forks": "68",
       "addStars": "8",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "zml/zml",
-      "url": "https://github.com/zml/zml",
-      "description": "Any model. Any hardware. Zero compromise. Built with @ziglang / @openxla / MLIR / @bazelbuild",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "4,558",
-      "forks": "237",
-      "addStars": "14",
       "contributors": [],
       "source": "trendshift"
     },
