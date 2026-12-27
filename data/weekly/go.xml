@@ -3,7 +3,7 @@
     <title>GitHub Go Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Go Languages in GitHub</description>
-    <pubDate>Sun, 27 Dec 2026 04:16:45 GMT</pubDate>
+    <pubDate>Sun, 27 Dec 2026 15:03:19 GMT</pubDate>
     <item>
       <title>HuskerMinion/techo5</title>
       <link>https://github.com/HuskerMinion/techo5</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/HuskerMinion/techo5</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>2,313</stars>
-      <forks>261</forks>
+      <stars>2,338</stars>
+      <forks>264</forks>
       <addStars>1,029</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/kubernetes/kubernetes</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>127,925</stars>
-      <forks>44,613</forks>
+      <stars>127,938</stars>
+      <forks>44,620</forks>
       <addStars>276</addStars>
       <contributors>
         <contributor>
@@ -82,8 +82,8 @@
       <guid>https://github.com/gohugoio/hugo</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>91,075</stars>
-      <forks>8,496</forks>
+      <stars>91,081</stars>
+      <forks>8,495</forks>
       <addStars>308</addStars>
       <contributors>
         <contributor>
@@ -109,40 +109,73 @@
       </contributors>
     </item>
     <item>
-      <title>skydive-project/skydive</title>
-      <link>https://github.com/skydive-project/skydive</link>
-      <description>An open source real-time network topology and protocols analyzer</description>
-      <guid>https://github.com/skydive-project/skydive</guid>
+      <title>alibaba/open-code-review</title>
+      <link>https://github.com/alibaba/open-code-review</link>
+      <description>Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</description>
+      <guid>https://github.com/alibaba/open-code-review</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>3,345</stars>
-      <forks>500</forks>
-      <addStars>218</addStars>
+      <stars>62,110</stars>
+      <forks>4,813</forks>
+      <addStars>2,488</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2663912?s=40&amp;v=4</avatar>
-          <name>safchain</name>
-          <url>https://github.com/safchain</url>
+          <avatar>https://avatars.githubusercontent.com/u/254839944?s=40&amp;v=4</avatar>
+          <name>lizhengfeng101</name>
+          <url>https://github.com/lizhengfeng101</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/28005?s=40&amp;v=4</avatar>
-          <name>lebauce</name>
-          <url>https://github.com/lebauce</url>
+          <avatar>https://avatars.githubusercontent.com/u/149216116?s=40&amp;v=4</avatar>
+          <name>wu21-web</name>
+          <url>https://github.com/wu21-web</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/334425?s=40&amp;v=4</avatar>
-          <name>nplanel</name>
-          <url>https://github.com/nplanel</url>
+          <avatar>https://avatars.githubusercontent.com/u/16241795?s=40&amp;v=4</avatar>
+          <name>chethanuk</name>
+          <url>https://github.com/chethanuk</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2760739?s=40&amp;v=4</avatar>
-          <name>hunchback</name>
-          <url>https://github.com/hunchback</url>
+          <avatar>https://avatars.githubusercontent.com/u/267806965?s=40&amp;v=4</avatar>
+          <name>Qiyuanqiii</name>
+          <url>https://github.com/Qiyuanqiii</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6582746?s=40&amp;v=4</avatar>
-          <name>masco</name>
-          <url>https://github.com/masco</url>
+          <avatar>https://avatars.githubusercontent.com/u/61303077?s=40&amp;v=4</avatar>
+          <name>stay-foolish-forever</name>
+          <url>https://github.com/stay-foolish-forever</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>gin-gonic/gin</title>
+      <link>https://github.com/gin-gonic/gin</link>
+      <description>Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.</description>
+      <guid>https://github.com/gin-gonic/gin</guid>
+      <language>Go</language>
+      <languageColor>#00ADD8</languageColor>
+      <stars>89,860</stars>
+      <forks>8,911</forks>
+      <addStars>134</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/127379?s=40&amp;v=4</avatar>
+          <name>manucorporat</name>
+          <url>https://github.com/manucorporat</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/21979?s=40&amp;v=4</avatar>
+          <name>appleboy</name>
+          <url>https://github.com/appleboy</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2457529?s=40&amp;v=4</avatar>
+          <name>javierprovecho</name>
+          <url>https://github.com/javierprovecho</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4488261?s=40&amp;v=4</avatar>
+          <name>thinkerou</name>
+          <url>https://github.com/thinkerou</url>
         </contributor>
       </contributors>
     </item>
@@ -153,8 +186,8 @@
       <guid>https://github.com/podman-container-tools/podman</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>33,622</stars>
-      <forks>3,549</forks>
+      <stars>33,628</stars>
+      <forks>3,551</forks>
       <addStars>84</addStars>
       <contributors>
         <contributor>
@@ -180,149 +213,40 @@
       </contributors>
     </item>
     <item>
-      <title>misakano7545/workbuddy2api-panel</title>
-      <link>https://github.com/misakano7545/workbuddy2api-panel</link>
-      <description>把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支</description>
-      <guid>https://github.com/misakano7545/workbuddy2api-panel</guid>
+      <title>margbug01/OpenBar</title>
+      <link>https://github.com/margbug01/OpenBar</link>
+      <description>OpenBar — The best open-source native TradingView alternative for Windows &amp; macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex &amp; stocks, Pine Script v5/v6, 41 layouts, price alerts &amp; bar replay.</description>
+      <guid>https://github.com/margbug01/OpenBar</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>2,407</stars>
-      <forks>579</forks>
-      <addStars>347</addStars>
+      <stars>1,066</stars>
+      <forks>198</forks>
+      <addStars>497</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/168344685?s=40&amp;v=4</avatar>
-          <name>misakano7545</name>
-          <url>https://github.com/misakano7545</url>
+          <avatar>https://avatars.githubusercontent.com/u/243919927?s=40&amp;v=4</avatar>
+          <name>margbug01-cyber</name>
+          <url>https://github.com/margbug01-cyber</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/49717738?s=40&amp;v=4</avatar>
-          <name>linguo2625469</name>
-          <url>https://github.com/linguo2625469</url>
+          <avatar>https://avatars.githubusercontent.com/u/19485237?s=40&amp;v=4</avatar>
+          <name>zhegeshijiehuiyouai</name>
+          <url>https://github.com/zhegeshijiehuiyouai</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/271688242?s=40&amp;v=4</avatar>
-          <name>TYCT-tyct</name>
-          <url>https://github.com/TYCT-tyct</url>
+          <avatar>https://avatars.githubusercontent.com/u/130819525?s=40&amp;v=4</avatar>
+          <name>margbug01</name>
+          <url>https://github.com/margbug01</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/160254324?s=40&amp;v=4</avatar>
-          <name>SunshineR04</name>
-          <url>https://github.com/SunshineR04</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>etcd-io/etcd</title>
-      <link>https://github.com/etcd-io/etcd</link>
-      <description>Distributed reliable key-value store for the most critical data of a distributed system</description>
-      <guid>https://github.com/etcd-io/etcd</guid>
-      <language>Go</language>
-      <languageColor>#00ADD8</languageColor>
-      <stars>52,876</stars>
-      <forks>10,710</forks>
-      <addStars>121</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6799218?s=40&amp;v=4</avatar>
-          <name>gyuho</name>
-          <url>https://github.com/gyuho</url>
+          <avatar>https://avatars.githubusercontent.com/u/90443993?s=40&amp;v=4</avatar>
+          <name>helloktity</name>
+          <url>https://github.com/helloktity</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/30739825?s=40&amp;v=4</avatar>
-          <name>ahrtr</name>
-          <url>https://github.com/ahrtr</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4479947?s=40&amp;v=4</avatar>
-          <name>xiang90</name>
-          <url>https://github.com/xiang90</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5873433?s=40&amp;v=4</avatar>
-          <name>serathius</name>
-          <url>https://github.com/serathius</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2976232?s=40&amp;v=4</avatar>
-          <name>yichengq</name>
-          <url>https://github.com/yichengq</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>ollama/ollama</title>
-      <link>https://github.com/ollama/ollama</link>
-      <description>Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.</description>
-      <guid>https://github.com/ollama/ollama</guid>
-      <language>Go</language>
-      <languageColor>#00ADD8</languageColor>
-      <stars>191,539</stars>
-      <forks>19,917</forks>
-      <addStars>926</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2372640?s=40&amp;v=4</avatar>
-          <name>mxyng</name>
-          <url>https://github.com/mxyng</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4033016?s=40&amp;v=4</avatar>
-          <name>dhiltgen</name>
-          <url>https://github.com/dhiltgen</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/251292?s=40&amp;v=4</avatar>
-          <name>jmorganca</name>
-          <url>https://github.com/jmorganca</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5853428?s=40&amp;v=4</avatar>
-          <name>BruceMacD</name>
-          <url>https://github.com/BruceMacD</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6468499?s=40&amp;v=4</avatar>
-          <name>jessegross</name>
-          <url>https://github.com/jessegross</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>traefik/traefik</title>
-      <link>https://github.com/traefik/traefik</link>
-      <description>The Cloud Native Application Proxy</description>
-      <guid>https://github.com/traefik/traefik</guid>
-      <language>Go</language>
-      <languageColor>#00ADD8</languageColor>
-      <stars>66,198</stars>
-      <forks>6,434</forks>
-      <addStars>181</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5674651?s=40&amp;v=4</avatar>
-          <name>ldez</name>
-          <url>https://github.com/ldez</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6207234?s=40&amp;v=4</avatar>
-          <name>emilevauge</name>
-          <url>https://github.com/emilevauge</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/13045437?s=40&amp;v=4</avatar>
-          <name>rtribotte</name>
-          <url>https://github.com/rtribotte</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/299142?s=40&amp;v=4</avatar>
-          <name>kevinpollet</name>
-          <url>https://github.com/kevinpollet</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1776972?s=40&amp;v=4</avatar>
-          <name>mmatur</name>
-          <url>https://github.com/mmatur</url>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
         </contributor>
       </contributors>
     </item>
@@ -333,7 +257,7 @@
       <guid>https://github.com/hashicorp/terraform</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>50,641</stars>
+      <stars>50,647</stars>
       <forks>10,608</forks>
       <addStars>153</addStars>
       <contributors>
@@ -365,6 +289,186 @@
       </contributors>
     </item>
     <item>
+      <title>jaegertracing/jaeger</title>
+      <link>https://github.com/jaegertracing/jaeger</link>
+      <description>CNCF Jaeger, a Distributed Tracing Platform</description>
+      <guid>https://github.com/jaegertracing/jaeger</guid>
+      <language>Go</language>
+      <languageColor>#00ADD8</languageColor>
+      <stars>23,594</stars>
+      <forks>3,423</forks>
+      <addStars>66</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3523016?s=40&amp;v=4</avatar>
+          <name>yurishkuro</name>
+          <url>https://github.com/yurishkuro</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/25180681?s=40&amp;v=4</avatar>
+          <name>renovate-bot</name>
+          <url>https://github.com/renovate-bot</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/262046922?s=40&amp;v=4</avatar>
+          <name>ysh-bot</name>
+          <url>https://github.com/ysh-bot</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>misakano7545/workbuddy2api-panel</title>
+      <link>https://github.com/misakano7545/workbuddy2api-panel</link>
+      <description>把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支</description>
+      <guid>https://github.com/misakano7545/workbuddy2api-panel</guid>
+      <language>Go</language>
+      <languageColor>#00ADD8</languageColor>
+      <stars>2,427</stars>
+      <forks>586</forks>
+      <addStars>347</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/168344685?s=40&amp;v=4</avatar>
+          <name>misakano7545</name>
+          <url>https://github.com/misakano7545</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/49717738?s=40&amp;v=4</avatar>
+          <name>linguo2625469</name>
+          <url>https://github.com/linguo2625469</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/271688242?s=40&amp;v=4</avatar>
+          <name>TYCT-tyct</name>
+          <url>https://github.com/TYCT-tyct</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/160254324?s=40&amp;v=4</avatar>
+          <name>SunshineR04</name>
+          <url>https://github.com/SunshineR04</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>ollama/ollama</title>
+      <link>https://github.com/ollama/ollama</link>
+      <description>Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.</description>
+      <guid>https://github.com/ollama/ollama</guid>
+      <language>Go</language>
+      <languageColor>#00ADD8</languageColor>
+      <stars>191,594</stars>
+      <forks>19,930</forks>
+      <addStars>926</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2372640?s=40&amp;v=4</avatar>
+          <name>mxyng</name>
+          <url>https://github.com/mxyng</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4033016?s=40&amp;v=4</avatar>
+          <name>dhiltgen</name>
+          <url>https://github.com/dhiltgen</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/251292?s=40&amp;v=4</avatar>
+          <name>jmorganca</name>
+          <url>https://github.com/jmorganca</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5853428?s=40&amp;v=4</avatar>
+          <name>BruceMacD</name>
+          <url>https://github.com/BruceMacD</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/6468499?s=40&amp;v=4</avatar>
+          <name>jessegross</name>
+          <url>https://github.com/jessegross</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>etcd-io/etcd</title>
+      <link>https://github.com/etcd-io/etcd</link>
+      <description>Distributed reliable key-value store for the most critical data of a distributed system</description>
+      <guid>https://github.com/etcd-io/etcd</guid>
+      <language>Go</language>
+      <languageColor>#00ADD8</languageColor>
+      <stars>52,882</stars>
+      <forks>10,713</forks>
+      <addStars>121</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/6799218?s=40&amp;v=4</avatar>
+          <name>gyuho</name>
+          <url>https://github.com/gyuho</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/30739825?s=40&amp;v=4</avatar>
+          <name>ahrtr</name>
+          <url>https://github.com/ahrtr</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4479947?s=40&amp;v=4</avatar>
+          <name>xiang90</name>
+          <url>https://github.com/xiang90</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5873433?s=40&amp;v=4</avatar>
+          <name>serathius</name>
+          <url>https://github.com/serathius</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2976232?s=40&amp;v=4</avatar>
+          <name>yichengq</name>
+          <url>https://github.com/yichengq</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>traefik/traefik</title>
+      <link>https://github.com/traefik/traefik</link>
+      <description>The Cloud Native Application Proxy</description>
+      <guid>https://github.com/traefik/traefik</guid>
+      <language>Go</language>
+      <languageColor>#00ADD8</languageColor>
+      <stars>66,203</stars>
+      <forks>6,439</forks>
+      <addStars>181</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5674651?s=40&amp;v=4</avatar>
+          <name>ldez</name>
+          <url>https://github.com/ldez</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/6207234?s=40&amp;v=4</avatar>
+          <name>emilevauge</name>
+          <url>https://github.com/emilevauge</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/13045437?s=40&amp;v=4</avatar>
+          <name>rtribotte</name>
+          <url>https://github.com/rtribotte</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/299142?s=40&amp;v=4</avatar>
+          <name>kevinpollet</name>
+          <url>https://github.com/kevinpollet</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1776972?s=40&amp;v=4</avatar>
+          <name>mmatur</name>
+          <url>https://github.com/mmatur</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>cockroachdb/cockroach</title>
       <link>https://github.com/cockroachdb/cockroach</link>
       <description>CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.</description>
@@ -372,7 +476,7 @@
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
       <stars>32,752</stars>
-      <forks>4,210</forks>
+      <forks>4,211</forks>
       <addStars>74</addStars>
       <contributors>
         <contributor>
@@ -409,8 +513,8 @@
       <guid>https://github.com/istio/istio</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>38,642</stars>
-      <forks>8,528</forks>
+      <stars>38,646</stars>
+      <forks>8,529</forks>
       <addStars>46</addStars>
       <contributors>
         <contributor>
@@ -441,227 +545,14 @@
       </contributors>
     </item>
     <item>
-      <title>jaegertracing/jaeger</title>
-      <link>https://github.com/jaegertracing/jaeger</link>
-      <description>CNCF Jaeger, a Distributed Tracing Platform</description>
-      <guid>https://github.com/jaegertracing/jaeger</guid>
-      <language>Go</language>
-      <languageColor>#00ADD8</languageColor>
-      <stars>23,594</stars>
-      <forks>3,422</forks>
-      <addStars>66</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3523016?s=40&amp;v=4</avatar>
-          <name>yurishkuro</name>
-          <url>https://github.com/yurishkuro</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/25180681?s=40&amp;v=4</avatar>
-          <name>renovate-bot</name>
-          <url>https://github.com/renovate-bot</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/262046922?s=40&amp;v=4</avatar>
-          <name>ysh-bot</name>
-          <url>https://github.com/ysh-bot</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>pulumi/pulumi</title>
-      <link>https://github.com/pulumi/pulumi</link>
-      <description>Pulumi - Infrastructure as Code in any programming language 🚀</description>
-      <guid>https://github.com/pulumi/pulumi</guid>
-      <language>Go</language>
-      <languageColor>#00ADD8</languageColor>
-      <stars>26,060</stars>
-      <forks>1,557</forks>
-      <addStars>49</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1398274?s=40&amp;v=4</avatar>
-          <name>Frassle</name>
-          <url>https://github.com/Frassle</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3953235?s=40&amp;v=4</avatar>
-          <name>joeduffy</name>
-          <url>https://github.com/joeduffy</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/191004?s=40&amp;v=4</avatar>
-          <name>tgummerer</name>
-          <url>https://github.com/tgummerer</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/22222529?s=40&amp;v=4</avatar>
-          <name>iwahbe</name>
-          <url>https://github.com/iwahbe</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>rclone/rclone</title>
-      <link>https://github.com/rclone/rclone</link>
-      <description>"rsync for cloud storage" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files</description>
-      <guid>https://github.com/rclone/rclone</guid>
-      <language>Go</language>
-      <languageColor>#00ADD8</languageColor>
-      <stars>61,983</stars>
-      <forks>5,955</forks>
-      <addStars>193</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/536803?s=40&amp;v=4</avatar>
-          <name>ncw</name>
-          <url>https://github.com/ncw</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/12441419?s=40&amp;v=4</avatar>
-          <name>albertony</name>
-          <url>https://github.com/albertony</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/31582349?s=40&amp;v=4</avatar>
-          <name>nielash</name>
-          <url>https://github.com/nielash</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/9028053?s=40&amp;v=4</avatar>
-          <name>ivandeex</name>
-          <url>https://github.com/ivandeex</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/448169?s=40&amp;v=4</avatar>
-          <name>B4dM4n</name>
-          <url>https://github.com/B4dM4n</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>containerd/containerd</title>
-      <link>https://github.com/containerd/containerd</link>
-      <description>An open and reliable container runtime</description>
-      <guid>https://github.com/containerd/containerd</guid>
-      <language>Go</language>
-      <languageColor>#00ADD8</languageColor>
-      <stars>21,661</stars>
-      <forks>4,313</forks>
-      <addStars>63</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/169601?s=40&amp;v=4</avatar>
-          <name>dmcgowan</name>
-          <url>https://github.com/dmcgowan</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/749551?s=40&amp;v=4</avatar>
-          <name>crosbymichael</name>
-          <url>https://github.com/crosbymichael</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1397980?s=40&amp;v=4</avatar>
-          <name>estesp</name>
-          <url>https://github.com/estesp</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5821883?s=40&amp;v=4</avatar>
-          <name>Random-Liu</name>
-          <url>https://github.com/Random-Liu</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/865334?s=40&amp;v=4</avatar>
-          <name>mxpv</name>
-          <url>https://github.com/mxpv</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>gin-gonic/gin</title>
-      <link>https://github.com/gin-gonic/gin</link>
-      <description>Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.</description>
-      <guid>https://github.com/gin-gonic/gin</guid>
-      <language>Go</language>
-      <languageColor>#00ADD8</languageColor>
-      <stars>89,852</stars>
-      <forks>8,907</forks>
-      <addStars>134</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/127379?s=40&amp;v=4</avatar>
-          <name>manucorporat</name>
-          <url>https://github.com/manucorporat</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/21979?s=40&amp;v=4</avatar>
-          <name>appleboy</name>
-          <url>https://github.com/appleboy</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2457529?s=40&amp;v=4</avatar>
-          <name>javierprovecho</name>
-          <url>https://github.com/javierprovecho</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4488261?s=40&amp;v=4</avatar>
-          <name>thinkerou</name>
-          <url>https://github.com/thinkerou</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>syncthing/syncthing</title>
-      <link>https://github.com/syncthing/syncthing</link>
-      <description>Open Source Continuous File Synchronization</description>
-      <guid>https://github.com/syncthing/syncthing</guid>
-      <language>Go</language>
-      <languageColor>#00ADD8</languageColor>
-      <stars>92,206</stars>
-      <forks>5,727</forks>
-      <addStars>377</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/125426?s=40&amp;v=4</avatar>
-          <name>calmh</name>
-          <url>https://github.com/calmh</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1144861?s=40&amp;v=4</avatar>
-          <name>AudriusButkevicius</name>
-          <url>https://github.com/AudriusButkevicius</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/15955093?s=40&amp;v=4</avatar>
-          <name>imsodin</name>
-          <url>https://github.com/imsodin</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/14043830?s=40&amp;v=4</avatar>
-          <name>st-release</name>
-          <url>https://github.com/st-release</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5626656?s=40&amp;v=4</avatar>
-          <name>tomasz1986</name>
-          <url>https://github.com/tomasz1986</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>golang/go</title>
       <link>https://github.com/golang/go</link>
       <description>The Go programming language</description>
       <guid>https://github.com/golang/go</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>138,627</stars>
-      <forks>19,609</forks>
+      <stars>138,654</stars>
+      <forks>19,613</forks>
       <addStars>412</addStars>
       <contributors>
         <contributor>
@@ -692,78 +583,220 @@
       </contributors>
     </item>
     <item>
-      <title>aldinokemal/go-whatsapp-web-multidevice</title>
-      <link>https://github.com/aldinokemal/go-whatsapp-web-multidevice</link>
-      <description>GOWA - WhatsApp REST API with support for UI, Voice &amp; Video Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.</description>
-      <guid>https://github.com/aldinokemal/go-whatsapp-web-multidevice</guid>
+      <title>syncthing/syncthing</title>
+      <link>https://github.com/syncthing/syncthing</link>
+      <description>Open Source Continuous File Synchronization</description>
+      <guid>https://github.com/syncthing/syncthing</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>5,363</stars>
-      <forks>1,311</forks>
-      <addStars>90</addStars>
+      <stars>92,225</stars>
+      <forks>5,729</forks>
+      <addStars>377</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/14232125?s=40&amp;v=4</avatar>
-          <name>aldinokemal</name>
-          <url>https://github.com/aldinokemal</url>
+          <avatar>https://avatars.githubusercontent.com/u/125426?s=40&amp;v=4</avatar>
+          <name>calmh</name>
+          <url>https://github.com/calmh</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
+          <avatar>https://avatars.githubusercontent.com/u/1144861?s=40&amp;v=4</avatar>
+          <name>AudriusButkevicius</name>
+          <url>https://github.com/AudriusButkevicius</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4</avatar>
-          <name>cursoragent</name>
-          <url>https://github.com/cursoragent</url>
+          <avatar>https://avatars.githubusercontent.com/u/15955093?s=40&amp;v=4</avatar>
+          <name>imsodin</name>
+          <url>https://github.com/imsodin</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/152504625?s=40&amp;v=4</avatar>
-          <name>gobeyondpty</name>
-          <url>https://github.com/gobeyondpty</url>
+          <avatar>https://avatars.githubusercontent.com/u/14043830?s=40&amp;v=4</avatar>
+          <name>st-release</name>
+          <url>https://github.com/st-release</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/53458125?s=40&amp;v=4</avatar>
-          <name>juliomuhlbauer</name>
-          <url>https://github.com/juliomuhlbauer</url>
+          <avatar>https://avatars.githubusercontent.com/u/5626656?s=40&amp;v=4</avatar>
+          <name>tomasz1986</name>
+          <url>https://github.com/tomasz1986</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>go-gitea/gitea</title>
-      <link>https://github.com/go-gitea/gitea</link>
-      <description>Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD</description>
-      <guid>https://github.com/go-gitea/gitea</guid>
+      <title>vllm-project/semantic-router</title>
+      <link>https://github.com/vllm-project/semantic-router</link>
+      <description>An open, programmable decision layer for models and compute.</description>
+      <guid>https://github.com/vllm-project/semantic-router</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>59,862</stars>
-      <forks>7,587</forks>
-      <addStars>169</addStars>
+      <stars>6,957</stars>
+      <forks>1,290</forks>
+      <addStars>161</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81045?s=40&amp;v=4</avatar>
-          <name>lunny</name>
-          <url>https://github.com/lunny</url>
+          <avatar>https://avatars.githubusercontent.com/u/48784001?s=40&amp;v=4</avatar>
+          <name>Xunzhuo</name>
+          <url>https://github.com/Xunzhuo</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2114189?s=40&amp;v=4</avatar>
-          <name>wxiaoguang</name>
-          <url>https://github.com/wxiaoguang</url>
+          <avatar>https://avatars.githubusercontent.com/u/101092510?s=40&amp;v=4</avatar>
+          <name>subin9</name>
+          <url>https://github.com/subin9</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/115237?s=40&amp;v=4</avatar>
-          <name>silverwind</name>
-          <url>https://github.com/silverwind</url>
+          <avatar>https://avatars.githubusercontent.com/u/7062400?s=40&amp;v=4</avatar>
+          <name>rootfs</name>
+          <url>https://github.com/rootfs</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2946214?s=40&amp;v=4</avatar>
-          <name>unknwon</name>
-          <url>https://github.com/unknwon</url>
+          <avatar>https://avatars.githubusercontent.com/u/189140091?s=40&amp;v=4</avatar>
+          <name>Zi-Yi-Ming</name>
+          <url>https://github.com/Zi-Yi-Ming</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>pulumi/pulumi</title>
+      <link>https://github.com/pulumi/pulumi</link>
+      <description>Pulumi - Infrastructure as Code in any programming language 🚀</description>
+      <guid>https://github.com/pulumi/pulumi</guid>
+      <language>Go</language>
+      <languageColor>#00ADD8</languageColor>
+      <stars>26,060</stars>
+      <forks>1,559</forks>
+      <addStars>49</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1398274?s=40&amp;v=4</avatar>
+          <name>Frassle</name>
+          <url>https://github.com/Frassle</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/24582011?s=40&amp;v=4</avatar>
-          <name>GiteaBot</name>
-          <url>https://github.com/GiteaBot</url>
+          <avatar>https://avatars.githubusercontent.com/u/3953235?s=40&amp;v=4</avatar>
+          <name>joeduffy</name>
+          <url>https://github.com/joeduffy</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/191004?s=40&amp;v=4</avatar>
+          <name>tgummerer</name>
+          <url>https://github.com/tgummerer</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/22222529?s=40&amp;v=4</avatar>
+          <name>iwahbe</name>
+          <url>https://github.com/iwahbe</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>pingcap/tidb</title>
+      <link>https://github.com/pingcap/tidb</link>
+      <description>TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling.</description>
+      <guid>https://github.com/pingcap/tidb</guid>
+      <language>Go</language>
+      <languageColor>#00ADD8</languageColor>
+      <stars>40,899</stars>
+      <forks>6,376</forks>
+      <addStars>67</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3427324?s=40&amp;v=4</avatar>
+          <name>hawkingrei</name>
+          <url>https://github.com/hawkingrei</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1420062?s=40&amp;v=4</avatar>
+          <name>tiancaiamao</name>
+          <url>https://github.com/tiancaiamao</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/891222?s=40&amp;v=4</avatar>
+          <name>coocood</name>
+          <url>https://github.com/coocood</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4242506?s=40&amp;v=4</avatar>
+          <name>zimulala</name>
+          <url>https://github.com/zimulala</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7499936?s=40&amp;v=4</avatar>
+          <name>qw4990</name>
+          <url>https://github.com/qw4990</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>containerd/containerd</title>
+      <link>https://github.com/containerd/containerd</link>
+      <description>An open and reliable container runtime</description>
+      <guid>https://github.com/containerd/containerd</guid>
+      <language>Go</language>
+      <languageColor>#00ADD8</languageColor>
+      <stars>21,662</stars>
+      <forks>4,315</forks>
+      <addStars>63</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/169601?s=40&amp;v=4</avatar>
+          <name>dmcgowan</name>
+          <url>https://github.com/dmcgowan</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/749551?s=40&amp;v=4</avatar>
+          <name>crosbymichael</name>
+          <url>https://github.com/crosbymichael</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1397980?s=40&amp;v=4</avatar>
+          <name>estesp</name>
+          <url>https://github.com/estesp</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5821883?s=40&amp;v=4</avatar>
+          <name>Random-Liu</name>
+          <url>https://github.com/Random-Liu</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/865334?s=40&amp;v=4</avatar>
+          <name>mxpv</name>
+          <url>https://github.com/mxpv</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>tailscale/tailscale</title>
+      <link>https://github.com/tailscale/tailscale</link>
+      <description>The easiest, most secure way to use WireGuard and 2FA.</description>
+      <guid>https://github.com/tailscale/tailscale</guid>
+      <language>Go</language>
+      <languageColor>#00ADD8</languageColor>
+      <stars>41,778</stars>
+      <forks>3,766</forks>
+      <addStars>589</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2621?s=40&amp;v=4</avatar>
+          <name>bradfitz</name>
+          <url>https://github.com/bradfitz</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1918?s=40&amp;v=4</avatar>
+          <name>danderson</name>
+          <url>https://github.com/danderson</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/348?s=40&amp;v=4</avatar>
+          <name>raggi</name>
+          <url>https://github.com/raggi</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/67496?s=40&amp;v=4</avatar>
+          <name>josharian</name>
+          <url>https://github.com/josharian</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1079173?s=40&amp;v=4</avatar>
+          <name>andrew-d</name>
+          <url>https://github.com/andrew-d</url>
         </contributor>
       </contributors>
     </item>
@@ -774,9 +807,9 @@
       <guid>https://github.com/yetone/alma</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>6,227</stars>
+      <stars>6,574</stars>
       <forks>968</forks>
-      <addStars>5,812</addStars>
+      <addStars>6,209</addStars>
       <contributors/>
     </item>
     <item>
@@ -786,21 +819,9 @@
       <guid>https://github.com/BaaRai/ARTEX</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>53,942</stars>
-      <forks>19,888</forks>
-      <addStars>6,358</addStars>
-      <contributors/>
-    </item>
-    <item>
-      <title>alibaba/open-code-review</title>
-      <link>https://github.com/alibaba/open-code-review</link>
-      <description>Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</description>
-      <guid>https://github.com/alibaba/open-code-review</guid>
-      <language>Go</language>
-      <languageColor>#00ADD8</languageColor>
-      <stars>61,958</stars>
-      <forks>5,419</forks>
-      <addStars>2,256</addStars>
+      <stars>54,570</stars>
+      <forks>19,542</forks>
+      <addStars>6,879</addStars>
       <contributors/>
     </item>
     <item>
@@ -810,9 +831,9 @@
       <guid>https://github.com/armanlife/arman-vpn-client</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>2,818</stars>
-      <forks>189</forks>
-      <addStars>1,216</addStars>
+      <stars>2,894</stars>
+      <forks>172</forks>
+      <addStars>1,286</addStars>
       <contributors/>
     </item>
     <item>
@@ -822,9 +843,9 @@
       <guid>https://github.com/yetone/magpie</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>52,595</stars>
-      <forks>5,257</forks>
-      <addStars>1,873</addStars>
+      <stars>52,727</stars>
+      <forks>5,279</forks>
+      <addStars>2,013</addStars>
       <contributors/>
     </item>
     <item>
@@ -834,9 +855,9 @@
       <guid>https://github.com/AFK-in-RL/tsubasa</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>984</stars>
-      <forks>160</forks>
-      <addStars>801</addStars>
+      <stars>1,088</stars>
+      <forks>171</forks>
+      <addStars>903</addStars>
       <contributors/>
     </item>
     <item>
@@ -846,21 +867,9 @@
       <guid>https://github.com/avelino/awesome-go</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>202,090</stars>
+      <stars>202,164</stars>
       <forks>14,039</forks>
-      <addStars>1,318</addStars>
-      <contributors/>
-    </item>
-    <item>
-      <title>bex-co/bex</title>
-      <link>https://github.com/bex-co/bex</link>
-      <description>The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.</description>
-      <guid>https://github.com/bex-co/bex</guid>
-      <language>Go</language>
-      <languageColor>#00ADD8</languageColor>
-      <stars>2,581</stars>
-      <forks>224</forks>
-      <addStars>623</addStars>
+      <addStars>1,404</addStars>
       <contributors/>
     </item>
     <item>
@@ -870,21 +879,9 @@
       <guid>https://github.com/margbug01/MyDouyin</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>6,673</stars>
-      <forks>669</forks>
-      <addStars>1,117</addStars>
-      <contributors/>
-    </item>
-    <item>
-      <title>chenhg5/linker</title>
-      <link>https://github.com/chenhg5/linker</link>
-      <description>An agent-friendly proxy client for macOS and Windows, powered by sing-box. Per-app and per-site routing, a JSON CLI, local API, MCP support, and a browser profile launcher.</description>
-      <guid>https://github.com/chenhg5/linker</guid>
-      <language>Go</language>
-      <languageColor>#00ADD8</languageColor>
-      <stars>860</stars>
-      <forks>88</forks>
-      <addStars>555</addStars>
+      <stars>6,741</stars>
+      <forks>681</forks>
+      <addStars>1,196</addStars>
       <contributors/>
     </item>
     <item>
@@ -894,9 +891,33 @@
       <guid>https://github.com/imetn/homelab-os</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>823</stars>
+      <stars>935</stars>
       <forks>82</forks>
-      <addStars>771</addStars>
+      <addStars>897</addStars>
+      <contributors/>
+    </item>
+    <item>
+      <title>bex-co/bex</title>
+      <link>https://github.com/bex-co/bex</link>
+      <description>The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.</description>
+      <guid>https://github.com/bex-co/bex</guid>
+      <language>Go</language>
+      <languageColor>#00ADD8</languageColor>
+      <stars>2,597</stars>
+      <forks>225</forks>
+      <addStars>641</addStars>
+      <contributors/>
+    </item>
+    <item>
+      <title>chenhg5/linker</title>
+      <link>https://github.com/chenhg5/linker</link>
+      <description>An agent-friendly proxy client for macOS and Windows, powered by sing-box. Per-app and per-site routing, a JSON CLI, local API, MCP support, and a browser profile launcher.</description>
+      <guid>https://github.com/chenhg5/linker</guid>
+      <language>Go</language>
+      <languageColor>#00ADD8</languageColor>
+      <stars>862</stars>
+      <forks>89</forks>
+      <addStars>557</addStars>
       <contributors/>
     </item>
     <item>
@@ -906,9 +927,9 @@
       <guid>https://github.com/JuliusBrussee/caveman</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>128,916</stars>
+      <stars>129,000</stars>
       <forks>8,418</forks>
-      <addStars>1,057</addStars>
+      <addStars>1,146</addStars>
       <contributors/>
     </item>
     <item>
@@ -918,9 +939,9 @@
       <guid>https://github.com/HolyArrs/HolyArrs</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>4,312</stars>
-      <forks>299</forks>
-      <addStars>516</addStars>
+      <stars>4,340</stars>
+      <forks>302</forks>
+      <addStars>545</addStars>
       <contributors/>
     </item>
     <item>
@@ -930,9 +951,9 @@
       <guid>https://github.com/multica-ai/multica</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>61,895</stars>
+      <stars>61,927</stars>
       <forks>8,806</forks>
-      <addStars>837</addStars>
+      <addStars>871</addStars>
       <contributors/>
     </item>
     <item>
@@ -942,9 +963,9 @@
       <guid>https://github.com/Reukix/Reloc2</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>677</stars>
-      <forks>183</forks>
-      <addStars>618</addStars>
+      <stars>683</stars>
+      <forks>186</forks>
+      <addStars>624</addStars>
       <contributors/>
     </item>
     <item>
@@ -954,9 +975,9 @@
       <guid>https://github.com/Christ9038/Ydisks-Xianyu-Helper</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>3,182</stars>
+      <stars>3,187</stars>
       <forks>858</forks>
-      <addStars>397</addStars>
+      <addStars>402</addStars>
       <contributors/>
     </item>
     <item>
@@ -966,21 +987,9 @@
       <guid>https://github.com/corpdock-ai/corpdock</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>786</stars>
+      <stars>814</stars>
       <forks>110</forks>
-      <addStars>498</addStars>
-      <contributors/>
-    </item>
-    <item>
-      <title>t8y2/motty</title>
-      <link>https://github.com/t8y2/motty</link>
-      <description>SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.</description>
-      <guid>https://github.com/t8y2/motty</guid>
-      <language>Go</language>
-      <languageColor>#00ADD8</languageColor>
-      <stars>5,678</stars>
-      <forks>549</forks>
-      <addStars>739</addStars>
+      <addStars>507</addStars>
       <contributors/>
     </item>
     <item>
@@ -990,9 +999,21 @@
       <guid>https://github.com/CarterPerez-dev/Cybersecurity-Projects</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>10,480</stars>
+      <stars>10,497</stars>
       <forks>1,618</forks>
-      <addStars>343</addStars>
+      <addStars>361</addStars>
+      <contributors/>
+    </item>
+    <item>
+      <title>t8y2/motty</title>
+      <link>https://github.com/t8y2/motty</link>
+      <description>SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.</description>
+      <guid>https://github.com/t8y2/motty</guid>
+      <language>Go</language>
+      <languageColor>#00ADD8</languageColor>
+      <stars>5,704</stars>
+      <forks>555</forks>
+      <addStars>759</addStars>
       <contributors/>
     </item>
     <item>
@@ -1002,9 +1023,9 @@
       <guid>https://github.com/Lee-xeo/Claude-Cage</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>12,738</stars>
-      <forks>1,521</forks>
-      <addStars>600</addStars>
+      <stars>12,777</stars>
+      <forks>1,528</forks>
+      <addStars>642</addStars>
       <contributors/>
     </item>
     <item>
@@ -1014,21 +1035,9 @@
       <guid>https://github.com/Nwflower/Reims-Go</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>5,633</stars>
-      <forks>468</forks>
-      <addStars>685</addStars>
-      <contributors/>
-    </item>
-    <item>
-      <title>margbug01/OpenBar</title>
-      <link>https://github.com/margbug01/OpenBar</link>
-      <description>OpenBar — The best open-source native TradingView alternative for Windows &amp; macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex &amp; stocks, Pine Script v5/v6, 41 layouts, price alerts &amp; bar replay.</description>
-      <guid>https://github.com/margbug01/OpenBar</guid>
-      <language>Go</language>
-      <languageColor>#00ADD8</languageColor>
-      <stars>1,012</stars>
-      <forks>190</forks>
-      <addStars>450</addStars>
+      <stars>5,706</stars>
+      <forks>474</forks>
+      <addStars>739</addStars>
       <contributors/>
     </item>
   </channel>

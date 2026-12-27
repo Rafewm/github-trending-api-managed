@@ -2,7 +2,7 @@
   "title": "GitHub Lean Languages Monthly Trending",
   "description": "Monthly Trending of Lean Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 04:16:45 GMT",
+  "pubDate": "Sun, 27 Dec 2026 15:03:19 GMT",
   "items": [
     {
       "title": "anthropics/formal-math",
@@ -10,8 +10,8 @@
       "description": "",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "2,602",
-      "forks": "309",
+      "stars": "2,609",
+      "forks": "310",
       "addStars": "1,543",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "The math library of Lean 4",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "4,932",
-      "forks": "2,140",
+      "stars": "4,934",
+      "forks": "2,141",
       "addStars": "266",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "A collection of formalized statements of conjectures in Lean.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "1,579",
+      "stars": "1,580",
       "forks": "986",
       "addStars": "172",
       "contributors": [
@@ -121,8 +121,8 @@
       "description": "Lean 4 programming language and theorem prover",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "11,224",
-      "forks": "1,242",
+      "stars": "11,230",
+      "forks": "1,245",
       "addStars": "806",
       "contributors": [
         {
@@ -158,7 +158,7 @@
       "description": "A project to digitalise results from physics into Lean.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "1,001",
+      "stars": "1,002",
       "forks": "307",
       "addStars": "108",
       "contributors": [
@@ -338,43 +338,6 @@
       ]
     },
     {
-      "title": "leanprover-community/LeanSearchClient",
-      "url": "https://github.com/leanprover-community/LeanSearchClient",
-      "description": "Syntax for searching with natural language from Lean, using https://leansearch.net/ (may extend to other services)",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": "42",
-      "forks": "15",
-      "addStars": "2",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3583396?s=40&v=4",
-          "name": "siddhartha-gadgil",
-          "url": "https://github.com/siddhartha-gadgil"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11077553?s=40&v=4",
-          "name": "Garmelon",
-          "url": "https://github.com/Garmelon"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/477956?s=40&v=4",
-          "name": "kim-em",
-          "url": "https://github.com/kim-em"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/109126?s=40&v=4",
-          "name": "Kha",
-          "url": "https://github.com/Kha"
-        }
-      ]
-    },
-    {
       "title": "leanprover-community/plausible",
       "url": "https://github.com/leanprover-community/plausible",
       "description": "",
@@ -408,6 +371,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/5636705?s=40&v=4",
           "name": "jcommelin",
           "url": "https://github.com/jcommelin"
+        }
+      ]
+    },
+    {
+      "title": "leanprover-community/LeanSearchClient",
+      "url": "https://github.com/leanprover-community/LeanSearchClient",
+      "description": "Syntax for searching with natural language from Lean, using https://leansearch.net/ (may extend to other services)",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": "42",
+      "forks": "15",
+      "addStars": "2",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3583396?s=40&v=4",
+          "name": "siddhartha-gadgil",
+          "url": "https://github.com/siddhartha-gadgil"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11077553?s=40&v=4",
+          "name": "Garmelon",
+          "url": "https://github.com/Garmelon"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/477956?s=40&v=4",
+          "name": "kim-em",
+          "url": "https://github.com/kim-em"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/109126?s=40&v=4",
+          "name": "Kha",
+          "url": "https://github.com/Kha"
         }
       ]
     },
@@ -597,12 +597,49 @@
       ]
     },
     {
+      "title": "cslib-community/cslib-frontier",
+      "url": "https://github.com/cslib-community/cslib-frontier",
+      "description": "A frontier formalization of all of theoretical computer science built atop CSLib.",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": "115",
+      "forks": "92",
+      "addStars": "43",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10200200?s=40&v=4",
+          "name": "SamuelSchlesinger",
+          "url": "https://github.com/SamuelSchlesinger"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/142473042?s=40&v=4",
+          "name": "dysfunctor",
+          "url": "https://github.com/dysfunctor"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/306128062?s=40&v=4",
+          "name": "chris-ai1",
+          "url": "https://github.com/chris-ai1"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17099055?s=40&v=4",
+          "name": "schoppmp",
+          "url": "https://github.com/schoppmp"
+        }
+      ]
+    },
+    {
       "title": "ethereum/EthLib",
       "url": "https://github.com/ethereum/EthLib",
       "description": "Formally verified Ethereum primitives, written in Lean.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "150",
+      "stars": "151",
       "forks": "62",
       "addStars": "38",
       "contributors": [
@@ -630,43 +667,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/31305984?s=40&v=4",
           "name": "casparschwa",
           "url": "https://github.com/casparschwa"
-        }
-      ]
-    },
-    {
-      "title": "cslib-community/cslib-frontier",
-      "url": "https://github.com/cslib-community/cslib-frontier",
-      "description": "A frontier formalization of all of theoretical computer science built atop CSLib.",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": "113",
-      "forks": "91",
-      "addStars": "43",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10200200?s=40&v=4",
-          "name": "SamuelSchlesinger",
-          "url": "https://github.com/SamuelSchlesinger"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/142473042?s=40&v=4",
-          "name": "dysfunctor",
-          "url": "https://github.com/dysfunctor"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/306128062?s=40&v=4",
-          "name": "chris-ai1",
-          "url": "https://github.com/chris-ai1"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/17099055?s=40&v=4",
-          "name": "schoppmp",
-          "url": "https://github.com/schoppmp"
         }
       ]
     }
