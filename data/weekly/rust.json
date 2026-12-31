@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Weekly Trending",
   "description": "Weekly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 00:53:06 GMT",
+  "pubDate": "Thu, 31 Dec 2026 11:55:44 GMT",
   "items": [
     {
       "title": "fastrepl/anarlog",
@@ -10,8 +10,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,458",
-      "forks": "1,121",
+      "stars": "15,483",
+      "forks": "1,124",
       "addStars": "1,867",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,527",
-      "forks": "634",
+      "stars": "10,538",
+      "forks": "635",
       "addStars": "881",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "45,367",
-      "forks": "1,436",
+      "stars": "46,094",
+      "forks": "1,461",
       "addStars": "11,076",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Multi functional app to find duplicates, empty folders, similar images etc.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "36,887",
-      "forks": "1,348",
+      "stars": "36,916",
+      "forks": "1,345",
       "addStars": "391",
       "contributors": [
         {
@@ -148,13 +148,87 @@
       ]
     },
     {
+      "title": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "6,930",
+      "forks": "501",
+      "addStars": "1,864",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/93106514?s=40&v=4",
+          "name": "physicsdolphin",
+          "url": "https://github.com/physicsdolphin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/35616917?s=40&v=4",
+          "name": "Catnip202X",
+          "url": "https://github.com/Catnip202X"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/182636351?s=40&v=4",
+          "name": "steppergg",
+          "url": "https://github.com/steppergg"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/185898027?s=40&v=4",
+          "name": "forgottenlab",
+          "url": "https://github.com/forgottenlab"
+        }
+      ]
+    },
+    {
+      "title": "krakenfx/kraken-cli",
+      "url": "https://github.com/krakenfx/kraken-cli",
+      "description": "Trade crypto, tokenized stocks, forex and futures on Kraken from your terminal or your AI agent. Built-in MCP server for Claude, Codex and Cursor, JSON output, and paper trading on live prices.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "1,332",
+      "forks": "169",
+      "addStars": "168",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/154452313?s=40&v=4",
+          "name": "agent-smith-k",
+          "url": "https://github.com/agent-smith-k"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/309752195?s=40&v=4",
+          "name": "MaxOxide",
+          "url": "https://github.com/MaxOxide"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/83423188?s=40&v=4",
+          "name": "theghostmac",
+          "url": "https://github.com/theghostmac"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/132492430?s=40&v=4",
+          "name": "jkosik-832gh8qwebc8",
+          "url": "https://github.com/jkosik-832gh8qwebc8"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/348789428?s=40&v=4",
+          "name": "liveinkraken",
+          "url": "https://github.com/liveinkraken"
+        }
+      ]
+    },
+    {
       "title": "alphaXiv/OpenResearch",
       "url": "https://github.com/alphaXiv/OpenResearch",
       "description": "Turn your coding agents into research agents",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "9,690",
-      "forks": "720",
+      "stars": "9,794",
+      "forks": "725",
       "addStars": "641",
       "contributors": [
         {
@@ -190,8 +264,8 @@
       "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "33,009",
-      "forks": "4,612",
+      "stars": "33,021",
+      "forks": "4,613",
       "addStars": "366",
       "contributors": [
         {
@@ -222,110 +296,16 @@
       ]
     },
     {
-      "title": "opengeos/RustGIS",
-      "url": "https://github.com/opengeos/RustGIS",
-      "description": "A fast, free and open-source GIS in pure Rust.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "3,833",
-      "forks": "588",
-      "addStars": "279",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5016453?s=40&v=4",
-          "name": "giswqs",
-          "url": "https://github.com/giswqs"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/240104191?s=40&v=4",
-          "name": "Mavrick-F",
-          "url": "https://github.com/Mavrick-F"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13458271?s=40&v=4",
-          "name": "jgregoriorincon",
-          "url": "https://github.com/jgregoriorincon"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/262988855?s=40&v=4",
-          "name": "elpidioassinaturas",
-          "url": "https://github.com/elpidioassinaturas"
-        }
-      ]
-    },
-    {
       "title": "thisnick/agent-wechat",
       "url": "https://github.com/thisnick/agent-wechat",
-      "description": "Paused. Updates: thisnick.me/updates",
-      "language": "HTML",
-      "languageColor": "#e34c26",
-      "stars": "5,779",
-      "forks": "2,335",
-      "addStars": "5,147",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11659178?s=40&v=4",
-          "name": "thisnick",
-          "url": "https://github.com/thisnick"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/229419000?s=40&v=4",
-          "name": "teest114514",
-          "url": "https://github.com/teest114514"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/106290465?s=40&v=4",
-          "name": "muzi-xiaoren",
-          "url": "https://github.com/muzi-xiaoren"
-        }
-      ]
-    },
-    {
-      "title": "physicsdolphin/nv-uefi-unlocker",
-      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,903",
-      "forks": "456",
-      "addStars": "1,864",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/93106514?s=40&v=4",
-          "name": "physicsdolphin",
-          "url": "https://github.com/physicsdolphin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/35616917?s=40&v=4",
-          "name": "Catnip202X",
-          "url": "https://github.com/Catnip202X"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/182636351?s=40&v=4",
-          "name": "steppergg",
-          "url": "https://github.com/steppergg"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/185898027?s=40&v=4",
-          "name": "forgottenlab",
-          "url": "https://github.com/forgottenlab"
-        }
-      ]
+      "stars": "5,835",
+      "forks": "2,368",
+      "addStars": "3,433",
+      "contributors": [],
+      "source": "trendshift"
     },
     {
       "title": "fursonek/smooth",
@@ -333,9 +313,9 @@
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "13,178",
+      "stars": "13,741",
       "forks": "1,431",
-      "addStars": "4,540",
+      "addStars": "5,145",
       "contributors": [],
       "source": "trendshift"
     },
@@ -345,81 +325,9 @@
       "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "32,714",
+      "stars": "33,402",
       "forks": "1,286",
-      "addStars": "4,107",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "nassim-arifette/mobile-runner",
-      "url": "https://github.com/nassim-arifette/mobile-runner",
-      "description": "Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "1,166",
-      "forks": "176",
-      "addStars": "1,131",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "gelenmedya/rustyfiles",
-      "url": "https://github.com/gelenmedya/rustyfiles",
-      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "27,513",
-      "forks": "1,724",
-      "addStars": "3,148",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "yungSNAT/reformed-agent",
-      "url": "https://github.com/yungSNAT/reformed-agent",
-      "description": "Reformed Agent: a Rust port of Hermes Agent that runs without Python or Node.js.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "2,193",
-      "forks": "272",
-      "addStars": "1,041",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "AliSharjeell/BUADive",
-      "url": "https://github.com/AliSharjeell/BUADive",
-      "description": "Ultra Fast Windows Computer Use Agent Built in RUST. Speak while it works. Change your mind mid task",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "1,297",
-      "forks": "194",
-      "addStars": "1,012",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "pbakaus/impeccable",
-      "url": "https://github.com/pbakaus/impeccable",
-      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "133,977",
-      "forks": "9,037",
-      "addStars": "2,298",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "HuhDept/WinRust",
-      "url": "https://github.com/HuhDept/WinRust",
-      "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "20,971",
-      "forks": "1,296",
-      "addStars": "3,127",
+      "addStars": "4,786",
       "contributors": [],
       "source": "trendshift"
     },
@@ -429,9 +337,81 @@
       "description": "winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "9,310",
+      "stars": "9,830",
       "forks": "753",
-      "addStars": "2,003",
+      "addStars": "2,516",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "134,405",
+      "forks": "9,092",
+      "addStars": "2,739",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "gelenmedya/rustyfiles",
+      "url": "https://github.com/gelenmedya/rustyfiles",
+      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "27,965",
+      "forks": "1,724",
+      "addStars": "3,567",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "nassim-arifette/mobile-runner",
+      "url": "https://github.com/nassim-arifette/mobile-runner",
+      "description": "Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "1,291",
+      "forks": "176",
+      "addStars": "1,237",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "HuhDept/WinRust",
+      "url": "https://github.com/HuhDept/WinRust",
+      "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "21,429",
+      "forks": "1,296",
+      "addStars": "3,635",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "yungSNAT/reformed-agent",
+      "url": "https://github.com/yungSNAT/reformed-agent",
+      "description": "Reformed Agent: a Rust port of Hermes Agent that runs without Python or Node.js.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "2,300",
+      "forks": "272",
+      "addStars": "1,148",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "AliSharjeell/BUADive",
+      "url": "https://github.com/AliSharjeell/BUADive",
+      "description": "Ultra Fast Windows Computer Use Agent Built in RUST. Speak while it works. Change your mind mid task",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "1,361",
+      "forks": "194",
+      "addStars": "1,080",
       "contributors": [],
       "source": "trendshift"
     },
@@ -441,9 +421,9 @@
       "description": "Qwen 4 at 100 tok/s and DeepSeek V4.1 at 30 tok/s on an 8 GB GPU. Private, offline and free. Rust + Vulkan engine for Windows, Mac and Linux.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,318",
+      "stars": "1,441",
       "forks": "158",
-      "addStars": "875",
+      "addStars": "998",
       "contributors": [],
       "source": "trendshift"
     },
@@ -453,9 +433,9 @@
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "42,509",
+      "stars": "42,847",
       "forks": "3,275",
-      "addStars": "2,166",
+      "addStars": "2,525",
       "contributors": [],
       "source": "trendshift"
     },
@@ -465,9 +445,9 @@
       "description": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "813",
+      "stars": "817",
       "forks": "10",
-      "addStars": "630",
+      "addStars": "633",
       "contributors": [],
       "source": "trendshift"
     },
@@ -477,9 +457,9 @@
       "description": "The headless browser for AI agents and web scraping",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "46,886",
-      "forks": "3,978",
-      "addStars": "1,389",
+      "stars": "47,070",
+      "forks": "4,033",
+      "addStars": "1,585",
       "contributors": [],
       "source": "trendshift"
     },
@@ -489,9 +469,21 @@
       "description": "Craft Anything: understand how any software works, and craft your own.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "57,535",
+      "stars": "57,729",
       "forks": "11,380",
-      "addStars": "1,159",
+      "addStars": "1,340",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "deeplethe/utopia",
+      "url": "https://github.com/deeplethe/utopia",
+      "description": "World's first open-source enterprise world model.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "8,322",
+      "forks": "1,755",
+      "addStars": "745",
       "contributors": [],
       "source": "trendshift"
     },
@@ -501,9 +493,21 @@
       "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11 and Windows 10, on x64 and ARM64: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,132",
+      "stars": "3,184",
       "forks": "288",
-      "addStars": "806",
+      "addStars": "863",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "clash-verge-rev/clash-verge-rev",
+      "url": "https://github.com/clash-verge-rev/clash-verge-rev",
+      "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience. DESKTOP devices only. ",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "169,284",
+      "forks": "12,771",
+      "addStars": "1,228",
       "contributors": [],
       "source": "trendshift"
     },
@@ -513,45 +517,45 @@
       "description": "The open source coding agent.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "237,996",
+      "stars": "238,164",
       "forks": "31,906",
-      "addStars": "1,109",
+      "addStars": "1,272",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "clash-verge-rev/clash-verge-rev",
-      "url": "https://github.com/clash-verge-rev/clash-verge-rev",
-      "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
+      "title": "jub0t/Concat",
+      "url": "https://github.com/jub0t/Concat",
+      "description": "The open-source CapCut alternative (with MCP).",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "169,130",
-      "forks": "12,746",
-      "addStars": "1,056",
+      "stars": "30,992",
+      "forks": "3,892",
+      "addStars": "1,023",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "FELIXDAD/BetterEffects",
-      "url": "https://github.com/FELIXDAD/BetterEffects",
-      "description": "",
+      "title": "t8y2/dbx",
+      "url": "https://github.com/t8y2/dbx",
+      "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "556",
-      "forks": "43",
-      "addStars": "388",
+      "stars": "35,521",
+      "forks": "3,709",
+      "addStars": "826",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "sudo-py-dev/reclaim",
-      "url": "https://github.com/sudo-py-dev/reclaim",
-      "description": "Rust desktop file recovery with native drive discovery, filtered recovery, and English/Hebrew RTL support",
+      "title": "qingjian-team/qingjian",
+      "url": "https://github.com/qingjian-team/qingjian",
+      "description": "青简 Qingjian：开源、跨平台的智能输入法。整句、纠错与学习都在你的设备上完成，支持拼音、双拼与五笔。",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "834",
-      "forks": "68",
-      "addStars": "432",
+      "stars": "9,106",
+      "forks": "854",
+      "addStars": "469",
       "contributors": [],
       "source": "trendshift"
     },
@@ -561,33 +565,9 @@
       "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "8,335",
+      "stars": "8,442",
       "forks": "443",
-      "addStars": "921",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "javicordero/cajonera",
-      "url": "https://github.com/javicordero/cajonera",
-      "description": "My file explorer: fast, lightweight and modern built with Rust and Rune.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "432",
-      "forks": "18",
-      "addStars": "369",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "canraenn9/solis",
-      "url": "https://github.com/canraenn9/solis",
-      "description": "A customizable taskbar for Windows 11. 100+ widgets, 18 themes, 10 languages. No account, no data collection.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "419",
-      "forks": "27",
-      "addStars": "352",
+      "addStars": "1,037",
       "contributors": [],
       "source": "trendshift"
     }
