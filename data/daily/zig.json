@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Daily Trending",
   "description": "Daily Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 11:55:44 GMT",
+  "pubDate": "Thu, 31 Dec 2026 19:30:49 GMT",
   "items": [
     {
       "title": "lightpanda-io/browser",
@@ -10,9 +10,9 @@
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "44,132",
+      "stars": "44,141",
       "forks": "2,280",
-      "addStars": "96",
+      "addStars": "34",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/206480?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "3,068",
+      "stars": "3,069",
       "forks": "349",
-      "addStars": "25",
+      "addStars": "8",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/869085?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning technology to achieve frontier sub 4 bits compression.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "819",
+      "stars": "825",
       "forks": "99",
-      "addStars": "16",
+      "addStars": "12",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/197176783?s=40&v=4",
@@ -117,8 +117,8 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "8,287",
-      "forks": "972",
-      "addStars": "3",
+      "forks": "971",
+      "addStars": "5",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5755838?s=40&v=4",
@@ -153,9 +153,9 @@
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "65,624",
-      "forks": "4,143",
-      "addStars": "48",
+      "stars": "65,627",
+      "forks": "4,140",
+      "addStars": "33",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1299?s=40&v=4",
@@ -180,9 +180,9 @@
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,922",
+      "stars": "2,925",
       "forks": "636",
-      "addStars": "11",
+      "addStars": "8",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/71890694?s=40&v=4",
@@ -212,9 +212,9 @@
       "description": "Unix like coding agent",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "4,452",
+      "stars": "4,451",
       "forks": "523",
-      "addStars": "11",
+      "addStars": "4",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/221089582?s=40&v=4",
@@ -249,9 +249,9 @@
       "description": "The financial transactions database designed for mission critical safety and performance.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "17,692",
-      "forks": "963",
-      "addStars": "9",
+      "stars": "17,693",
+      "forks": "965",
+      "addStars": "3",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/461112?s=40&v=4",
@@ -288,7 +288,7 @@
       "languageColor": "#ec915c",
       "stars": "13,173",
       "forks": "398",
-      "addStars": "1",
+      "addStars": "3",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/75102186?s=40&v=4",
@@ -318,14 +318,38 @@
       ]
     },
     {
+      "title": "ziglang/zig",
+      "url": "https://github.com/ziglang/zig",
+      "description": "Moved to Codeberg",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "43,382",
+      "forks": "3,486",
+      "addStars": "9",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
       "title": "MrTangLuyao/sniplite",
       "url": "https://github.com/MrTangLuyao/sniplite",
       "description": "Ultra-light, blazing-fast screenshot and pin tool",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "1,581",
-      "forks": "136",
-      "addStars": "11",
+      "stars": "1,584",
+      "forks": "137",
+      "addStars": "16",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "tonybanters/oxwm",
+      "url": "https://github.com/tonybanters/oxwm",
+      "description": "",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "1,098",
+      "forks": "102",
+      "addStars": "7",
       "contributors": [],
       "source": "trendshift"
     },
@@ -335,9 +359,69 @@
       "description": "A realistic 3D head that runs live in your browser. Turn him around, change his expression, talk with him. Zig, WebAssembly and WebGPU, from scratch.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "60",
+      "stars": "62",
       "forks": "7",
+      "addStars": "5",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "pithings/wland",
+      "url": "https://github.com/pithings/wland",
+      "description": "🪟 Wayland apps, composited in the browser: a Wayland compositor in WebAssembly.",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "381",
+      "forks": "28",
       "addStars": "3",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "duty1g/x64dbg-mcp-server",
+      "url": "https://github.com/duty1g/x64dbg-mcp-server",
+      "description": "x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger's full functionality over HTTP. Connect any MCP-compatible AI assistant and control x64dbg programmatically: set breakpoints, step through code, read memory, dump registers, and more.  Built with Zig — zero dependencies, single-binary output, cros",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "3,056",
+      "forks": "392",
+      "addStars": "4",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "alaleks/zpeek",
+      "url": "https://github.com/alaleks/zpeek",
+      "description": "A lightweight database TUI written in Zig for PostgreSQL, MySQL, SQLite, and ClickHouse. Browse tables, follow foreign keys, and switch databases from your terminal or over SSH.",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "59",
+      "forks": "5",
+      "addStars": "5",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "crane-casa/crane",
+      "url": "https://github.com/crane-casa/crane",
+      "description": "",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "60",
+      "forks": "4",
+      "addStars": "1",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "korulang/koru",
+      "url": "https://github.com/korulang/koru",
+      "description": "The event continuation language",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "63",
+      "forks": "6",
+      "addStars": "2",
       "contributors": [],
       "source": "trendshift"
     },
@@ -354,26 +438,38 @@
       "source": "trendshift"
     },
     {
-      "title": "ziglang/zig",
-      "url": "https://github.com/ziglang/zig",
-      "description": "Moved to Codeberg",
+      "title": "kristoff-it/superhtml",
+      "url": "https://github.com/kristoff-it/superhtml",
+      "description": "HTML Validator, Formatter, LSP, and Templating Language Library",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,375",
-      "forks": "3,486",
-      "addStars": "3",
+      "stars": "1,424",
+      "forks": "87",
+      "addStars": "2",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "alaleks/zpeek",
-      "url": "https://github.com/alaleks/zpeek",
-      "description": "A lightweight database TUI written in Zig for PostgreSQL, MySQL, SQLite, and ClickHouse. Browse tables, follow foreign keys, and switch databases from your terminal or over SSH.",
+      "title": "rockorager/libvaxis",
+      "url": "https://github.com/rockorager/libvaxis",
+      "description": "a modern tui library written in zig",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "58",
-      "forks": "5",
-      "addStars": "4",
+      "stars": "2,079",
+      "forks": "188",
+      "addStars": "2",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "DivyanshGolyan/rui",
+      "url": "https://github.com/DivyanshGolyan/rui",
+      "description": "Durably run 4,500 concurrent agents from your app in 30 MB. TypeScript client, and a TUI.",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "14",
+      "forks": "1",
+      "addStars": "2",
       "contributors": [],
       "source": "trendshift"
     },
@@ -390,14 +486,14 @@
       "source": "trendshift"
     },
     {
-      "title": "tonybanters/oxwm",
-      "url": "https://github.com/tonybanters/oxwm",
-      "description": "",
+      "title": "justrach/nanoattention",
+      "url": "https://github.com/justrach/nanoattention",
+      "description": "Native Zig and Metal inference for Flint with checked execution contracts",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "1,093",
-      "forks": "102",
-      "addStars": "2",
+      "stars": "387",
+      "forks": "33",
+      "addStars": "4",
       "contributors": [],
       "source": "trendshift"
     },
@@ -434,78 +530,6 @@
       "stars": "192",
       "forks": "4",
       "addStars": "1",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "allyourcodebase/SDL",
-      "url": "https://github.com/allyourcodebase/SDL",
-      "description": "SDL ported to the Zig build system.",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "95",
-      "forks": "31",
-      "addStars": "1",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "tardy-org/zzz",
-      "url": "https://github.com/tardy-org/zzz",
-      "description": "A framework for writing performant and reliable networked services.",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "805",
-      "forks": "55",
-      "addStars": "1",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "karlseguin/cache.zig",
-      "url": "https://github.com/karlseguin/cache.zig",
-      "description": "A thread-safe, expiration-aware, LRU cache for Zig",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "98",
-      "forks": "10",
-      "addStars": "1",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "The-Z-Labs/bof-launcher",
-      "url": "https://github.com/The-Z-Labs/bof-launcher",
-      "description": "[ BOF-LAUNCHER ] ->  an API for executing, managing and in-memory masking BOFs on Windows and Linux for use in C/Zig/Go/Rust agents/implants. [ Z-BEAC0N ] ->   a custom-written stage-1 (aka pre-C2) reference implant for Open Adversary Simulation Toolkit",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "370",
-      "forks": "34",
-      "addStars": "1",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "letoram/arcan",
-      "url": "https://github.com/letoram/arcan",
-      "description": "The owls are not what they seem.",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "1,840",
-      "forks": "93",
-      "addStars": "1",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "duty1g/x64dbg-mcp-server",
-      "url": "https://github.com/duty1g/x64dbg-mcp-server",
-      "description": "x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger's full functionality over HTTP. Connect any MCP-compatible AI assistant and control x64dbg programmatically: set breakpoints, step through code, read memory, dump registers, and more.  Built with Zig — zero dependencies, single-binary output, cros",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "3,054",
-      "forks": "392",
-      "addStars": "2",
       "contributors": [],
       "source": "trendshift"
     }
