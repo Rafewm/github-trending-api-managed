@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Daily Trending",
   "description": "Daily Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 01:11:35 GMT",
+  "pubDate": "Fri, 01 Jan 2027 12:10:07 GMT",
   "items": [
     {
       "title": "physicsdolphin/nv-uefi-unlocker",
@@ -10,9 +10,9 @@
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,806",
-      "forks": "556",
-      "addStars": "1,774",
+      "stars": "8,480",
+      "forks": "592",
+      "addStars": "1,568",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/93106514?s=40&v=4",
@@ -42,13 +42,40 @@
       ]
     },
     {
+      "title": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "42,279",
+      "forks": "2,802",
+      "addStars": "37",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1235925?s=40&v=4",
+          "name": "AlexsJones",
+          "url": "https://github.com/AlexsJones"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/261414774?s=40&v=4",
+          "name": "three-foxes-in-a-trenchcoat",
+          "url": "https://github.com/three-foxes-in-a-trenchcoat"
+        }
+      ]
+    },
+    {
       "title": "LadybirdBrowser/ladybird",
       "url": "https://github.com/LadybirdBrowser/ladybird",
       "description": "Truly independent web browser",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "73,342",
-      "forks": "3,548",
+      "stars": "73,411",
+      "forks": "3,552",
       "addStars": "303",
       "contributors": [
         {
@@ -79,145 +106,34 @@
       ]
     },
     {
-      "title": "pbakaus/impeccable",
-      "url": "https://github.com/pbakaus/impeccable",
-      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "title": "t8y2/dbx",
+      "url": "https://github.com/t8y2/dbx",
+      "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "134,694",
-      "forks": "8,249",
-      "addStars": "937",
+      "stars": "35,644",
+      "forks": "3,196",
+      "addStars": "108",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/43004?s=40&v=4",
-          "name": "pbakaus",
-          "url": "https://github.com/pbakaus"
+          "avatar": "https://avatars.githubusercontent.com/u/77960507?s=40&v=4",
+          "name": "t8y2",
+          "url": "https://github.com/t8y2"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/4047349?s=40&v=4",
+          "name": "zipg",
+          "url": "https://github.com/zipg"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/32850166?s=40&v=4",
-          "name": "abdulwahabone",
-          "url": "https://github.com/abdulwahabone"
+          "avatar": "https://avatars.githubusercontent.com/u/19286886?s=40&v=4",
+          "name": "ThugKd",
+          "url": "https://github.com/ThugKd"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-          "name": "cursoragent",
-          "url": "https://github.com/cursoragent"
-        }
-      ]
-    },
-    {
-      "title": "longbridge/nsh",
-      "url": "https://github.com/longbridge/nsh",
-      "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "6,163",
-      "forks": "541",
-      "addStars": "95",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5518?s=40&v=4",
-          "name": "huacnlee",
-          "url": "https://github.com/huacnlee"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/28998859?s=40&v=4",
-          "name": "madcodelife",
-          "url": "https://github.com/madcodelife"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/69903523?s=40&v=4",
-          "name": "AuroraZiling",
-          "url": "https://github.com/AuroraZiling"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20092316?s=40&v=4",
-          "name": "sunli829",
-          "url": "https://github.com/sunli829"
-        }
-      ]
-    },
-    {
-      "title": "jub0t/Concat",
-      "url": "https://github.com/jub0t/Concat",
-      "description": "The open-source CapCut alternative (with MCP).",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "31,151",
-      "forks": "3,793",
-      "addStars": "427",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/57962439?s=40&v=4",
-          "name": "jub0t",
-          "url": "https://github.com/jub0t"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/390212?s=40&v=4",
-          "name": "Domica",
-          "url": "https://github.com/Domica"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81857005?s=40&v=4",
-          "name": "marcinx98x",
-          "url": "https://github.com/marcinx98x"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-          "name": "cursoragent",
-          "url": "https://github.com/cursoragent"
-        }
-      ]
-    },
-    {
-      "title": "thtbee/nectarlink",
-      "url": "https://github.com/thtbee/nectarlink",
-      "description": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "11,595",
-      "forks": "889",
-      "addStars": "130",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/302257494?s=40&v=4",
-          "name": "thtbee",
-          "url": "https://github.com/thtbee"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/205633185?s=40&v=4",
-          "name": "UnnamedPeople-Chin",
-          "url": "https://github.com/UnnamedPeople-Chin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/261809763?s=40&v=4",
-          "name": "TheFootlessBird",
-          "url": "https://github.com/TheFootlessBird"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/216673743?s=40&v=4",
-          "name": "aihehye",
-          "url": "https://github.com/aihehye"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/655344?s=40&v=4",
-          "name": "farfromrefug",
-          "url": "https://github.com/farfromrefug"
+          "avatar": "https://avatars.githubusercontent.com/u/33259379?s=40&v=4",
+          "name": "eryajf",
+          "url": "https://github.com/eryajf"
         }
       ]
     },
@@ -227,8 +143,8 @@
       "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "8,737",
-      "forks": "361",
+      "stars": "8,829",
+      "forks": "366",
       "addStars": "220",
       "contributors": [
         {
@@ -259,19 +175,19 @@
       ]
     },
     {
-      "title": "harry0703/MangoDisk",
-      "url": "https://github.com/harry0703/MangoDisk",
-      "description": "Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance.",
+      "title": "jazzenchen/agent-hud-open",
+      "url": "https://github.com/jazzenchen/agent-hud-open",
+      "description": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "8,320",
-      "forks": "547",
-      "addStars": "148",
+      "stars": "2,616",
+      "forks": "254",
+      "addStars": "179",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4928832?s=40&v=4",
-          "name": "harry0703",
-          "url": "https://github.com/harry0703"
+          "avatar": "https://avatars.githubusercontent.com/u/138549279?s=40&v=4",
+          "name": "jazzenchen",
+          "url": "https://github.com/jazzenchen"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -279,77 +195,132 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/68350805?s=40&v=4",
-          "name": "traoreera",
-          "url": "https://github.com/traoreera"
+          "avatar": "https://avatars.githubusercontent.com/u/30098906?s=40&v=4",
+          "name": "zqy5618",
+          "url": "https://github.com/zqy5618"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/308603?s=40&v=4",
-          "name": "luizwbr",
-          "url": "https://github.com/luizwbr"
+          "avatar": "https://avatars.githubusercontent.com/u/82553854?s=40&v=4",
+          "name": "Ultroncn",
+          "url": "https://github.com/Ultroncn"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/161714378?s=40&v=4",
+          "name": "QFAN04",
+          "url": "https://github.com/QFAN04"
         }
       ]
     },
     {
-      "title": "storytold/gridcraft",
-      "url": "https://github.com/storytold/gridcraft",
-      "description": "GridCraft: an open-source, clean-room spreadsheet in pure Rust. By ArtCraft.",
+      "title": "FortoGraphy/prism-download-manager",
+      "url": "https://github.com/FortoGraphy/prism-download-manager",
+      "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "8,531",
-      "forks": "3,902",
-      "addStars": "31",
+      "stars": "8,678",
+      "forks": "457",
+      "addStars": "225",
       "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/102880056?s=40&v=4",
+          "name": "FortoGraphy",
+          "url": "https://github.com/FortoGraphy"
+        },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/39263?s=40&v=4",
-          "name": "echelon",
-          "url": "https://github.com/echelon"
+          "avatar": "https://avatars.githubusercontent.com/u/41591815?s=40&v=4",
+          "name": "Illumye",
+          "url": "https://github.com/Illumye"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/153173854?s=40&v=4",
-          "name": "FredApps",
-          "url": "https://github.com/FredApps"
+          "avatar": "https://avatars.githubusercontent.com/u/1025552?s=40&v=4",
+          "name": "limburatorul",
+          "url": "https://github.com/limburatorul"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/67543387?s=40&v=4",
-          "name": "aiongg",
-          "url": "https://github.com/aiongg"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/271991477?s=40&v=4",
-          "name": "vangel76",
-          "url": "https://github.com/vangel76"
+          "avatar": "https://avatars.githubusercontent.com/u/273751266?s=40&v=4",
+          "name": "BiparJoy",
+          "url": "https://github.com/BiparJoy"
         }
       ]
     },
     {
-      "title": "fyakovlev/avira-password-manager-pro",
-      "url": "https://github.com/fyakovlev/avira-password-manager-pro",
-      "description": "For individuals managing credentials across devices, Avira Password Manager Pro stores logins in an encrypted vault and syncs them automatically.",
+      "title": "antithesishq/bombadil",
+      "url": "https://github.com/antithesishq/bombadil",
+      "description": "Property-based testing for web and terminal UIs",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "141",
-      "forks": "0",
-      "addStars": "11",
-      "contributors": [],
-      "source": "trendshift"
+      "stars": "4,624",
+      "forks": "163",
+      "addStars": "62",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1464328?s=40&v=4",
+          "name": "owickstrom",
+          "url": "https://github.com/owickstrom"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/48220549?s=40&v=4",
+          "name": "Uzaaft",
+          "url": "https://github.com/Uzaaft"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/62216305?s=40&v=4",
+          "name": "ink7047",
+          "url": "https://github.com/ink7047"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/105722?s=40&v=4",
+          "name": "ulsa",
+          "url": "https://github.com/ulsa"
+        }
+      ]
     },
     {
-      "title": "HuhDept/WinRust",
-      "url": "https://github.com/HuhDept/WinRust",
-      "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+      "title": "jub0t/Concat",
+      "url": "https://github.com/jub0t/Concat",
+      "description": "The open-source CapCut alternative (with MCP).",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "21,836",
-      "forks": "1,362",
-      "addStars": "22",
-      "contributors": [],
-      "source": "trendshift"
+      "stars": "31,272",
+      "forks": "3,809",
+      "addStars": "427",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/57962439?s=40&v=4",
+          "name": "jub0t",
+          "url": "https://github.com/jub0t"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/390212?s=40&v=4",
+          "name": "Domica",
+          "url": "https://github.com/Domica"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81857005?s=40&v=4",
+          "name": "marcinx98x",
+          "url": "https://github.com/marcinx98x"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+          "name": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        }
+      ]
     },
     {
       "title": "kajisho5/ffmpeg-skill",
@@ -357,225 +328,205 @@
       "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "19,762",
-      "forks": "1,648",
-      "addStars": "17",
+      "stars": "19,956",
+      "forks": "1,606",
+      "addStars": "429",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/20648875?s=40&v=4",
+          "name": "kajisho5",
+          "url": "https://github.com/kajisho5"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/128294874?s=40&v=4",
+          "name": "Ethereal49",
+          "url": "https://github.com/Ethereal49"
+        }
+      ]
+    },
+    {
+      "title": "alphaXiv/OpenResearch",
+      "url": "https://github.com/alphaXiv/OpenResearch",
+      "description": "Turn your coding agents into research agents",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "9,899",
+      "forks": "730",
+      "addStars": "113",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/79390398?s=40&v=4",
+          "name": "sox8502",
+          "url": "https://github.com/sox8502"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/24465214?s=40&v=4",
+          "name": "small-angel",
+          "url": "https://github.com/small-angel"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/135627999?s=40&v=4",
+          "name": "myles332",
+          "url": "https://github.com/myles332"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/34905129?s=40&v=4",
+          "name": "rehaanahmad2013",
+          "url": "https://github.com/rehaanahmad2013"
+        }
+      ]
+    },
+    {
+      "title": "openai/codex",
+      "url": "https://github.com/openai/codex",
+      "description": "Coding agent that runs in your terminal",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "140,929",
+      "forks": "22,346",
+      "addStars": "144",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/230027070?s=40&v=4",
+          "name": "jif-oai",
+          "url": "https://github.com/jif-oai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/223546144?s=40&v=4",
+          "name": "etraut-openai",
+          "url": "https://github.com/etraut-openai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/655869?s=40&v=4",
+          "name": "bolinfest",
+          "url": "https://github.com/bolinfest"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/219906144?s=40&v=4",
+          "name": "aibrahim-oai",
+          "url": "https://github.com/aibrahim-oai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/204937752?s=40&v=4",
+          "name": "pakrym-oai",
+          "url": "https://github.com/pakrym-oai"
+        }
+      ]
+    },
+    {
+      "title": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "134,877",
+      "forks": "8,270",
+      "addStars": "937",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/43004?s=40&v=4",
+          "name": "pbakaus",
+          "url": "https://github.com/pbakaus"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/32850166?s=40&v=4",
+          "name": "abdulwahabone",
+          "url": "https://github.com/abdulwahabone"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+          "name": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        }
+      ]
+    },
+    {
+      "title": "AprilNEA/OpenLogi",
+      "url": "https://github.com/AprilNEA/OpenLogi",
+      "description": "⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++. No account, no telemetry.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "28,232",
+      "forks": "1,176",
+      "addStars": "78",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/37977109?s=40&v=4",
+          "name": "AprilNEA",
+          "url": "https://github.com/AprilNEA"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/18271248?s=40&v=4",
+          "name": "davidbudnick",
+          "url": "https://github.com/davidbudnick"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/110493509?s=40&v=4",
+          "name": "4ni1ak",
+          "url": "https://github.com/4ni1ak"
+        }
+      ]
+    },
+    {
+      "title": "iagoesteevezz/toysRust",
+      "url": "https://github.com/iagoesteevezz/toysRust",
+      "description": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "469",
+      "forks": "3",
+      "addStars": "315",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "Cafekery/Coffee",
-      "url": "https://github.com/Cafekery/Coffee",
-      "description": "A Rust UI framework for macOS and iOS",
+      "title": "juspay/hyperswitch",
+      "url": "https://github.com/juspay/hyperswitch",
+      "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "102",
-      "forks": "1",
-      "addStars": "7",
+      "stars": "47,381",
+      "forks": "7,931",
+      "addStars": "288",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "nadezhdahuang2005/ppsspp-gold-1-18",
-      "url": "https://github.com/nadezhdahuang2005/ppsspp-gold-1-18",
-      "description": "PPSSPP Gold 1.18 is a PlayStation Portable emulator that runs PSP games on Windows at higher resolution than the original hardware.",
+      "title": "Koimsurai/Arke",
+      "url": "https://github.com/Koimsurai/Arke",
+      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "154",
-      "forks": "0",
-      "addStars": "10",
+      "stars": "34,142",
+      "forks": "1,313",
+      "addStars": "427",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "rocha492/scanfont-5-fontlab",
-      "url": "https://github.com/rocha492/scanfont-5-fontlab",
-      "description": "Fontlab's Scanfont 5 converts scanned lettering and drawings into editable font outlines, with auto-tracing and manual point cleanup, running as a Windows utility for type designers.",
+      "title": "anefzaoui/misterdownloadmanager",
+      "url": "https://github.com/anefzaoui/misterdownloadmanager",
+      "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "154",
-      "forks": "0",
-      "addStars": "10",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "Cachebignet8552/eset-nod32-antivirus-18",
-      "url": "https://github.com/Cachebignet8552/eset-nod32-antivirus-18",
-      "description": "Scans files, memory, and network traffic in real time with signature and behavior-based detection in the Windows antivirus ESET NOD32 Antivirus 18.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "145",
-      "forks": "0",
-      "addStars": "10",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "softleafstone78/foobar2000-foo-dsp-vst",
-      "url": "https://github.com/softleafstone78/foobar2000-foo-dsp-vst",
-      "description": "Foo Dsp Vst is a foobar2000 component that hosts VST DSP plugins on Windows. Supports chained VST effects, real-time audio processing, and preset management.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "158",
-      "forks": "0",
-      "addStars": "10",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "manoj-xu/aomei-backupper-network",
-      "url": "https://github.com/manoj-xu/aomei-backupper-network",
-      "description": "Aomei Backupper Network; centralized disk imaging and backup management for Windows desktop; network-wide image deployment, scheduled backups and bare-metal restore. IT administrators.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "159",
-      "forks": "0",
-      "addStars": "10",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "DEEIX-AI/Winc",
-      "url": "https://github.com/DEEIX-AI/Winc",
-      "description": "winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "10,056",
-      "forks": "775",
-      "addStars": "16",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "gelenmedya/rustyfiles",
-      "url": "https://github.com/gelenmedya/rustyfiles",
-      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "28,363",
-      "forks": "1,773",
-      "addStars": "16",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "sunmodza/picgrep",
-      "url": "https://github.com/sunmodza/picgrep",
-      "description": "Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "300",
-      "forks": "1",
-      "addStars": "12",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "Svetlli/movavi-slideshow-maker-pro-9",
-      "url": "https://github.com/Svetlli/movavi-slideshow-maker-pro-9",
-      "description": "Movavi Slideshow Maker Pro 9 is the company's slideshow editor for Windows users, combining timeline-based slide assembly with built-in music and transition libraries.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "140",
-      "forks": "0",
-      "addStars": "9",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "SouthNet1989/andyroid-emulator",
-      "url": "https://github.com/SouthNet1989/andyroid-emulator",
-      "description": "Andyroid is an Android emulator that runs Android apps and games on Windows using a virtualized device with keyboard and mouse mapping.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "144",
-      "forks": "0",
-      "addStars": "9",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "craigjain/lumion-2026-pro",
-      "url": "https://github.com/craigjain/lumion-2026-pro",
-      "description": "Renders photorealistic architectural scenes with real-time ray tracing, shadows and global illumination in the Windows app Lumion 2026 Pro.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "141",
-      "forks": "0",
-      "addStars": "9",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "elifbel98/suitcase-attache-5",
-      "url": "https://github.com/elifbel98/suitcase-attache-5",
-      "description": "Suitcase Attache 5 is a file archiving utility that packs and extracts folders into compressed archives on Windows.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "162",
-      "forks": "0",
-      "addStars": "9",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "Skyshortcloud886/smartdriverupdater-pro",
-      "url": "https://github.com/Skyshortcloud886/smartdriverupdater-pro",
-      "description": "Smartdriverupdater Pro; device driver update manager for Windows desktop; scans for outdated drivers, matches hardware IDs to vendor packages, schedules updates and keeps rollback logs. IT admins and support technicians.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "155",
-      "forks": "0",
-      "addStars": "9",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "realbuildbear7631/moho-debut-14",
-      "url": "https://github.com/realbuildbear7631/moho-debut-14",
-      "description": "Moho Debut 14 is 2D animation software for beginners that rigs characters and exports finished cartoons as video files.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "162",
-      "forks": "0",
-      "addStars": "9",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "nune5anjali3/indigo-renderer-5",
-      "url": "https://github.com/nune5anjali3/indigo-renderer-5",
-      "description": "Indigo Renderer 5 continues the physical renderer's path-traced workflow for Windows scene artists, adding GPU acceleration and a real-time denoiser for final frame output.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "159",
-      "forks": "0",
-      "addStars": "9",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "Stonemerge/axure-rp-11-team",
-      "url": "https://github.com/Stonemerge/axure-rp-11-team",
-      "description": "For UX teams prototyping desktop apps, Axure RP 11 Team is the Windows tool that builds interactive wireframes and shares them for review.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "161",
-      "forks": "0",
-      "addStars": "9",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "GhoshShyam6632/apowersoft-screenshot-pro",
-      "url": "https://github.com/GhoshShyam6632/apowersoft-screenshot-pro",
-      "description": "For Windows users capturing and annotating screenshots, Apowersoft Screenshot Pro captures screen regions and edits them with built-in markup tools.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "160",
-      "forks": "0",
-      "addStars": "9",
+      "stars": "28,822",
+      "forks": "2,379",
+      "addStars": "261",
       "contributors": [],
       "source": "trendshift"
     },
@@ -585,9 +536,201 @@
       "description": "World's first open-source enterprise world model.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "8,324",
-      "forks": "1,755",
-      "addStars": "13",
+      "stars": "8,510",
+      "forks": "1,788",
+      "addStars": "189",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "kaoticon/qlens",
+      "url": "https://github.com/kaoticon/qlens",
+      "description": "QLens Community (qlens)",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "207",
+      "forks": "46",
+      "addStars": "128",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "Fanglei-Liu/Sash",
+      "url": "https://github.com/Fanglei-Liu/Sash",
+      "description": "High-performance, Windows-native tools for AI coding agents. Accelerate command execution, code search and edit verification with reliable argument handling, reusable command output and encoding-aware search. Built in Rust, with a native CLI and read-only MCP server.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "369",
+      "forks": "43",
+      "addStars": "97",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "46,984",
+      "forks": "1,477",
+      "addStars": "531",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "DEEIX-AI/Winc",
+      "url": "https://github.com/DEEIX-AI/Winc",
+      "description": "winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "10,267",
+      "forks": "775",
+      "addStars": "244",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "gelenmedya/rustyfiles",
+      "url": "https://github.com/gelenmedya/rustyfiles",
+      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "28,585",
+      "forks": "1,773",
+      "addStars": "275",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "exoharness/firecracker-macos",
+      "url": "https://github.com/exoharness/firecracker-macos",
+      "description": "Firecracker as a native macOS process on Apple Silicon, for development",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "114",
+      "forks": "1",
+      "addStars": "101",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "s1dashu/quiet-md",
+      "url": "https://github.com/s1dashu/quiet-md",
+      "description": "Quiet — beautiful, lightweight, high-performance local notes, built in Rust. Made for people and agents to work together. Native Rust + GPUI for macOS, Windows and Linux; your notes are plain files you own, with optional self-hostable sync.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "5,345",
+      "forks": "464",
+      "addStars": "122",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "Cafekery/Coffee",
+      "url": "https://github.com/Cafekery/Coffee",
+      "description": "A Rust UI framework for macOS and iOS",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "173",
+      "forks": "1",
+      "addStars": "71",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "14,555",
+      "forks": "1,509",
+      "addStars": "330",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "fr4gout/glide",
+      "url": "https://github.com/fr4gout/glide",
+      "description": "A mouse cursor for Windows that glides, made of liquid glass, metal, ink or clay. Built with Rust.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "258",
+      "forks": "7",
+      "addStars": "67",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "singhzhao/wise-disk-cleaner-pro",
+      "url": "https://github.com/singhzhao/wise-disk-cleaner-pro",
+      "description": "For home users maintaining aging PCs, Wise Disk Cleaner Pro removes junk files and frees disk space so systems stay responsive.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "196",
+      "forks": "0",
+      "addStars": "66",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "nassim-arifette/mobile-runner",
+      "url": "https://github.com/nassim-arifette/mobile-runner",
+      "description": "Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "1,489",
+      "forks": "196",
+      "addStars": "147",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "longwallace22/easeus-todo-backup-home-14",
+      "url": "https://github.com/longwallace22/easeus-todo-backup-home-14",
+      "description": "Easeus Todo Backup Home 14 is backup software for Windows that creates full, incremental, and differential disk images and restores them when data is lost.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "216",
+      "forks": "0",
+      "addStars": "64",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "halima-cetin/flickr-desktop-uploader",
+      "url": "https://github.com/halima-cetin/flickr-desktop-uploader",
+      "description": "For photographers archiving shoots locally, Flickr Desktop Uploader is the Windows app that sends folders of photos to Flickr and tracks each upload.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "205",
+      "forks": "0",
+      "addStars": "64",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "wibowomohan2073/easeus-todo-pctrans-pro",
+      "url": "https://github.com/wibowomohan2073/easeus-todo-pctrans-pro",
+      "description": "Migrates installed programs, files and settings to new hardware while preserving application registrations in the Windows tool Easeus Todo Pctrans Pro.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "193",
+      "forks": "0",
+      "addStars": "63",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "putraxu/comodo-antivirus-free",
+      "url": "https://github.com/putraxu/comodo-antivirus-free",
+      "description": "Scans files, downloads and running processes in real time and blocks threats on Windows with Comodo Antivirus Free.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "211",
+      "forks": "0",
+      "addStars": "63",
       "contributors": [],
       "source": "trendshift"
     }

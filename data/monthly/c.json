@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Monthly Trending",
   "description": "Monthly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 01:11:35 GMT",
+  "pubDate": "Fri, 01 Jan 2027 12:10:07 GMT",
   "items": [
     {
       "title": "Gamer92000/echo-dot-assist",
@@ -10,8 +10,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,838",
-      "forks": "430",
+      "stars": "4,870",
+      "forks": "433",
       "addStars": "3,230",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "159,832",
-      "forks": "14,618",
+      "stars": "159,882",
+      "forks": "14,624",
       "addStars": "3,925",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,397",
+      "stars": "25,413",
       "forks": "2,492",
       "addStars": "991",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "Simple DirectMedia Layer",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "17,341",
+      "stars": "17,340",
       "forks": "3,288",
       "addStars": "282",
       "contributors": [
@@ -158,8 +158,8 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "28,212",
-      "forks": "1,656",
+      "stars": "28,213",
+      "forks": "1,658",
       "addStars": "423",
       "contributors": [
         {
@@ -195,8 +195,8 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,285",
-      "forks": "352",
+      "stars": "2,295",
+      "forks": "356",
       "addStars": "901",
       "contributors": [
         {
@@ -232,7 +232,7 @@
       "description": "Source code for Oracle VirtualBox",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,786",
+      "stars": "1,787",
       "forks": "450",
       "addStars": "274",
       "contributors": [
@@ -269,8 +269,8 @@
       "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "914",
-      "forks": "128",
+      "stars": "918",
+      "forks": "130",
       "addStars": "367",
       "contributors": [
         {
@@ -301,13 +301,50 @@
       ]
     },
     {
+      "title": "microsoft/PowerToys",
+      "url": "https://github.com/microsoft/PowerToys",
+      "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "143,387",
+      "forks": "8,818",
+      "addStars": "2,172",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1462282?s=40&v=4",
+          "name": "crutkas",
+          "url": "https://github.com/crutkas"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1169912?s=40&v=4",
+          "name": "bao-qian",
+          "url": "https://github.com/bao-qian"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9866362?s=40&v=4",
+          "name": "niels9001",
+          "url": "https://github.com/niels9001"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1725475?s=40&v=4",
+          "name": "qianlifeng",
+          "url": "https://github.com/qianlifeng"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26118718?s=40&v=4",
+          "name": "jaimecbernardo",
+          "url": "https://github.com/jaimecbernardo"
+        }
+      ]
+    },
+    {
       "title": "git/git",
       "url": "https://github.com/git/git",
       "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "65,056",
-      "forks": "28,803",
+      "stars": "65,065",
+      "forks": "28,804",
       "addStars": "701",
       "contributors": [
         {
@@ -343,8 +380,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,995",
-      "forks": "13,877",
+      "stars": "30,003",
+      "forks": "13,882",
       "addStars": "635",
       "contributors": [
         {
@@ -375,86 +412,12 @@
       ]
     },
     {
-      "title": "microsoft/PowerToys",
-      "url": "https://github.com/microsoft/PowerToys",
-      "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "143,357",
-      "forks": "8,816",
-      "addStars": "2,172",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1462282?s=40&v=4",
-          "name": "crutkas",
-          "url": "https://github.com/crutkas"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1169912?s=40&v=4",
-          "name": "bao-qian",
-          "url": "https://github.com/bao-qian"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9866362?s=40&v=4",
-          "name": "niels9001",
-          "url": "https://github.com/niels9001"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1725475?s=40&v=4",
-          "name": "qianlifeng",
-          "url": "https://github.com/qianlifeng"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26118718?s=40&v=4",
-          "name": "jaimecbernardo",
-          "url": "https://github.com/jaimecbernardo"
-        }
-      ]
-    },
-    {
-      "title": "madler/zlib",
-      "url": "https://github.com/madler/zlib",
-      "description": "A massively spiffy yet delicately unobtrusive compression library.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "7,484",
-      "forks": "2,974",
-      "addStars": "216",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/240717?s=40&v=4",
-          "name": "madler",
-          "url": "https://github.com/madler"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1364432?s=40&v=4",
-          "name": "nmoinvaz",
-          "url": "https://github.com/nmoinvaz"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/58823072?s=40&v=4",
-          "name": "reytchison",
-          "url": "https://github.com/reytchison"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/69324626?s=40&v=4",
-          "name": "Chi-Iroh",
-          "url": "https://github.com/Chi-Iroh"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3234522?s=40&v=4",
-          "name": "DimitriPapadopoulos",
-          "url": "https://github.com/DimitriPapadopoulos"
-        }
-      ]
-    },
-    {
       "title": "tr4m0ryp/tr4mpass",
       "url": "https://github.com/tr4m0ryp/tr4mpass",
       "description": "Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,142",
+      "stars": "2,145",
       "forks": "532",
       "addStars": "558",
       "contributors": [
@@ -481,7 +444,7 @@
       "description": "Cross-platform asynchronous I/O",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "27,427",
+      "stars": "27,426",
       "forks": "4,072",
       "addStars": "84",
       "contributors": [
@@ -513,24 +476,39 @@
       ]
     },
     {
-      "title": "Dr-TSNG/ZygiskNext",
-      "url": "https://github.com/Dr-TSNG/ZygiskNext",
-      "description": "Standalone implementation of Zygisk",
+      "title": "HandBrake/HandBrake",
+      "url": "https://github.com/HandBrake/HandBrake",
+      "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "11,944",
-      "forks": "654",
-      "addStars": "758",
+      "stars": "25,711",
+      "forks": "1,822",
+      "addStars": "562",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/56485584?s=40&v=4",
-          "name": "5ec1cff",
-          "url": "https://github.com/5ec1cff"
+          "avatar": "https://avatars.githubusercontent.com/u/628593?s=40&v=4",
+          "name": "sr55",
+          "url": "https://github.com/sr55"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/52071314?s=40&v=4",
-          "name": "Dr-TSNG",
-          "url": "https://github.com/Dr-TSNG"
+          "avatar": "https://avatars.githubusercontent.com/u/709720?s=40&v=4",
+          "name": "jstebbins",
+          "url": "https://github.com/jstebbins"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4305519?s=40&v=4",
+          "name": "galad87",
+          "url": "https://github.com/galad87"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/70239?s=40&v=4",
+          "name": "bradleysepos",
+          "url": "https://github.com/bradleysepos"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/374913?s=40&v=4",
+          "name": "jbrjake",
+          "url": "https://github.com/jbrjake"
         }
       ]
     },
@@ -540,7 +518,7 @@
       "description": "anti-dpi software",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "7,148",
+      "stars": "7,151",
       "forks": "356",
       "addStars": "669",
       "contributors": [
@@ -572,88 +550,14 @@
       ]
     },
     {
-      "title": "HandBrake/HandBrake",
-      "url": "https://github.com/HandBrake/HandBrake",
-      "description": "HandBrake's development repository",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "25,698",
-      "forks": "1,821",
-      "addStars": "562",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/628593?s=40&v=4",
-          "name": "sr55",
-          "url": "https://github.com/sr55"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/709720?s=40&v=4",
-          "name": "jstebbins",
-          "url": "https://github.com/jstebbins"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4305519?s=40&v=4",
-          "name": "galad87",
-          "url": "https://github.com/galad87"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/70239?s=40&v=4",
-          "name": "bradleysepos",
-          "url": "https://github.com/bradleysepos"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/374913?s=40&v=4",
-          "name": "jbrjake",
-          "url": "https://github.com/jbrjake"
-        }
-      ]
-    },
-    {
-      "title": "henrypp/memreduct",
-      "url": "https://github.com/henrypp/memreduct",
-      "description": "Lightweight real-time memory management application to monitor and clean system memory on your computer.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "12,019",
-      "forks": "672",
-      "addStars": "655",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3902025?s=40&v=4",
-          "name": "henrypp",
-          "url": "https://github.com/henrypp"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9822340?s=40&v=4",
-          "name": "tony8077616",
-          "url": "https://github.com/tony8077616"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/38822500?s=40&v=4",
-          "name": "KOZ39",
-          "url": "https://github.com/KOZ39"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10962709?s=40&v=4",
-          "name": "StoyanDimitrov",
-          "url": "https://github.com/StoyanDimitrov"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/28815455?s=40&v=4",
-          "name": "Marian-SK",
-          "url": "https://github.com/Marian-SK"
-        }
-      ]
-    },
-    {
       "title": "anomalyco/blood",
       "url": "https://github.com/anomalyco/blood",
       "description": "A stupidly fast language for building anything.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "32,486",
+      "stars": "33,464",
       "forks": "1,564",
-      "addStars": "103",
+      "addStars": "1,195",
       "contributors": [],
       "source": "trendshift"
     },
@@ -663,9 +567,33 @@
       "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,360",
+      "stars": "4,732",
       "forks": "467",
-      "addStars": "26",
+      "addStars": "437",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "anomalyco/blood-sound",
+      "url": "https://github.com/anomalyco/blood-sound",
+      "description": "A code-first sound studio written in Blood",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "149",
+      "forks": "2",
+      "addStars": "95",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "donnascottp228/mempeek",
+      "url": "https://github.com/donnascottp228/mempeek",
+      "description": "Fast, zero-dependency CLI utility for inspecting process memory maps and system metrics in C11 & Rust.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "137",
+      "forks": "0",
+      "addStars": "68",
       "contributors": [],
       "source": "trendshift"
     },
@@ -675,21 +603,57 @@
       "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "20,863",
+      "stars": "20,979",
       "forks": "1,717",
-      "addStars": "10",
+      "addStars": "146",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "torvalds/linux",
-      "url": "https://github.com/torvalds/linux",
-      "description": "Linux kernel source tree",
+      "title": "RoanBrand/espix",
+      "url": "https://github.com/RoanBrand/espix",
+      "description": "A Unix(-like) kernel/runtime environment for ESP32, built on ESP-IDF.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "258,563",
-      "forks": "64,143",
-      "addStars": "9",
+      "stars": "209",
+      "forks": "18",
+      "addStars": "78",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "anomalyco/switchblade",
+      "url": "https://github.com/anomalyco/switchblade",
+      "description": "A native keyboard launcher for macOS and Linux, written in Blood.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "1,208",
+      "forks": "98",
+      "addStars": "122",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "kbeckmann/esp32-multiband-sdr",
+      "url": "https://github.com/kbeckmann/esp32-multiband-sdr",
+      "description": "SDR receiver for the ESP32-C6, 363-492, 713-972, 1071-1461 and 1800-7321 MHz.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "147",
+      "forks": "10",
+      "addStars": "48",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "zerb-ash/Bloody",
+      "url": "https://github.com/zerb-ash/Bloody",
+      "description": "File manager and notepad for Windows, written in Blood",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "80",
+      "forks": "1",
+      "addStars": "32",
       "contributors": [],
       "source": "trendshift"
     },
@@ -699,45 +663,33 @@
       "description": "Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,474",
+      "stars": "25,521",
       "forks": "2,626",
-      "addStars": "9",
+      "addStars": "60",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "jqlang/jq",
-      "url": "https://github.com/jqlang/jq",
-      "description": "Command-line JSON processor",
+      "title": "torvalds/linux",
+      "url": "https://github.com/torvalds/linux",
+      "description": "Linux kernel source tree",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "36,597",
-      "forks": "5,477",
-      "addStars": "7",
+      "stars": "258,606",
+      "forks": "64,165",
+      "addStars": "59",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "knutwurst/ps5-patchdl",
-      "url": "https://github.com/knutwurst/ps5-patchdl",
-      "description": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
+      "title": "2252scyii/talpo",
+      "url": "https://github.com/2252scyii/talpo",
+      "description": "On-device voice input for macOS. Hold to dictate in nine languages, release, then click a text field to paste.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "609",
-      "forks": "30",
-      "addStars": "6",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "ventoy/Ventoy",
-      "url": "https://github.com/ventoy/Ventoy",
-      "description": "A new bootable USB solution.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "82,775",
-      "forks": "5,539",
-      "addStars": "5",
+      "stars": "64",
+      "forks": "0",
+      "addStars": "15",
       "contributors": [],
       "source": "trendshift"
     },
@@ -747,45 +699,9 @@
       "description": "Mirror of https://git.ffmpeg.org/ffmpeg.git",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "71,372",
-      "forks": "13,902",
-      "addStars": "5",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "naxlang/nax",
-      "url": "https://github.com/naxlang/nax",
-      "description": "The Nax Programming Language",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "2,265",
-      "forks": "72",
-      "addStars": "4",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "0xFlan/flan-saves",
-      "url": "https://github.com/0xFlan/flan-saves",
-      "description": "Save editor for PS5 and PS4 saves that runs on the console. Firmware 14.42.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "112",
-      "forks": "1",
-      "addStars": "4",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "TrustedComputingGroup/TPM",
-      "url": "https://github.com/TrustedComputingGroup/TPM",
-      "description": "TCG Trusted Platform Module",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "68",
-      "forks": "32",
-      "addStars": "1",
+      "stars": "71,418",
+      "forks": "13,933",
+      "addStars": "58",
       "contributors": [],
       "source": "trendshift"
     },
@@ -795,69 +711,69 @@
       "description": "Final Fantasy VI: bit-exact decompilation",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "145",
+      "stars": "168",
       "forks": "2",
-      "addStars": "3",
+      "addStars": "26",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "sthifen/Oot-GonDog",
-      "url": "https://github.com/sthifen/Oot-GonDog",
-      "description": "Zelda OoT (Switch 2) en Switch 1: trabajo conjunto de sthifen y gonplop, basado en Ounce2NX",
+      "title": "Spidermonkey1234/gleam-os",
+      "url": "https://github.com/Spidermonkey1234/gleam-os",
+      "description": "GleamOS by Gleam Studios — 350 MB RAM Liquid Glass OS (Debian 13 + Wayland) that revives old PCs and runs Windows .EXE, Android .APK, macOS .DMG & Linux apps. 100% Free & Open Source.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "111",
-      "forks": "2",
-      "addStars": "3",
+      "stars": "969",
+      "forks": "99",
+      "addStars": "39",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "SamiEnazi/infamous-port",
-      "url": "https://github.com/SamiEnazi/infamous-port",
-      "description": "inFAMOUS (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilation, Vulkan). No game files included.",
+      "title": "promptnpray/zelda-a-link-to-the-past-3d-remaster",
+      "url": "https://github.com/promptnpray/zelda-a-link-to-the-past-3d-remaster",
+      "description": "A Link to the Past as a real 3D world with pixel art characters (HD-2D). Fan mod, contains no game data.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "199",
-      "forks": "0",
-      "addStars": "3",
+      "stars": "247",
+      "forks": "17",
+      "addStars": "33",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "ReBIOS-Project/ReBIOS",
-      "url": "https://github.com/ReBIOS-Project/ReBIOS",
-      "description": "Get legacy BIOS back on UEFI only systems!",
+      "title": "v0idwalker-ai855/v0idFPS",
+      "url": "https://github.com/v0idwalker-ai855/v0idFPS",
+      "description": "Lifts the 30 FPS limit of PS4 and PS5 games on a PS5 with homebrew. One method for all games, app under Media, 20 languages. Accepts 1.00 to 14.42 (tested only on 14.23, other versions not confirmed yet). Reports welcome.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "368",
-      "forks": "25",
-      "addStars": "3",
+      "stars": "72",
+      "forks": "1",
+      "addStars": "14",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "aurora-silicon/Glass",
-      "url": "https://github.com/aurora-silicon/Glass",
-      "description": "Windows on Apple Silicon",
+      "title": "YCX81/z8-extended",
+      "url": "https://github.com/YCX81/z8-extended",
+      "description": "Modular Pure-EL1 firmware extensions for Nikon Z8 (C 4.71): Core 2 HD Sub-NPU, VIP Face Priority, Optical HDF & Film Grain, Dual-Pipeline S&Q, 64 Picture Control Slots, Live Photo, Portrait Video, and external NFP v0.5.2 compatibility.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "681",
-      "forks": "43",
-      "addStars": "3",
+      "stars": "91",
+      "forks": "11",
+      "addStars": "10",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "Fenix46/kstuff-ng-14.xx",
-      "url": "https://github.com/Fenix46/kstuff-ng-14.xx",
-      "description": "PS5 14.23 kstuff-ng no-TF (history from mja00/kstuff-ng feat/14.00-no-tf) + 14.23 fixes/diagnostics",
+      "title": "knutwurst/ps5-patchdl",
+      "url": "https://github.com/knutwurst/ps5-patchdl",
+      "description": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "639",
-      "forks": "50",
-      "addStars": "3",
+      "stars": "634",
+      "forks": "30",
+      "addStars": "29",
       "contributors": [],
       "source": "trendshift"
     },
@@ -867,45 +783,45 @@
       "description": "ehviewer，用爱发电，快乐前行",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "31,181",
-      "forks": "853",
-      "addStars": "3",
+      "stars": "31,207",
+      "forks": "854",
+      "addStars": "31",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "igawa6/peanuts-native",
-      "url": "https://github.com/igawa6/peanuts-native",
+      "title": "obsproject/obs-studio",
+      "url": "https://github.com/obsproject/obs-studio",
+      "description": "OBS Studio - Free and open source software for live streaming and screen recording",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "82,096",
+      "forks": "12,185",
+      "addStars": "30",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "SamiEnazi/infamous-port",
+      "url": "https://github.com/SamiEnazi/infamous-port",
+      "description": "inFAMOUS (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilation, Vulkan). No game files included.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "221",
+      "forks": "0",
+      "addStars": "25",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "fangjiejiee/xiaomi-pad-6pro-2-macos",
+      "url": "https://github.com/fangjiejiee/xiaomi-pad-6pro-2-macos",
       "description": "",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,534",
-      "forks": "598",
-      "addStars": "3",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "wudingjian/waveshare-s3-rlcd-4.2",
-      "url": "https://github.com/wudingjian/waveshare-s3-rlcd-4.2",
-      "description": "学生AI 智能伴学机（AI语音/作业/打卡/Memos/天气/番茄钟）微雪ESP32-S3-RLCD-4.2",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "93",
-      "forks": "9",
-      "addStars": "2",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "ClusterM/wg-obfuscator",
-      "url": "https://github.com/ClusterM/wg-obfuscator",
-      "description": "WireGuard Obfuscator - simple obfuscator for WireGuard. Useful if your ISP/government blocks WireGuard traffic.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "1,107",
-      "forks": "76",
-      "addStars": "2",
+      "stars": "132",
+      "forks": "17",
+      "addStars": "21",
       "contributors": [],
       "source": "trendshift"
     }

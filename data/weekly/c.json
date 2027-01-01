@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Weekly Trending",
   "description": "Weekly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 01:11:35 GMT",
+  "pubDate": "Fri, 01 Jan 2027 12:10:07 GMT",
   "items": [
     {
       "title": "Gamer92000/echo-dot-assist",
@@ -10,8 +10,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,838",
-      "forks": "430",
+      "stars": "4,870",
+      "forks": "433",
       "addStars": "1,532",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,142",
+      "stars": "2,145",
       "forks": "532",
       "addStars": "331",
       "contributors": [
@@ -69,50 +69,13 @@
       ]
     },
     {
-      "title": "ESPARGOS/esp-sdr",
-      "url": "https://github.com/ESPARGOS/esp-sdr",
-      "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "2,285",
-      "forks": "352",
-      "addStars": "258",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1311964?s=40&v=4",
-          "name": "Jeija",
-          "url": "https://github.com/Jeija"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/12879385?s=40&v=4",
-          "name": "14sea",
-          "url": "https://github.com/14sea"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16337823?s=40&v=4",
-          "name": "zodoczi",
-          "url": "https://github.com/zodoczi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5267490?s=40&v=4",
-          "name": "iamzoumao",
-          "url": "https://github.com/iamzoumao"
-        }
-      ]
-    },
-    {
       "title": "opa334/Dopamine",
       "url": "https://github.com/opa334/Dopamine",
       "description": "Dopamine is a semi-untethered jailbreak for iOS 15 to 26(.0.1)",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "7,846",
-      "forks": "6,664",
+      "stars": "7,861",
+      "forks": "6,669",
       "addStars": "159",
       "contributors": [
         {
@@ -143,182 +106,39 @@
       ]
     },
     {
-      "title": "apache/nuttx",
-      "url": "https://github.com/apache/nuttx",
-      "description": "Apache NuttX is a mature, real-time embedded operating system (RTOS)",
+      "title": "ESPARGOS/esp-sdr",
+      "url": "https://github.com/ESPARGOS/esp-sdr",
+      "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,196",
-      "forks": "1,872",
-      "addStars": "15",
+      "stars": "2,295",
+      "forks": "356",
+      "addStars": "258",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/7749654?s=40&v=4",
-          "name": "gregory-nutt",
-          "url": "https://github.com/gregory-nutt"
+          "avatar": "https://avatars.githubusercontent.com/u/1311964?s=40&v=4",
+          "name": "Jeija",
+          "url": "https://github.com/Jeija"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/18066964?s=40&v=4",
-          "name": "xiaoxiang781216",
-          "url": "https://github.com/xiaoxiang781216"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6563055?s=40&v=4",
-          "name": "raiden00pl",
-          "url": "https://github.com/raiden00pl"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3879784?s=40&v=4",
-          "name": "casaroli",
-          "url": "https://github.com/casaroli"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/758493?s=40&v=4",
-          "name": "anchao",
-          "url": "https://github.com/anchao"
-        }
-      ]
-    },
-    {
-      "title": "darktable-org/darktable",
-      "url": "https://github.com/darktable-org/darktable",
-      "description": "darktable is an open source photography workflow application and raw developer",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "13,902",
-      "forks": "1,580",
-      "addStars": "97",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/467069?s=40&v=4",
-          "name": "TurboGit",
-          "url": "https://github.com/TurboGit"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1574185?s=40&v=4",
-          "name": "hanatos",
-          "url": "https://github.com/hanatos"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1624064?s=40&v=4",
-          "name": "houz",
-          "url": "https://github.com/houz"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/88600?s=40&v=4",
-          "name": "LebedevRI",
-          "url": "https://github.com/LebedevRI"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/50982232?s=40&v=4",
-          "name": "jenshannoschwalm",
-          "url": "https://github.com/jenshannoschwalm"
-        }
-      ]
-    },
-    {
-      "title": "libuv/libuv",
-      "url": "https://github.com/libuv/libuv",
-      "description": "Cross-platform asynchronous I/O",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "27,427",
-      "forks": "4,072",
-      "addStars": "31",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/275871?s=40&v=4",
-          "name": "bnoordhuis",
-          "url": "https://github.com/bnoordhuis"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/218257?s=40&v=4",
-          "name": "piscisaureus",
-          "url": "https://github.com/piscisaureus"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/317464?s=40&v=4",
-          "name": "saghul",
-          "url": "https://github.com/saghul"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/80?s=40&v=4",
-          "name": "ry",
-          "url": "https://github.com/ry"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2512748?s=40&v=4",
-          "name": "cjihrig",
-          "url": "https://github.com/cjihrig"
-        }
-      ]
-    },
-    {
-      "title": "HandBrake/HandBrake",
-      "url": "https://github.com/HandBrake/HandBrake",
-      "description": "HandBrake's development repository",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "25,698",
-      "forks": "1,821",
-      "addStars": "176",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/628593?s=40&v=4",
-          "name": "sr55",
-          "url": "https://github.com/sr55"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/709720?s=40&v=4",
-          "name": "jstebbins",
-          "url": "https://github.com/jstebbins"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4305519?s=40&v=4",
-          "name": "galad87",
-          "url": "https://github.com/galad87"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/70239?s=40&v=4",
-          "name": "bradleysepos",
-          "url": "https://github.com/bradleysepos"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/374913?s=40&v=4",
-          "name": "jbrjake",
-          "url": "https://github.com/jbrjake"
-        }
-      ]
-    },
-    {
-      "title": "drakmor/nanoDNS",
-      "url": "https://github.com/drakmor/nanoDNS",
-      "description": "Playstation 4/5 DNS proxy server",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "961",
-      "forks": "45",
-      "addStars": "191",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1344732?s=40&v=4",
-          "name": "drakmor",
-          "url": "https://github.com/drakmor"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8991621?s=40&v=4",
-          "name": "antonioacg",
-          "url": "https://github.com/antonioacg"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/29142615?s=40&v=4",
-          "name": "cobanov",
-          "url": "https://github.com/cobanov"
+          "avatar": "https://avatars.githubusercontent.com/u/12879385?s=40&v=4",
+          "name": "14sea",
+          "url": "https://github.com/14sea"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16337823?s=40&v=4",
+          "name": "zodoczi",
+          "url": "https://github.com/zodoczi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5267490?s=40&v=4",
+          "name": "iamzoumao",
+          "url": "https://github.com/iamzoumao"
         }
       ]
     },
@@ -328,7 +148,7 @@
       "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,200",
+      "stars": "1,210",
       "forks": "115",
       "addStars": "99",
       "contributors": [
@@ -360,14 +180,263 @@
       ]
     },
     {
+      "title": "effekseer/Effekseer",
+      "url": "https://github.com/effekseer/Effekseer",
+      "description": "",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "3,067",
+      "forks": "532",
+      "addStars": "213",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5775729?s=40&v=4",
+          "name": "durswd",
+          "url": "https://github.com/durswd"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1732153?s=40&v=4",
+          "name": "ueshita",
+          "url": "https://github.com/ueshita"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/59052150?s=40&v=4",
+          "name": "OmaeY",
+          "url": "https://github.com/OmaeY"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8991185?s=40&v=4",
+          "name": "lriki",
+          "url": "https://github.com/lriki"
+        }
+      ]
+    },
+    {
+      "title": "HandBrake/HandBrake",
+      "url": "https://github.com/HandBrake/HandBrake",
+      "description": "HandBrake's development repository",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "25,711",
+      "forks": "1,822",
+      "addStars": "176",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/628593?s=40&v=4",
+          "name": "sr55",
+          "url": "https://github.com/sr55"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/709720?s=40&v=4",
+          "name": "jstebbins",
+          "url": "https://github.com/jstebbins"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4305519?s=40&v=4",
+          "name": "galad87",
+          "url": "https://github.com/galad87"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/70239?s=40&v=4",
+          "name": "bradleysepos",
+          "url": "https://github.com/bradleysepos"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/374913?s=40&v=4",
+          "name": "jbrjake",
+          "url": "https://github.com/jbrjake"
+        }
+      ]
+    },
+    {
+      "title": "meta/muse-gadget-sdk",
+      "url": "https://github.com/meta/muse-gadget-sdk",
+      "description": "Open source SDK to build Muse gadgets",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "3,614",
+      "forks": "908",
+      "addStars": "162",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/37190?s=40&v=4",
+          "name": "anantn",
+          "url": "https://github.com/anantn"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/333577952?s=40&v=4",
+          "name": "jerpay-meta",
+          "url": "https://github.com/jerpay-meta"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/556530?s=40&v=4",
+          "name": "shaeberling",
+          "url": "https://github.com/shaeberling"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/188819057?s=40&v=4",
+          "name": "nozomugit",
+          "url": "https://github.com/nozomugit"
+        }
+      ]
+    },
+    {
+      "title": "libuv/libuv",
+      "url": "https://github.com/libuv/libuv",
+      "description": "Cross-platform asynchronous I/O",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "27,426",
+      "forks": "4,072",
+      "addStars": "31",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/275871?s=40&v=4",
+          "name": "bnoordhuis",
+          "url": "https://github.com/bnoordhuis"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/218257?s=40&v=4",
+          "name": "piscisaureus",
+          "url": "https://github.com/piscisaureus"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/317464?s=40&v=4",
+          "name": "saghul",
+          "url": "https://github.com/saghul"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/80?s=40&v=4",
+          "name": "ry",
+          "url": "https://github.com/ry"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2512748?s=40&v=4",
+          "name": "cjihrig",
+          "url": "https://github.com/cjihrig"
+        }
+      ]
+    },
+    {
+      "title": "luka-dev/mib2q-carplay-rgi",
+      "url": "https://github.com/luka-dev/mib2q-carplay-rgi",
+      "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "918",
+      "forks": "130",
+      "addStars": "144",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/43535027?s=40&v=4",
+          "name": "luka-dev",
+          "url": "https://github.com/luka-dev"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/37409593?s=40&v=4",
+          "name": "tigerblue77",
+          "url": "https://github.com/tigerblue77"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/48729601?s=40&v=4",
+          "name": "tfourj",
+          "url": "https://github.com/tfourj"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/153354288?s=40&v=4",
+          "name": "wwisheess",
+          "url": "https://github.com/wwisheess"
+        }
+      ]
+    },
+    {
+      "title": "darktable-org/darktable",
+      "url": "https://github.com/darktable-org/darktable",
+      "description": "darktable is an open source photography workflow application and raw developer",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "13,910",
+      "forks": "1,581",
+      "addStars": "97",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/467069?s=40&v=4",
+          "name": "TurboGit",
+          "url": "https://github.com/TurboGit"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1574185?s=40&v=4",
+          "name": "hanatos",
+          "url": "https://github.com/hanatos"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1624064?s=40&v=4",
+          "name": "houz",
+          "url": "https://github.com/houz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/88600?s=40&v=4",
+          "name": "LebedevRI",
+          "url": "https://github.com/LebedevRI"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/50982232?s=40&v=4",
+          "name": "jenshannoschwalm",
+          "url": "https://github.com/jenshannoschwalm"
+        }
+      ]
+    },
+    {
+      "title": "drakmor/nanoDNS",
+      "url": "https://github.com/drakmor/nanoDNS",
+      "description": "Playstation 4/5 DNS proxy server",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "966",
+      "forks": "45",
+      "addStars": "191",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1344732?s=40&v=4",
+          "name": "drakmor",
+          "url": "https://github.com/drakmor"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8991621?s=40&v=4",
+          "name": "antonioacg",
+          "url": "https://github.com/antonioacg"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/29142615?s=40&v=4",
+          "name": "cobanov",
+          "url": "https://github.com/cobanov"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
       "title": "anomalyco/blood",
       "url": "https://github.com/anomalyco/blood",
       "description": "A stupidly fast language for building anything.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "32,486",
+      "stars": "33,464",
       "forks": "1,564",
-      "addStars": "16,269",
+      "addStars": "17,361",
       "contributors": [],
       "source": "trendshift"
     },
@@ -377,9 +446,9 @@
       "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,360",
+      "stars": "4,732",
       "forks": "467",
-      "addStars": "4,329",
+      "addStars": "4,740",
       "contributors": [],
       "source": "trendshift"
     },
@@ -389,9 +458,9 @@
       "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "20,863",
+      "stars": "20,979",
       "forks": "1,717",
-      "addStars": "2,462",
+      "addStars": "2,598",
       "contributors": [],
       "source": "trendshift"
     },
@@ -401,21 +470,21 @@
       "description": "A native keyboard launcher for macOS and Linux, written in Blood.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,107",
+      "stars": "1,208",
       "forks": "98",
-      "addStars": "1,025",
+      "addStars": "1,146",
       "contributors": [],
       "source": "trendshift"
     },
     {
       "title": "Spidermonkey1234/gleam-os",
       "url": "https://github.com/Spidermonkey1234/gleam-os",
-      "description": "One desktop. Every app. Any PC. Fast liquid-glass Debian 13 Wayland OS with universal app compatibility (0 MB idle), 31 4K wallpapers, and 1-click OTA updates.",
+      "description": "GleamOS by Gleam Studios — 350 MB RAM Liquid Glass OS (Debian 13 + Wayland) that revives old PCs and runs Windows .EXE, Android .APK, macOS .DMG & Linux apps. 100% Free & Open Source.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "936",
+      "stars": "969",
       "forks": "99",
-      "addStars": "591",
+      "addStars": "629",
       "contributors": [],
       "source": "trendshift"
     },
@@ -425,9 +494,9 @@
       "description": "Chrono Trigger: bit-exact decompilation",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "481",
+      "stars": "489",
       "forks": "34",
-      "addStars": "394",
+      "addStars": "400",
       "contributors": [],
       "source": "trendshift"
     },
@@ -437,9 +506,9 @@
       "description": "A $6 ESP32-C6 and a sticker antenna on a window decode satellites — receive-only ESP-SDR extension, Starlink D2C / 5G NR / LTE / SiriusXM decoders, blind Doppler positioning, 3D WebGL2 sky UI, and opt-in multi-station collector",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "776",
+      "stars": "779",
       "forks": "134",
-      "addStars": "441",
+      "addStars": "445",
       "contributors": [],
       "source": "trendshift"
     },
@@ -449,9 +518,9 @@
       "description": "Mirror of https://git.ffmpeg.org/ffmpeg.git",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "71,372",
-      "forks": "13,902",
-      "addStars": "568",
+      "stars": "71,418",
+      "forks": "13,933",
+      "addStars": "621",
       "contributors": [],
       "source": "trendshift"
     },
@@ -461,9 +530,9 @@
       "description": "English text to speech in 254 KB, engine included. Plain C99.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "417",
+      "stars": "430",
       "forks": "44",
-      "addStars": "338",
+      "addStars": "351",
       "contributors": [],
       "source": "trendshift"
     },
@@ -473,9 +542,9 @@
       "description": "Get legacy BIOS back on UEFI only systems!",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "368",
+      "stars": "387",
       "forks": "25",
-      "addStars": "238",
+      "addStars": "259",
       "contributors": [],
       "source": "trendshift"
     },
@@ -485,9 +554,9 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "159,829",
-      "forks": "14,935",
-      "addStars": "479",
+      "stars": "159,871",
+      "forks": "14,951",
+      "addStars": "526",
       "contributors": [],
       "source": "trendshift"
     },
@@ -497,9 +566,9 @@
       "description": "Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,474",
+      "stars": "25,521",
       "forks": "2,626",
-      "addStars": "452",
+      "addStars": "507",
       "contributors": [],
       "source": "trendshift"
     },
@@ -509,9 +578,21 @@
       "description": "Linux kernel source tree",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "258,563",
-      "forks": "64,143",
-      "addStars": "453",
+      "stars": "258,606",
+      "forks": "64,165",
+      "addStars": "503",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "RoanBrand/espix",
+      "url": "https://github.com/RoanBrand/espix",
+      "description": "A Unix(-like) kernel/runtime environment for ESP32, built on ESP-IDF.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "209",
+      "forks": "18",
+      "addStars": "179",
       "contributors": [],
       "source": "trendshift"
     },
@@ -533,9 +614,9 @@
       "description": "Run 32-bit Intel Mac apps and games on Apple silicon, without Rosetta",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "343",
+      "stars": "351",
       "forks": "11",
-      "addStars": "194",
+      "addStars": "202",
       "contributors": [],
       "source": "trendshift"
     },
@@ -545,9 +626,9 @@
       "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "58,159",
-      "forks": "7,475",
-      "addStars": "342",
+      "stars": "58,175",
+      "forks": "7,485",
+      "addStars": "362",
       "contributors": [],
       "source": "trendshift"
     },
@@ -557,21 +638,9 @@
       "description": "An open radio link layer for ESP chips",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "139",
+      "stars": "147",
       "forks": "28",
-      "addStars": "135",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "jonathanmuller/NoModem",
-      "url": "https://github.com/jonathanmuller/NoModem",
-      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "12,538",
-      "forks": "1,716",
-      "addStars": "461",
+      "addStars": "144",
       "contributors": [],
       "source": "trendshift"
     },
@@ -581,9 +650,21 @@
       "description": "Arch Linux desktop as an ordinary Android app: no root, no VM, GPU accelerated on Snapdragon",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "257",
+      "stars": "261",
       "forks": "15",
-      "addStars": "197",
+      "addStars": "202",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "12,552",
+      "forks": "1,716",
+      "addStars": "478",
       "contributors": [],
       "source": "trendshift"
     },
@@ -593,45 +674,21 @@
       "description": "🩷 💘C × SDL3 × OpenGL — Three Mysterious Forces, United as One! Bong~ Bongocat!!!Don't be shy, Join Here🧸: https://discord.gg/vf8jqnattk",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,492",
+      "stars": "4,499",
       "forks": "153",
-      "addStars": "126",
+      "addStars": "133",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "theghostonline1/RDR2-PS5-PORT",
-      "url": "https://github.com/theghostonline1/RDR2-PS5-PORT",
-      "description": "Unofficial PS5 upgrade for your own PS4 copy of Red Dead Redemption 2: 60 fps, full 4K at 30, adaptive triggers and a story mode menu",
+      "title": "promptnpray/zelda-a-link-to-the-past-3d-remaster",
+      "url": "https://github.com/promptnpray/zelda-a-link-to-the-past-3d-remaster",
+      "description": "A Link to the Past as a real 3D world with pixel art characters (HD-2D). Fan mod, contains no game data.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "180",
-      "forks": "7",
-      "addStars": "116",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "UrosNikolic/bloodql",
-      "url": "https://github.com/UrosNikolic/bloodql",
-      "description": "The fastest open source database GUI. PostgreSQL, MySQL, SQLite and ClickHouse on macOS and Linux",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "408",
-      "forks": "31",
+      "stars": "247",
+      "forks": "17",
       "addStars": "198",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "PurrNet/Cheetah",
-      "url": "https://github.com/PurrNet/Cheetah",
-      "description": "An ECS based, deterministic, CSP system that is compiled from C code.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "149",
-      "forks": "12",
-      "addStars": "97",
       "contributors": [],
       "source": "trendshift"
     },
@@ -641,9 +698,21 @@
       "description": "A Switch game storefront for jailbroken PS5s: native console app (PPSA99420) + PC storefront / RomM server.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "265",
+      "stars": "273",
       "forks": "18",
-      "addStars": "120",
+      "addStars": "128",
+      "contributors": [],
+      "source": "trendshift"
+    },
+    {
+      "title": "PurrNet/Cheetah",
+      "url": "https://github.com/PurrNet/Cheetah",
+      "description": "An ECS based, deterministic, CSP system that is compiled from C code.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "152",
+      "forks": "12",
+      "addStars": "100",
       "contributors": [],
       "source": "trendshift"
     }
