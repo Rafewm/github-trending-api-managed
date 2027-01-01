@@ -2,17 +2,17 @@
   "title": "GitHub Zig Languages Monthly Trending",
   "description": "Monthly Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 19:30:49 GMT",
+  "pubDate": "Fri, 01 Jan 2027 01:11:35 GMT",
   "items": [
     {
       "title": "beamivalice/sushi",
       "url": "https://github.com/beamivalice/sushi",
-      "description": "Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning technology to achieve frontier sub 4 bits compression.",
+      "description": "Sushi engine runs very high quality STQ quant Local AI model in Apple Silicon with special tuning technology to achieve frontier sub 4 bits compression.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "825",
+      "stars": "827",
       "forks": "99",
-      "addStars": "276",
+      "addStars": "280",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/197176783?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "Moved to Codeberg",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,385",
+      "stars": "43,399",
       "forks": "3,047",
-      "addStars": "366",
+      "addStars": "365",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/106511?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "Unix like coding agent",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "4,451",
+      "stars": "4,454",
       "forks": "523",
-      "addStars": "400",
+      "addStars": "401",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/221089582?s=40&v=4",
@@ -121,9 +121,9 @@
       "description": "The financial transactions database designed for mission critical safety and performance.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "17,693",
+      "stars": "17,694",
       "forks": "965",
-      "addStars": "304",
+      "addStars": "297",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/461112?s=40&v=4",
@@ -158,9 +158,9 @@
       "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "3,069",
+      "stars": "3,073",
       "forks": "349",
-      "addStars": "401",
+      "addStars": "392",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/869085?s=40&v=4",
@@ -190,9 +190,9 @@
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,925",
+      "stars": "2,926",
       "forks": "636",
-      "addStars": "406",
+      "addStars": "397",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/71890694?s=40&v=4",
@@ -224,7 +224,7 @@
       "languageColor": "#ec915c",
       "stars": "65,627",
       "forks": "4,140",
-      "addStars": "1,296",
+      "addStars": "1,278",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1299?s=40&v=4",
@@ -251,7 +251,7 @@
       "languageColor": "#ec915c",
       "stars": "4,565",
       "forks": "227",
-      "addStars": "217",
+      "addStars": "212",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1839807?s=40&v=4",
@@ -288,7 +288,7 @@
       "languageColor": "#ec915c",
       "stars": "2,966",
       "forks": "171",
-      "addStars": "84",
+      "addStars": "82",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/42089082?s=40&v=4",
@@ -318,9 +318,9 @@
       "description": "A fast, friendly, functional language.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "6,400",
+      "stars": "6,402",
       "forks": "442",
-      "addStars": "191",
+      "addStars": "156",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1094080?s=40&v=4",
@@ -394,7 +394,7 @@
       "languageColor": "#ec915c",
       "stars": "5,442",
       "forks": "491",
-      "addStars": "150",
+      "addStars": "141",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/19954306?s=40&v=4",
@@ -429,9 +429,9 @@
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "44,141",
+      "stars": "44,148",
       "forks": "2,280",
-      "addStars": "1,548",
+      "addStars": "1,532",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/206480?s=40&v=4",
@@ -461,50 +461,26 @@
       ]
     },
     {
-      "title": "MrTangLuyao/sniplite",
-      "url": "https://github.com/MrTangLuyao/sniplite",
-      "description": "Ultra-light, blazing-fast screenshot and pin tool",
+      "title": "antflydb/antfly",
+      "url": "https://github.com/antflydb/antfly",
+      "description": "",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "1,584",
-      "forks": "137",
-      "addStars": "1,130",
+      "stars": "547",
+      "forks": "60",
+      "addStars": "1",
       "contributors": [],
       "source": "trendshift"
     },
     {
-      "title": "tenderlove/zruby",
-      "url": "https://github.com/tenderlove/zruby",
-      "description": "A Ruby implementation in Zig",
+      "title": "alexrlocke/neorex",
+      "url": "https://github.com/alexrlocke/neorex",
+      "description": "A Rex-Native frontend for Neovim. ",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "419",
-      "forks": "20",
-      "addStars": "405",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "justrach/nanoattention",
-      "url": "https://github.com/justrach/nanoattention",
-      "description": "Native Zig and Metal inference for Flint with checked execution contracts",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "385",
-      "forks": "33",
-      "addStars": "273",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "egoist/oi",
-      "url": "https://github.com/egoist/oi",
-      "description": "oi coding agent",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "194",
-      "forks": "15",
-      "addStars": "125",
+      "stars": "438",
+      "forks": "25",
+      "addStars": "1",
       "contributors": [],
       "source": "trendshift"
     },
@@ -514,105 +490,9 @@
       "description": "Keep the people you love connected — a tiny self-hosted Telegram proxy that hides in plain HTTPS",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,157",
+      "stars": "2,158",
       "forks": "151",
-      "addStars": "165",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "justrach/codegraff",
-      "url": "https://github.com/justrach/codegraff",
-      "description": "graff — a fast agentic coding harness in Zig: multi-provider, MCP, workflows, DGM evolution loop, TS/Python SDKs",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "471",
-      "forks": "48",
-      "addStars": "111",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "DivyanshGolyan/rui",
-      "url": "https://github.com/DivyanshGolyan/rui",
-      "description": "Durably run 4,500 concurrent agents from your app in 30 MB. TypeScript client, and a TUI.",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "13",
-      "forks": "1",
-      "addStars": "3",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "simonw/cohere-transcribe-ui",
-      "url": "https://github.com/simonw/cohere-transcribe-ui",
-      "description": "A web UI for running the Cohere Transcribe 2 models on a Mac",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "110",
-      "forks": "18",
-      "addStars": "98",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "0xBreadguy/dolly",
-      "url": "https://github.com/0xBreadguy/dolly",
-      "description": "Local 3D UI cinema stage & deterministic 4K renderer",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "80",
-      "forks": "3",
-      "addStars": "79",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "jinzhongjia/zig-analyzer",
-      "url": "https://github.com/jinzhongjia/zig-analyzer",
-      "description": "A language server (LSP) for Zig, built on an incremental query engine.",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "114",
-      "forks": "9",
-      "addStars": "81",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "crane-casa/crane",
-      "url": "https://github.com/crane-casa/crane",
-      "description": "",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "60",
-      "forks": "4",
-      "addStars": "12",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "duty1g/x64dbg-mcp-server",
-      "url": "https://github.com/duty1g/x64dbg-mcp-server",
-      "description": "x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger's full functionality over HTTP. Connect any MCP-compatible AI assistant and control x64dbg programmatically: set breakpoints, step through code, read memory, dump registers, and more.  Built with Zig — zero dependencies, single-binary output, cros",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "3,056",
-      "forks": "392",
-      "addStars": "132",
-      "contributors": [],
-      "source": "trendshift"
-    },
-    {
-      "title": "jedisct1/zig-minisign",
-      "url": "https://github.com/jedisct1/zig-minisign",
-      "description": "Minisign 2 (Zig implementation)",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "200",
-      "forks": "15",
-      "addStars": "54",
+      "addStars": "1",
       "contributors": [],
       "source": "trendshift"
     }
